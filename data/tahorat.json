@@ -1,0 +1,2634 @@
+[
+  {
+    "number": 1,
+    "question": "Tahoratning farzlari nechta?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "3"
+      },
+      {
+        "letter": "B",
+        "text": "4"
+      },
+      {
+        "letter": "C",
+        "text": "5"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 2,
+    "question": "Tahoratda yuvishlik farz bo‘lgan azolar to‘g‘ri berilgan qatorni toping?\n1) yuz\n2) ikki qo‘l\n3) ikki oyoq\n4) boshning 1/4 qismiga mash tortish\n5) soqol\n6) og‘iz-burun\n7) ikki quloq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1, 2, 3, 6, 7"
+      },
+      {
+        "letter": "B",
+        "text": "1, 2, 3, 4"
+      },
+      {
+        "letter": "C",
+        "text": "1, 2, 3"
+      }
+    ],
+    "correct": "B",
+    "needs_review": true
+  },
+  {
+    "number": 3,
+    "question": "Tahoratning farzlarini sanang?\n1) yuzni 3 marta yuvish\n2) ikki qo‘lni yuvish\n3) ikki oyoqni yuvish\n4) boshga to‘liq mash tortish\n5) yuzni yuvish\n6) boshning 1/4 qismiga mash tortish\n7) soqolga mash tortish",
+    "options": [
+      {
+        "letter": "A",
+        "text": "2, 3, 5, 6, 7"
+      },
+      {
+        "letter": "B",
+        "text": "1, 2, 3, 6, 7"
+      },
+      {
+        "letter": "C",
+        "text": "2, 3, 4, 5, 7"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 4,
+    "question": "Tahoratning sunnatlari to‘g‘ri berilgan qatorni aniqlang?\n1) basmala bilan boshlash\n2) uyqudan turgan odam bo‘g‘ingacha 3 marta qo‘lni yuvish\n3) misvok ishlatish\n4) og‘iz-burnini bitta suvda yuvish\n5) soqolga mash tortish\n6) barmoqlarni hilol qilish\n7) yuvishni 3 marta qilish",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1, 2, 3, 5, 6, 7"
+      },
+      {
+        "letter": "B",
+        "text": "1, 2, 3, 4, 5, 6, 7"
+      },
+      {
+        "letter": "C",
+        "text": "1, 2, 3, 6, 7"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 5,
+    "question": "Niyatsiz tahorat qilinsa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "tahorat o'tmaydi, farz tark qilinadi"
+      },
+      {
+        "letter": "B",
+        "text": "sunnat tark qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "mustahab tark qilinadi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": true
+  },
+  {
+    "number": 6,
+    "question": "1) Niyat, 2) Tartib, 3) Paydar-pay qilishlik, 4) Boshning 1/4 qismiga mash tortish.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1, 3, 4 - sunnat; 2 - farz"
+      },
+      {
+        "letter": "B",
+        "text": "Hammasi sunnat"
+      },
+      {
+        "letter": "C",
+        "text": "1, 2, 3 - sunnat; 4 - farz  ʼ"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 7,
+    "question": "Tahoratda amallarni o'ngdan boshlashlik va bo'yinga mash tortish?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sunnat"
+      },
+      {
+        "letter": "B",
+        "text": "Farz"
+      },
+      {
+        "letter": "C",
+        "text": "Mustahab"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 8,
+    "question": "To'g'ri javobni aniqlang.\n1) Boshni 1/4 ga mash tortish\n2) Soqolga mash tortish\n3) Qo'lni tirsakkacha yuvish\n4) Basmala bilan boshlash\n5) O'ngdan boshlash\n6) Soqolni hilol qilish\n7) Boshga to'liq mash tortish\n8) Tartib\n9) Bo'yinga mash tortish\n10) Misvok ishlatish",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1, 3, 6 - farz; 2, 4, 7, 8, 10 - sunnat; 5, 9 - mustahab"
+      },
+      {
+        "letter": "B",
+        "text": "2, 3, 7 - farz; 1, 4, 5, 6, 8, - sunnat; 9, 10 - mustahab"
+      },
+      {
+        "letter": "C",
+        "text": "1, 2, 3 - farz; 4, 6, 7, 8, 10 - sunnat; 5, 9 - mustahab"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 9,
+    "question": "Ikki yo'ldan chiqadigan yoki ulardan boshqasidan chiqadigan narsa najas bo'lib, pok joyga oqsa ...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tahorat buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Tahorat shubhali bo'lib qoladi"
+      },
+      {
+        "letter": "C",
+        "text": "Buzilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 10,
+    "question": "Suyuq qon qayt qilsa tahorat buziladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Tupuk wizarsa buzadi"
+      },
+      {
+        "letter": "C",
+        "text": "Buzilmaydi agar og'zi tolmasa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 11,
+    "question": "Og‘izni to‘ldirib qayt qilsa tahorat buziladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "tupuk qizarsa buzadi."
+      },
+      {
+        "letter": "B",
+        "text": "buzadi"
+      },
+      {
+        "letter": "C",
+        "text": "tupuk qizarmasa buzilmaydi."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 12,
+    "question": "Ikki yo‘ldan boshqasidan chiqqan narsa najosat bo‘lib oqmasa tahorat ...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "buzilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "shubhali bo‘ladi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 13,
+    "question": "Tahorat tupuk sarg‘aysa buziladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "buziladi"
+      },
+      {
+        "letter": "C",
+        "text": "shubhali bo‘lib qoladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 14,
+    "question": "Ko‘p balg‘am tahoratni buzadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "buzadi"
+      },
+      {
+        "letter": "B",
+        "text": "buzmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "ba’zan buzadi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 15,
+    "question": "Betahorat qilmaydigan narsa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Najosat emas"
+      },
+      {
+        "letter": "B",
+        "text": "ba’zan najosat bo‘lishi mumkin"
+      },
+      {
+        "letter": "C",
+        "text": "pok ham emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 16,
+    "question": "Suyanib uxlovchining tahorati qaysi holda buzilmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Suyanishligi shu darajadaki, suyangichini olib tashlasa yiqilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Suyanish shu darajadaki, suyangichi olinsa yiqiladi."
+      },
+      {
+        "letter": "C",
+        "text": "To‘liq yotmasdan yonboshlab suyanib uxlayotgan kishining tahorati"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 17,
+    "question": "Hushdan ketish tahoratni buzadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "oz muddatga bo‘lsa buzmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 18,
+    "question": "Majnunlik tahoratni ketkazadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ketkazmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "oz muddatga bo‘lsa ketkazmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "ketkazadi"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 19,
+    "question": "Janoza namozida qah-qaha otib kulgan kishining tahorati?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi, janoza namozi mutloq namoz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Buziladi"
+      },
+      {
+        "letter": "C",
+        "text": "Kulganini imom eshitsa buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 20,
+    "question": "Namozda qah-qaha otgan kishining tahorati?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Buziladi"
+      },
+      {
+        "letter": "C",
+        "text": "Kulganini imom eshitsa buziladi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 21,
+    "question": "Mubosharatul fahisha ...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "G'uslni vojib qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Agar maziy chiqsa g'usl vojib bo'ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Tahoratni sindiradi"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 22,
+    "question": "Ayol kishiga va olatiga tegishlilik ...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tahoratni buzadi"
+      },
+      {
+        "letter": "B",
+        "text": "Tahoratni buzmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "G'usl vojib qiladi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 23,
+    "question": "G'usl farzlarini qaysilar?\n1) Og'iz-burunni yuvish\n2) Niyat qilish\n3) Butun badanini yuvish\n4) Oyoqni alohida yuvish",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1, 2, 4"
+      },
+      {
+        "letter": "B",
+        "text": "1, 2, 3"
+      },
+      {
+        "letter": "C",
+        "text": "1, 3"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 24,
+    "question": "G'uslda qo'li va farjini yuvish va najosatni ketkazish qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sunnat"
+      },
+      {
+        "letter": "B",
+        "text": "Farz"
+      },
+      {
+        "letter": "C",
+        "text": "Mustahab"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 25,
+    "question": "G'uslda tahorat qilish qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Farz"
+      },
+      {
+        "letter": "B",
+        "text": "Sunnat"
+      },
+      {
+        "letter": "C",
+        "text": "Mustahab"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 26,
+    "question": "G'uslda badaniga 3 marta suv quyishlik qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Farz"
+      },
+      {
+        "letter": "B",
+        "text": "Mustahab"
+      },
+      {
+        "letter": "C",
+        "text": "Sunnat"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 27,
+    "question": "Suv yig'ilgan joydan boshqa yerda oyoqni yuvish qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sunnat"
+      },
+      {
+        "letter": "B",
+        "text": "Farz"
+      },
+      {
+        "letter": "C",
+        "text": "Mustahab"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 28,
+    "question": "G‘uslda uzun soch egasi sochining aslini ho‘llashi kifoya qiladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "kifoya qilmaydi barchasini ho‘llash farz"
+      },
+      {
+        "letter": "B",
+        "text": "kifoya qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Ba’zan kifoya qiladi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 29,
+    "question": "Maniy ajralish vaqtida lazzat bilan ajralmasa g‘usl vojib bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "vojib bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "o‘sha paytda shiddat bilan chiqsa vojib"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 30,
+    "question": "Zakarning boshi ayolning oldi yoki orqa tomonida yo‘qolsa kimga g‘usl vojib bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ayolga"
+      },
+      {
+        "letter": "B",
+        "text": "erkakka"
+      },
+      {
+        "letter": "C",
+        "text": "ikkisiga"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 31,
+    "question": "Uyg‘onuvchi qaysi birini ko‘rsa g‘usl vojib bo‘ladi?\n1) maniy  2) maziy  3) vadiy",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1, 3"
+      },
+      {
+        "letter": "B",
+        "text": "1, 2, 3"
+      },
+      {
+        "letter": "C",
+        "text": "1, 2"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 32,
+    "question": "Hayz g‘usl vojib qiladimi yoki nifosmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "nifos"
+      },
+      {
+        "letter": "B",
+        "text": "hayz"
+      },
+      {
+        "letter": "C",
+        "text": "ikkisi"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 33,
+    "question": "Hayvonni vatiy qilmoq g‘uslni vojib qiladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "g‘oybatu hashafa bo‘lsa bas vojib bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Urug‘ tushmasa ham vojib qiladi."
+      },
+      {
+        "letter": "C",
+        "text": "Urug‘ tushmasa vojib qilmaydi"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 34,
+    "question": "G‘usl olish sunnat bo‘lgan zamon va makonlarni to‘g‘ri ko‘rsatish.\n1) Juma uchun  2) qo‘shilgandan so‘ng\n3) Arofatda  4) Madinaga kirish oldidan\n5) Ikki hayitda  6) Ehromda",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1,2,4,5,6"
+      },
+      {
+        "letter": "B",
+        "text": "1,5,6"
+      },
+      {
+        "letter": "C",
+        "text": "1,4,5,6"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 35,
+    "question": "G‘uslda tahorat olish?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "farz"
+      },
+      {
+        "letter": "B",
+        "text": "sunnat"
+      },
+      {
+        "letter": "C",
+        "text": "mustahab"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 36,
+    "question": "Yomg‘irdan to‘plangan suv uzoq tursa yoki pok narsa bilan aralashsa tahorat olsa bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Suvlik tabiatidan chiqarmasa bo‘ladi"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 37,
+    "question": "Poklik undan qasd qilinmaydigan, pishirilgan pok narsa bilan qilingan tahorat hukmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "tahorat"
+      },
+      {
+        "letter": "B",
+        "text": "tahorat emas"
+      },
+      {
+        "letter": "C",
+        "text": "tahorat, lekin makruh"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 38,
+    "question": "Suvga najosat tushdi, qaysi holatda ishlatsa bo‘ladi?\n1) suv oquvchan bo‘lsa\n2) suv havza 10 ga 10 bo‘lsa\n3) suv havza chuqurligi 1 ziro bo‘lsa\n4) suv katta havzada, lekin rangi o‘zgargan\n5) suv chuqurligi hovuch bilan olsa yer ochilib qolmaydi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1, 3, 4, 5"
+      },
+      {
+        "letter": "B",
+        "text": "1, 2, 3, 4"
+      },
+      {
+        "letter": "C",
+        "text": "1, 3, 4"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 39,
+    "question": "Suvning ta’mi, rangi, hidi o‘zgarsa tahorat olib bo‘ladimi? A) Ha",
+    "options": [
+      {
+        "letter": "B",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "makruh bo‘ladi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 40,
+    "question": "Qoni yo‘q yoki suvda tug‘ilgan narsaning o‘ligi tushgan suvga tahorat olsa bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "makruhlik bilan bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Zarari yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "joiz emas"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 41,
+    "question": "Daraxt tanasidan chiqqan suv yoki mevasidan siqib olingan suvga tahorat olishning hukmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "joiz"
+      },
+      {
+        "letter": "B",
+        "text": "makruhlik bilan joiz"
+      },
+      {
+        "letter": "C",
+        "text": "joiz emas"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 42,
+    "question": "Tahoratsizlikni ketkazish yoki qurbat hosil qilish uchun ishlatilgan suvga tahorat olish hukmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "joiz"
+      },
+      {
+        "letter": "C",
+        "text": "makruh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 43,
+    "question": "Yirtqich hayvonlarning terisi oshlashlik bilan pok bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "ha"
+      },
+      {
+        "letter": "C",
+        "text": "faqat basmala bilan so‘yilsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 44,
+    "question": "Har qanday teri ohlashlik bilan pok bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "ha, odam va cho‘chqanikidan boshqa"
+      },
+      {
+        "letter": "C",
+        "text": "odam, cho‘chqa va yirtqichlarnikidan tashqari"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 45,
+    "question": "Agarda terisi oshlash bilan pok bo‘lsa...",
+    "options": [
+      {
+        "letter": "A",
+        "text": "uni iste’moli halol iste’mol qilinmasa ham"
+      },
+      {
+        "letter": "B",
+        "text": "shar’iy so‘yish bilan pok bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "basmala bilan so‘yilsa iste’moli halol"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 46,
+    "question": "Terisi oshlashlik bilan pok bo‘lmaydigan narsaning...",
+    "options": [
+      {
+        "letter": "A",
+        "text": "go‘shti va suyagi basmala bilan so‘yilsa pok bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "go‘shti va suyagi pok bo‘lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "go‘shti pok bo‘ladi ammo suyagi pok bo‘lmaydi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 47,
+    "question": "Olimtikning juni, tishi va payi pokmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "shar’iy so‘yilsa pok"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 48,
+    "question": "Boshqa insonning tishi, payi va sochi pokmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "pok"
+      },
+      {
+        "letter": "C",
+        "text": "yengil najosat"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 49,
+    "question": "Qaysi holatda quduqning barcha suvi chiqarib tashlanadi?\n1) najosat tushsa\n2) qoʻy mislicha hayvon tushib oʻlsa va oshib ketsa\n3) odam mislicha hayvon tushib oʻlsa va titilib ketsa\n4) tovuq mislicha hayvon oʻlib qolsa\n5) odam va qoʻy mislicha hayvon oʻlib qolsa",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1,2,3,4"
+      },
+      {
+        "letter": "B",
+        "text": "1,4,5"
+      },
+      {
+        "letter": "C",
+        "text": "hammasida"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 50,
+    "question": "Qaysi holatda quduqdagi suv biluvchining so‘ziga muvofiq chiqarib tashlanadi?\n1) najosat tushsa  2) Qo‘y mislicha hayvon tushib o‘lsa va ishib ketsa  3) Odam mislicha hayvon tushib o‘lsa va titilib ketsa  4) Tovuq mislicha hayvon tushib o‘lsa va ishib ketsa  5) Odam va qo‘y mislicha hayvon o‘lib qolsa.  6) Yuqoridagi sanab o‘tilgan hollarning barchasida agar hammasini chiqarish imkoni bo‘lmasa.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1, 2, 3, 4"
+      },
+      {
+        "letter": "B",
+        "text": "6"
+      },
+      {
+        "letter": "C",
+        "text": "1, 4, 5"
+      }
+    ],
+    "correct": "B",
+    "needs_review": true
+  },
+  {
+    "number": 51,
+    "question": "Quduqqa tovuqdek narsa tushib o‘lsa qancha suv olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "40-60"
+      },
+      {
+        "letter": "B",
+        "text": "40-50"
+      },
+      {
+        "letter": "C",
+        "text": "50-60"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 52,
+    "question": "Quduqqa chumchuq kabi narsalar tushib o‘lsa qancha suv olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "30-40"
+      },
+      {
+        "letter": "B",
+        "text": "20-30"
+      },
+      {
+        "letter": "C",
+        "text": "20-25"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 53,
+    "question": "O‘rtacha paqir katta paqirning yarmiga teng. Quduqqa tovuq tushib o‘ldi. Quduqdan qancha suv chiqarib tashlanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "40-60"
+      },
+      {
+        "letter": "B",
+        "text": "30-40"
+      },
+      {
+        "letter": "C",
+        "text": "20-30"
+      }
+    ],
+    "correct": "C",
+    "needs_review": true
+  },
+  {
+    "number": 54,
+    "question": "Quduqdan chiqqan o‘limtik necha kunlik suvni najosat qilgan hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "bir kecha-kunduz"
+      },
+      {
+        "letter": "B",
+        "text": "3 kecha-kunduz"
+      },
+      {
+        "letter": "C",
+        "text": "Qachon tushgani ayon bo‘lsa o‘sha vaqtdan boshlab"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 55,
+    "question": "Quduqdan chiqqan o‘limtik necha kunlik suvni najosat qilgan bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1"
+      },
+      {
+        "letter": "B",
+        "text": "2"
+      },
+      {
+        "letter": "C",
+        "text": "3"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 56,
+    "question": "Quduqdan chiqqan o‘limtik ishib ketgan bo‘lsa necha kunlik suvni najosat qilgan bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1"
+      },
+      {
+        "letter": "B",
+        "text": "2"
+      },
+      {
+        "letter": "C",
+        "text": "3"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 57,
+    "question": "Imom Abu Yusuf va Imom Muhammad quduqdan chiqqan o‘limtik necha kunlik suvni najosat qiladi deganlar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1"
+      },
+      {
+        "letter": "B",
+        "text": "3"
+      },
+      {
+        "letter": "C",
+        "text": "Topilgan vaqtdan boshlab"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 58,
+    "question": "Go‘shti yeyiladigan hayvonlar va otdan ortgan suvning hukmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkisi ham pok"
+      },
+      {
+        "letter": "B",
+        "text": "Go‘shti yeyiladiganlari pok, ot - mashkuk"
+      },
+      {
+        "letter": "C",
+        "text": "Barchasiniki najosat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 59,
+    "question": "Yirtqich hayvonlarning so‘lagi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Pok"
+      },
+      {
+        "letter": "B",
+        "text": "Najosat"
+      },
+      {
+        "letter": "C",
+        "text": "Mashkuk"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 60,
+    "question": "Yirtqich qushlar va uyda yashovchi hayvonlar so‘lagining hukmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Pok"
+      },
+      {
+        "letter": "B",
+        "text": "Mashkukun fiyhi"
+      },
+      {
+        "letter": "C",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 61,
+    "question": "Eshak va hachirning so‘lagi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mashkukun fiyhi"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh"
+      },
+      {
+        "letter": "C",
+        "text": "Pok"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 62,
+    "question": "Bir kishining eshakdan qolgan suvdan boshqa suvi yo‘q. Shu suvga tahorat olsa bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Ha"
+      },
+      {
+        "letter": "C",
+        "text": "Ha, lekin tahoratdan so‘ng tayammum qiladi"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 63,
+    "question": "Suvdan qancha uzoqlik tayammumni joiz qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "3 mil"
+      },
+      {
+        "letter": "B",
+        "text": "2 mil"
+      },
+      {
+        "letter": "C",
+        "text": "1 mil"
+      }
+    ],
+    "correct": "C",
+    "needs_review": true
+  },
+  {
+    "number": 64,
+    "question": "Qaysi holatlarda tayammum olsa bo‘ladi?\n1) Suvdan 2 mil uzoqlikda  2) kasallikda  3) Sohibi uzur holatida  4) Sovuqda  5) Chanqoq  6) Asbob yo‘qligida  7) o‘rinbosari bo‘lmagan narsaning o‘tib ketishidan xavf bo‘lganda (hayyit namozi boshidan bo‘lsin yo davomidan)  8) burundan qon to‘xtamaganda  9) Janoza namozida valiydan tashqari.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1, 2, 3, 4, 5, 6, 7, 9"
+      },
+      {
+        "letter": "B",
+        "text": "1, 2, 4, 5, 6, 7, 8, 9"
+      },
+      {
+        "letter": "C",
+        "text": "1, 2, 4, 5, 6, 7, 9"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 65,
+    "question": "Tayammum so‘zining lug‘aviy ma’nosi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "qasd qilish"
+      },
+      {
+        "letter": "B",
+        "text": "poklanish"
+      },
+      {
+        "letter": "C",
+        "text": "qidirish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 66,
+    "question": "Tayammumda qo‘lni qayeriga mash tortiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kaftning usti va ichiga bo‘g‘in bilan birga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 70,
+    "question": "Tayammumni buzuvchilar qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Murtadlik, tahoratni buzuvchilar"
+      },
+      {
+        "letter": "B",
+        "text": "Tahoratni buzuvchilar, yetarlicha suvga qodir bo‘lish"
+      },
+      {
+        "letter": "C",
+        "text": "Tahoratni buzuvchilar, yetarlicha suvga qodir bo‘lish, murtadlik."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 71,
+    "question": "Suv topishlik umidi bor odam uchun namozini kechiktirish qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "makruh"
+      },
+      {
+        "letter": "B",
+        "text": "mandub"
+      },
+      {
+        "letter": "C",
+        "text": "nojoiz"
+      }
+    ],
+    "correct": "B",
+    "needs_review": true
+  },
+  {
+    "number": 72,
+    "question": "Suvni yaqin deb gumon qilgan odam qancha masofagacha suv qidirib borishi kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir kamon o‘qi masofasigacha"
+      },
+      {
+        "letter": "B",
+        "text": "Safarga chiqqan odam bir yurib dam olishga to‘xtaydigan masofaga teng masofa qidirishi"
+      },
+      {
+        "letter": "C",
+        "text": "Ot bir yugurib to‘xtaydigan masofagacha qidirishi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 73,
+    "question": "Suvi borligi esiga tushib qolgan odam tayammum qilib o‘qigan namozini qaysi holatda o‘qiydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tayammum holatida o‘qigan namozining vaqti hali chiqib ketmagan bo‘lsa."
+      },
+      {
+        "letter": "B",
+        "text": "Tayammum holatida o‘qigan namozining vaqti chiqib ketgan lekin keyingi namoz vaqti kirmagan bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "Tayammumni janobatdan qilgan va suvga qodir bo‘lishi bilan uni boshqatdan o‘qiydi"
+      },
+      {
+        "letter": "D",
+        "text": "hech qaysi holatda qayta o‘qilmaydi"
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 74,
+    "question": "G‘usl vojib bo‘lgan odamga mahsiga mash tortish qachon joiz bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Suv topilmaganda"
+      },
+      {
+        "letter": "B",
+        "text": "oyog‘ida yarasi bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "hech qachon"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 75,
+    "question": "Mahsining qayeriga mash tortish farz?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Boldirdan pastga"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki toʻpiqni qoʻshib"
+      },
+      {
+        "letter": "C",
+        "text": "Boldirdan pastga ikki toʻpiq va tovon tepasi bilan birga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 76,
+    "question": "Mahsidan boshqa mash tortishlik joiz bo‘lgan o‘rinni toping?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Boshga mash tortish"
+      },
+      {
+        "letter": "B",
+        "text": "Jabiraga mash tortish"
+      },
+      {
+        "letter": "C",
+        "text": "Quloqqa mash tortish"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 77,
+    "question": "Muqim uchun mash tortish muddati qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir kecha-kunduz"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki kecha-kunduz"
+      },
+      {
+        "letter": "C",
+        "text": "3 kecha-kunduz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 78,
+    "question": "Musofir uchun mash tortish muddati qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir kecha-kunduz"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki kecha-kunduz"
+      },
+      {
+        "letter": "C",
+        "text": "3 kecha-kunduz"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 79,
+    "question": "Mashni buzuvchilar qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tahoratni buzuvchilar, muddatning chiqishi"
+      },
+      {
+        "letter": "B",
+        "text": "Tovonning ko‘pi to‘piqqa chiqishi"
+      },
+      {
+        "letter": "C",
+        "text": "A va B javoblar"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 80,
+    "question": "Mash tortilayotgan oyoq kiyimda nimalar shart qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Safar qilishga yaraydigan bo‘lishi"
+      },
+      {
+        "letter": "B",
+        "text": "To‘piqni to‘suvchi bo‘lishi"
+      },
+      {
+        "letter": "C",
+        "text": "A va B javoblar"
+      }
+    ],
+    "correct": "C",
+    "needs_review": true
+  },
+  {
+    "number": 81,
+    "question": "Qaysi holatda mash tortgan kishiga faqat oyoqni yuvish vojib bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mash tortish muddati o‘tishi bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Tovonning ko‘pi to‘piqqa chiqishi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Tahoratning buzilishi"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 82,
+    "question": "Mahsiga mash tortishlikdan to‘sadigan teshiklar jamlanmasining kattaligi qancha bo‘lishi kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oyoqning uch barmoq ko‘rinadigan miqdorda"
+      },
+      {
+        "letter": "B",
+        "text": "Oyoqning uch kichik barmog‘i ko‘rinadigan"
+      },
+      {
+        "letter": "C",
+        "text": "Qo‘lning 3 ta kichik barmog‘i ko‘rinadigan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 83,
+    "question": "Bir juft mahsining har birida 2 barmoq ko‘rinadigan miqdorda teshik bor bu mahsilarga mash tortsa bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, yaramaydi, 3 barmoq miqdoridan ortmasligi kerak"
+      },
+      {
+        "letter": "B",
+        "text": "Bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 84,
+    "question": "Musofir mash tortganiga 2 kun bo‘lgandan so‘ng muqimga aylandi. Endi ...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yana bir kun mash tortishi mumkin, chunki musofirligida kiygan"
+      },
+      {
+        "letter": "B",
+        "text": "Muqimligi e’tiboridan endi mahsi kiyolmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Yechadi"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 85,
+    "question": "Hayzning ozi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "3"
+      },
+      {
+        "letter": "B",
+        "text": "4"
+      },
+      {
+        "letter": "C",
+        "text": "2"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 86,
+    "question": "Hayzning eng uzoq muddati?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "12"
+      },
+      {
+        "letter": "B",
+        "text": "10"
+      },
+      {
+        "letter": "C",
+        "text": "9"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 87,
+    "question": "Poklikning ozi qancha muddat?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "10"
+      },
+      {
+        "letter": "B",
+        "text": "15"
+      },
+      {
+        "letter": "C",
+        "text": "12"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 88,
+    "question": "Poklikning ko‘pi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1 oy"
+      },
+      {
+        "letter": "B",
+        "text": "40 kun"
+      },
+      {
+        "letter": "C",
+        "text": "chegarasi yo‘q"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 89,
+    "question": "Hayz muddatida orada qon to‘xtashi va ayolning qizil rangdan boshqa narsa koʻrishi...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "qizil qon kelmasa bas bu poklik"
+      },
+      {
+        "letter": "B",
+        "text": "oq rangdan boshqasi kelmasa bas poklik"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q, hayz"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 90,
+    "question": "Hayzli ayol namoz va ro‘zadan to‘siladi, va ...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "namozning qazosini o‘qiydi, roʻzaning qazosini tutadi"
+      },
+      {
+        "letter": "B",
+        "text": "namozni qazosini o‘qimaydi, ro‘zani qazosini tutadi"
+      },
+      {
+        "letter": "C",
+        "text": "ikkisini ham qazosini ado etmaydi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 91,
+    "question": "Hayz nimalarni man qiladi?\n1) Namozni, 2) Ro‘zani, 3) Zikrni, 4) Masjidga kirishni, 5) Tavofni, 6) lozim ostidagi narsadan huzurlanishi 7) Qiroatni",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1, 2, 3, 4, 6, 7"
+      },
+      {
+        "letter": "B",
+        "text": "1, 2, 4, 5, 6, 7"
+      },
+      {
+        "letter": "C",
+        "text": "Hammasini"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 92,
+    "question": "Kim qiroat qila olmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kichik betahorat"
+      },
+      {
+        "letter": "B",
+        "text": "Junub"
+      },
+      {
+        "letter": "C",
+        "text": "Hayz ko‘rgan ayol"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 93,
+    "question": "Quyidagilardan qaysi birlari mus’hafni ushlay olmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "betahorat kishi va junub"
+      },
+      {
+        "letter": "B",
+        "text": "hayz va nifos koʻrgan ayol"
+      },
+      {
+        "letter": "C",
+        "text": "Hech biri illo ajralib turuvchi narsa bilan"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 94,
+    "question": "Yeng bilan Mushafni ushlash?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "makruh"
+      },
+      {
+        "letter": "B",
+        "text": "mandub"
+      },
+      {
+        "letter": "C",
+        "text": "joiz, chunki mushafdan ajralib turibdi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 95,
+    "question": "Surasi bor dirhamni ushlay oladigan shaxs qaysi biri?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hoiza va junub"
+      },
+      {
+        "letter": "B",
+        "text": "Nifosli ayol va betahorat kishi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech biri, agar hamyonsiz bo‘lsa"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 96,
+    "question": "Qaysi ayolga g‘usldan oldin yaqinlik qilish halol bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hayzi yoki nifosining ko‘pidan keyin qoni to‘xtagan ayolga"
+      },
+      {
+        "letter": "B",
+        "text": "Hayzi yoki nifosining o‘zidan keyin qoni to‘xtagan ayolga"
+      },
+      {
+        "letter": "C",
+        "text": "Har ikkisiga ham yaqinlik halol bo‘laveradi to‘xtasa bas"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 97,
+    "question": "Hayzi yoki nifosining ozidan keyin qoni to‘xtagan ayolga qay holatda yaqinlik qilsa bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qon to‘xtagandan so‘ng g‘uslga ketadigan vaqt o‘tkazib."
+      },
+      {
+        "letter": "B",
+        "text": "Qon to‘xtagandan so‘ng 2 rakat namoz o‘qishga ketadigan vaqtdan so‘ng"
+      },
+      {
+        "letter": "C",
+        "text": "Qon to‘xtagandan so‘ng g‘usl va takbir tahrima aytishga ketadigan vaqtdan so‘ng"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 98,
+    "question": "Nifosning eng ozi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "3 kun"
+      },
+      {
+        "letter": "B",
+        "text": "10 kun"
+      },
+      {
+        "letter": "C",
+        "text": "chegarasi yo‘q"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 99,
+    "question": "Nifosning eng ko‘pini chegarasi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "10 kun"
+      },
+      {
+        "letter": "B",
+        "text": "40 kun"
+      },
+      {
+        "letter": "C",
+        "text": "bir oy"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 100,
+    "question": "Egizak tug'ilganda nifos qaysi biridan boshlanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Birinchi boladan (Imomayn)"
+      },
+      {
+        "letter": "B",
+        "text": "Oxirgisidan boshlanadi (Imom Muhammad nazdida)"
+      },
+      {
+        "letter": "C",
+        "text": "A va B"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 101,
+    "question": "Egizaklarning qaysi biri tug'ilishi bilan idda tugaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Birinchisi"
+      },
+      {
+        "letter": "B",
+        "text": "Oxirgisi"
+      },
+      {
+        "letter": "C",
+        "text": "idda bola tug'ilishiga bog'liq emas"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 102,
+    "question": "Tushib qolgan homilaning baʼzi aʼzosi aʼyon boʻlsa ayol uning uning tushishligi bilan nifos ko'ruvchiga, cho'ri — ummu valadga aylanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayol nifos ko'ruvchiga aylanadi, lekin cho'ri ummu valad bo'lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Ayol nifos ko'ruvchiga aylanmaydi, cho'ri ummu valadga aylanadi"
+      },
+      {
+        "letter": "C",
+        "text": "Ha"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 103,
+    "question": "Tushib qolgan homilaning ba'zi a'zosi ayon bo'lsa, ayolning iddasi tugab, uning tug'ilishiga bog'lab qo'yilgan narsa voqe bo'ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayolning iddasi tugaydi lekin uning tug'ilishiga bog'lab qo'yilgan narsa voqe bo'lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Ha"
+      },
+      {
+        "letter": "C",
+        "text": "Ayolning iddasi tugamaydi lekin uning tug'ilishiga bog'lab qo'yilgan narsa voqe bo'ladi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 104,
+    "question": "Homilador ayol odatiga muvofiq qon ko'rdi. Bu qon...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "hayz"
+      },
+      {
+        "letter": "B",
+        "text": "nifos"
+      },
+      {
+        "letter": "C",
+        "text": "istihoxa"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 105,
+    "question": "Hayzning ozidan kam bo'lgan muddatda kelgan qon?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "nifos"
+      },
+      {
+        "letter": "B",
+        "text": "istihoxa"
+      },
+      {
+        "letter": "C",
+        "text": "Ichki a'zolar kasalligi sababli kelgan qon."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 106,
+    "question": "Hayz va nifos ko'rgan ayolda odatidan ortiq, ikkisining aksaridan ham ortiq kelgan qon...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Shamollagani uchun kelgan qondir"
+      },
+      {
+        "letter": "B",
+        "text": "Ichak kasalliklari tufayli kelgan qondir"
+      },
+      {
+        "letter": "C",
+        "text": "Istihoxa"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 107,
+    "question": "Istihoxa qaysi birini man qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Namoz va ro'zani"
+      },
+      {
+        "letter": "B",
+        "text": "ro'za va jinsiy aloqani"
+      },
+      {
+        "letter": "C",
+        "text": "hech birini"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 108,
+    "question": "Farz vaqti o'tmasidan istihoxa qoni kelaveradigan yoki burni qonaydigan yo shularga o'xshash narsalar bilan betahorat bo'lib qoladigan kishining tahorati qaysi vaqtgacha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "O'z ixtiyorida bo'lgan tahorat sindiruvchi amallar sodir boʻlguncha"
+      },
+      {
+        "letter": "B",
+        "text": "Bir namoz vaqtining chiqib ketguniga qadar."
+      },
+      {
+        "letter": "C",
+        "text": "A va B"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 109,
+    "question": "Sohibi uzurning tahoratini nima sindiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Namoz vaqtining chiqishi"
+      },
+      {
+        "letter": "B",
+        "text": "Namoz vaqtining kirishi"
+      },
+      {
+        "letter": "C",
+        "text": "Olgan tahoratini tahorat buzuvchilar sindirmaguncha sinmaydi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 110,
+    "question": "Sohibi uzur bir marta olgan tahorati bilan qancha namoz o'qiy oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir namoz vaqtidagi farz va sunnatlarni"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat farzlarni"
+      },
+      {
+        "letter": "C",
+        "text": "Istagunicha"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 111,
+    "question": "Ko'rinadigan najosat pok bo'ladi...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Aynini najosatni ketkazish bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Ketishi qiyin bo'lgan asari qolsa ham"
+      },
+      {
+        "letter": "C",
+        "text": "A va B"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 112,
+    "question": "Ko'rinadigan najosatni qaysilar poklay oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Suv"
+      },
+      {
+        "letter": "B",
+        "text": "Ishqoriy suyuqlik"
+      },
+      {
+        "letter": "C",
+        "text": "Har qanday ketkazuvchi suyuqlik"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 113,
+    "question": "Ko'rinmaydigan najosatni siqish imkoni bo'lsa qanday poklanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Siqish imkoni bo'lsa-bo'lmasa yaxshi yuvilsa pokdir"
+      },
+      {
+        "letter": "B",
+        "text": "Uch marta yuvib uch marta quritilsa pokdir"
+      },
+      {
+        "letter": "C",
+        "text": "Uch marta yuvib, uch marta siqilsa pokdir"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 114,
+    "question": "Kiyim maniydan qanday poklanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yuvishlik bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Quriganini uqalab tashlashlik bilan"
+      },
+      {
+        "letter": "C",
+        "text": "A va B"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 115,
+    "question": "Mahsi jismi bor najasdan qanday poklanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Siqish imkoni bo'lmagani uchun 3 marta yuvib quritish bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Yerga ishqalash bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Yuvish bilan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 116,
+    "question": "Mahsi jismi yo'q najosatdan qanday poklanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yuvish bilan"
+      },
+      {
+        "letter": "B",
+        "text": "yerga ishqalash bilan"
+      },
+      {
+        "letter": "C",
+        "text": "3 marta yuvib quritish bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 117,
+    "question": "Qilich va shunga o'xshash narsalar najosatdan qanday poklanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yuvish bilan"
+      },
+      {
+        "letter": "B",
+        "text": "masʼh bilan"
+      },
+      {
+        "letter": "C",
+        "text": "yuvib quritish bilan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": true
+  },
+  {
+    "number": 118,
+    "question": "Gilam najosatdan qanday poklanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yuvishlik bilan pok bo'ladi"
+      },
+      {
+        "letter": "B",
+        "text": "bir kecha-kunduz ustidan suv oqizish bilan"
+      },
+      {
+        "letter": "C",
+        "text": "bir kecha ustidan suv oqizish bilan"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 119,
+    "question": "Yer va yerga yopishgan narsalar (qamish va o'tlarga o'xshash) dagi najosat qanday qilib ketkazilsa tayammumga yaroqli bo'ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "qurishi bilan yaroqli bo'ladi"
+      },
+      {
+        "letter": "B",
+        "text": "najosat asari ketishi bilan yaroqli bo'ladi"
+      },
+      {
+        "letter": "C",
+        "text": "tayammumga yaroqli bo'lmaydi"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 120,
+    "question": "Yer qurishi va najosat asari ketishi bilan pok bo'lgan yerda namoz o'qish va tayammum qilish mumkinmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "namoz mumkin, tayammum mumkin emas"
+      },
+      {
+        "letter": "B",
+        "text": "namoz mumkin emas, tayammum mumkin"
+      },
+      {
+        "letter": "C",
+        "text": "ikkisi ham mumkin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 121,
+    "question": "Kiyimning 1/4 qismiga peshobi yoki ahlati tekkanda afv qilinadigan hayvonlar qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ot, go'shti yeyiladigan hayvonlar, go'shti yeyilmaydigan qushlar, go'shti yeyiladigan qushlar."
+      },
+      {
+        "letter": "B",
+        "text": "Ot, go'shti yeyiladigan hayvonlar, go'shti yeyilmaydigan qushlar, go'shti yeyiladigan qushlar illo tovuq"
+      },
+      {
+        "letter": "C",
+        "text": "Ot, go'shti yeyiladigan hayvonlar, go'shti yeyilmaydigan hayvonlar, go'shti yeyiladigan qushlar illo tovuq."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 122,
+    "question": "Go'shti yeyiladigan qushlarning najosati...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "pokdir"
+      },
+      {
+        "letter": "B",
+        "text": "nopokdir"
+      },
+      {
+        "letter": "C",
+        "text": "pokdir illo tovuq"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 123,
+    "question": "Tovuqning najosati, qon, aroq qanday najosat?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yengil najosat"
+      },
+      {
+        "letter": "B",
+        "text": "og'ir najosat"
+      },
+      {
+        "letter": "C",
+        "text": "najosat emas"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 124,
+    "question": "Og'ir najosatni afv etiladigan miqdori qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "kiyimning 1/4 miqdorida"
+      },
+      {
+        "letter": "B",
+        "text": "kiyimning 1/3 miqdorida"
+      },
+      {
+        "letter": "C",
+        "text": "dirham miqdorida"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 125,
+    "question": "Og'ir najosatda afv qilinadigan dirham miqdori quyuq najosatda qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "bir misqol"
+      },
+      {
+        "letter": "B",
+        "text": "ikki misqol"
+      },
+      {
+        "letter": "C",
+        "text": "3 misqol"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 126,
+    "question": "Og'ir najosatda afv qilinadigan dirham miqdori suyuq najosatda qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "kaft miqdorining yarmi"
+      },
+      {
+        "letter": "B",
+        "text": "kaft miqdori"
+      },
+      {
+        "letter": "C",
+        "text": "bir misqol"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 127,
+    "question": "Ignaning uchiga o'xshab sachragan peshobning hukmi nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "najosat"
+      },
+      {
+        "letter": "B",
+        "text": "hech narsa"
+      },
+      {
+        "letter": "C",
+        "text": "makruh"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 128,
+    "question": "Najosatning ustiga suv tushsa pokmi yoki suvning ustiga najosat tushsa pokmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Najosatni ustiga suv tushsa pok"
+      },
+      {
+        "letter": "B",
+        "text": "Suvning ustiga najosat tushsa pok"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkisi ham nopok"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 129,
+    "question": "Tuzga aylanib ketgan eshak pokmi yoki tezakning kuli pokmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkisi ham pok"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkisi ham nopok"
+      },
+      {
+        "letter": "C",
+        "text": "Tuz pok, kul nopok"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 130,
+    "question": "Avra-astarli kiyimning bir tarafiga najosat tegsa, boshqa tarafida namoz o'qisa bo'ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bo'ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Bo'lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 131,
+    "question": "Quyidagilarning qay birida namoz o'qisa bo'lmaydi?\n1) Bir tarafida najas bor gilamning boshqa tarafida.\n2) Siqilsa qatra tomimaydigan, ammo najosatning bir oz hoʼli  zohir bo'lib turgan narsaning ustiga ho'l bo'yicha qo'yilgan kiyimda.\n3) Siqilsa qatra tomadigan narsaning ustiga qo'yilgan quruq kiyimda\n4) Tezak aralashgan loydan qilinib, qurib ketgan narsa ustiga qo'yilgan ho'l kiyimda\n5) Tezak aralashgan loydan qilinib, qurib ketmagan narsa ustiga quruqligicha qo‘yilgan kiyimda.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1, 3, 4"
+      },
+      {
+        "letter": "B",
+        "text": "1, 2, 4 g"
+      },
+      {
+        "letter": "C",
+        "text": "1, 3, 5"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 132,
+    "question": "Bug‘doyni tepalayotgan eshaklar unga bavl qilib yuborsa, bug‘doy qanday poklanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bug‘doyning hammasi yuviladi."
+      },
+      {
+        "letter": "B",
+        "text": "Bug‘doyning ayni bavl tushgan joyini yuvish kerak, yo‘qsa pok bo‘lmas."
+      },
+      {
+        "letter": "C",
+        "text": "Bug‘doyning bir qismini yuvishlik bilan yoki ketkazishlik bilan ham pok bo‘ladi"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 133,
+    "question": "Qaysi tahoratni buzuvchilardan so‘ng toshga o‘xshash narsa ila istinjo qilish sunnat emas?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "uyqu va yel chiqarish"
+      },
+      {
+        "letter": "B",
+        "text": "Agar najosat maxrajdan bir dirhamdan ko‘proq tarqalgan bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "A va B"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 134,
+    "question": "Istinjo o‘rnini yuvish?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Farz"
+      },
+      {
+        "letter": "B",
+        "text": "Odob"
+      },
+      {
+        "letter": "C",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 135,
+    "question": "Xaloda qiblaga qarash yoki unga orqasini qilish...?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Harom"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  }
+]
