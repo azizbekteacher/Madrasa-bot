@@ -1,0 +1,3686 @@
+[
+  {
+    "number": 1,
+    "question": "\"Bay\" sõzi luğatda qanday ma'noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Savdo"
+      },
+      {
+        "letter": "B",
+        "text": "Haj"
+      },
+      {
+        "letter": "D",
+        "text": "Tõğri javob yõq."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 2,
+    "question": "Bay shariy istelohda ma'nosi qanday ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir tomonninig roziligi"
+      },
+      {
+        "letter": "B",
+        "text": "Mutloq ayir boshlash."
+      },
+      {
+        "letter": "D",
+        "text": "Ikki tomonning õzaro roziligi ila bir molni ikkinchi molga ijob va qabul bilan ayyir boshlash"
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 3,
+    "question": "Bay qanday yuzaga keladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Õtgan zamon fe'lidagi ijob va qabul hamda kalomsiz oldi berdi bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Kelasi zamon fe'li va kalomsiz mutloq ayyir boshlash."
+      },
+      {
+        "letter": "D",
+        "text": "Ikkala javob ham tõğri"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 4,
+    "question": "Savdoda ikki tarafdan biri bir narsani taklif(ijob) etsa , ikkinchi taraf nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sotilyotgan narsani hammasini barcha bahosi ila oladi yokiy qabul qilmaydi."
+      },
+      {
+        "letter": "B",
+        "text": "Õzi hohlagan qismini oladi yokiy tark qiladi."
+      },
+      {
+        "letter": "D",
+        "text": "Tõğri javob yõq ."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 5,
+    "question": "Qachon oluvchi sotilyotgan narsaning bir qismini pulning bir qismi evaziga oladi ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mutloq savdoda"
+      },
+      {
+        "letter": "B",
+        "text": "Sotuvchi har birni narxi tayyin qilsa."
+      },
+      {
+        "letter": "D",
+        "text": "Tafavutli narsalarda."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 6,
+    "question": "Qachon savdoda iyjob botil bõladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Iyjob qiluvhi iyjobi qabul bôlmasdan gapidan qaytsa."
+      },
+      {
+        "letter": "B",
+        "text": "Ikkovidan bir majlisdan tursa."
+      },
+      {
+        "letter": "D",
+        "text": "Ikkala javob tõğri."
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 7,
+    "question": "Qachon bay lozib bõladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Iyjob va bir tamon roziligi topilsa"
+      },
+      {
+        "letter": "B",
+        "text": "Iyjob va qabul bõlsa."
+      },
+      {
+        "letter": "D",
+        "text": "Qabulni õzi topilsa kifoya."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 8,
+    "question": "Sotilyotgan narsa nima orqali bilinadi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ishora orqali."
+      },
+      {
+        "letter": "B",
+        "text": "Sifati va miqdorini zikir qilish sharti bilan."
+      },
+      {
+        "letter": "D",
+        "text": "Barcha javoblar tõğri."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 9,
+    "question": "Qachon sotilyotgan mahsulotning miqdori va sifatlari zikir qilinadi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mutloq bayda."
+      },
+      {
+        "letter": "B",
+        "text": "Salam bayda"
+      },
+      {
+        "letter": "D",
+        "text": "Ijara bayda"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 10,
+    "question": "Qanday tõlov bilan bay durust bõladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tõlovni õrnida tõlash."
+      },
+      {
+        "letter": "B",
+        "text": "Ma'lum  voqtdan keyin tõlash."
+      },
+      {
+        "letter": "D",
+        "text": "Ikkala holatda durust."
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 11,
+    "question": "Savdoda chamalab sotish mumkunmi.👍",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mutloq mumkin agar bir jinsdagi narsa bõlmasa."
+      },
+      {
+        "letter": "B",
+        "text": "Mumkun emas."
+      },
+      {
+        "letter": "D",
+        "text": "Har qanday holda durust."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 12,
+    "question": "Baho umumiy tarzda aytilganda qaysi pul birligi evaziga savdo bõladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yurda odatda rivoj topgan"
+      },
+      {
+        "letter": "B",
+        "text": "Mutloq sotuvchi naznidagi pul."
+      },
+      {
+        "letter": "D",
+        "text": "Mushtariy naznidagi pul."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 13,
+    "question": "Pul mutloq aytilsa yurtda istemoli bir hil bôlsa va pullarning moliyaviy quvvati har xil bõlsa nima bõladi",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bay botil bõladi."
+      },
+      {
+        "letter": "B",
+        "text": "Bay fosid bõladi."
+      },
+      {
+        "letter": "D",
+        "text": "Bay durust bõladi."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 14,
+    "question": "Donalab sotiladigan narsani har bir muncha deb sotsa va ularning orasida tafavut bõlsa savdo durustmi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Dursut emas."
+      },
+      {
+        "letter": "B",
+        "text": "Har birida durust."
+      },
+      {
+        "letter": "D",
+        "text": "Faqat bittasida durst."
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 15,
+    "question": "Agar sotilyotgan narsa donalab sotiladigan narsa bõlsa va ular orasida tafovut bõlsa savdo durustmi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mutloq durst emas."
+      },
+      {
+        "letter": "B",
+        "text": "Faqat bittasida durst."
+      },
+      {
+        "letter": "D",
+        "text": "Barchasida durust ."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 16,
+    "question": "Agar bir tõp narsaning yuz kilosini yuz tangaga deb sotsa va mol kam chiqsa nima bõldi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Molning hisasini oladi yokiy savdoni buzadi."
+      },
+      {
+        "letter": "B",
+        "text": "Savdo botil bõladi."
+      },
+      {
+        "letter": "D",
+        "text": "Pulini qaytarib oladi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 17,
+    "question": "Agar bir tõp narsaning yuz kilosini yuz tangaga deb sotsa va mol kõp chiqsa nima bõldi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sotuvchiga qaytarib beradi."
+      },
+      {
+        "letter": "B",
+        "text": "Õziga halol bõladi."
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa qilib yuboradi."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 18,
+    "question": "Agar bir õram narsaning yuz metiri  yuz tangaga deb sotsa va mol kõp chiqsa nima bõldi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Õziga olib qoladi."
+      },
+      {
+        "letter": "B",
+        "text": "Qaytarib beradi."
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa qilib yuboradi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 19,
+    "question": "Agar bir õram narsaning yuz metir  yuz tangaga deb sotsa va mol kam chiqsa nima bõldi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Aytilgan pulga oladi yoki tark qiladi."
+      },
+      {
+        "letter": "B",
+        "text": "Bay botil bõladi."
+      },
+      {
+        "letter": "D",
+        "text": "Hissasini oladi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 20,
+    "question": "Agar bir õram narsani har metirini paloncha deb sotgan bõlsa kõp chiqib qolsa nima bõladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qaytarib beradi"
+      },
+      {
+        "letter": "B",
+        "text": "Õzida olib qoladi."
+      },
+      {
+        "letter": "D",
+        "text": "Bay botil bõladi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 21,
+    "question": "Buğdoyni boshoğida , poliz ekinlarini bõsti bilan sotish joizmi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz emas"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat Buğdoy joiz."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 22,
+    "question": "Pishmagan yokiy endi pisha boshlagan mevani sotsa bõladimi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Durust."
+      },
+      {
+        "letter": "B",
+        "text": "Durust emas"
+      },
+      {
+        "letter": "D",
+        "text": "Pisha boshlaganda durst."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 23,
+    "question": "Pishmagan yokiy endi pisha boshlagan mevani sotishda nima vojib.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Vojiblik yõq."
+      },
+      {
+        "letter": "B",
+        "text": "Terib olish."
+      },
+      {
+        "letter": "D",
+        "text": "Daraxtda qoldirish."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 24,
+    "question": "Agar Pishmagan yokiy endi pisha boshlagan mevani sotishda taraxtda qoldirishni shart qilsa .",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Savdo fosid bõladi."
+      },
+      {
+        "letter": "B",
+        "text": "Savdo botil bõladi"
+      },
+      {
+        "letter": "D",
+        "text": "Tõğri bõladi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 25,
+    "question": "Xiyori shart tomonlarning qaysi biriga beriladi ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ikki tomonga."
+      },
+      {
+        "letter": "B",
+        "text": "Ikki tomon yokiy ikkisining biriga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat bir tomonga"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 26,
+    "question": "Xiyor shart necha kungacha beriladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "3 kun"
+      },
+      {
+        "letter": "B",
+        "text": "2 kun"
+      },
+      {
+        "letter": "D",
+        "text": "1 oygacha."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 27,
+    "question": "Agar xiyori shart 3 kundan kõproqga berilsa shart nima bõladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Shart botil bôlib ketadi."
+      },
+      {
+        "letter": "B",
+        "text": "Shart bõladi 3 kun xiyori bõladi."
+      },
+      {
+        "letter": "D",
+        "text": "Shart fosid bõlib ketadi."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 28,
+    "question": "Xaridor 3 kungacha yokiy kõproqda bahosini bermasa, bay bõlmasligini shart qilsa joiz bõladimi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz boladi."
+      },
+      {
+        "letter": "B",
+        "text": "Joiz emas."
+      },
+      {
+        "letter": "D",
+        "text": "Fosid bõladi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 29,
+    "question": "Qanday holatdagi shartda mol sotuvchining mulkidan chiqib ketadi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xiyorni sotuvchi talab qilsa."
+      },
+      {
+        "letter": "B",
+        "text": "Xiyorni oluvchi talab qilsa."
+      },
+      {
+        "letter": "D",
+        "text": "Hechkimdan chiqmaydi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 30,
+    "question": "Xiyor shartni sotuvchi talab qilgan bõlsa , shunda xaridorning qõlida savdo moli halok bõlsa  nima bõladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qiymatini tõlaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Kelishilgan pulni tõlaydi."
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa tõlamaydi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 31,
+    "question": "Qanday holatda mol sotuvchining mulkidan chiqadi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oluvchi xiyor shart olganda."
+      },
+      {
+        "letter": "B",
+        "text": "Sotuvchi xiyori shart olganda."
+      },
+      {
+        "letter": "D",
+        "text": "Mulkdan chiqmaydi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 32,
+    "question": "Agar oluvchi xiyor shartni olsa mol esa halok bõlsa nima bõladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayybga uchragani kabi baholashganini tulaydi."
+      },
+      {
+        "letter": "B",
+        "text": "Bozordagi narxida tõlaydi."
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa tõlamaydi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 33,
+    "question": "Qanday holatda xiyorga olingan narsa sotuvching mulkiga õtadi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sotuchi xiyor olganda"
+      },
+      {
+        "letter": "B",
+        "text": "Oluvchi xiyor olganda."
+      },
+      {
+        "letter": "D",
+        "text": "Hechqanday holatda kirmaydi."
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 34,
+    "question": "Fasx kim tomonidan va qanday amalga oshadi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xiyori shartni talab qiluvchi tomonidan muddat ichida xiyori shartga rozi bõluvchiga bildirish bilan ."
+      },
+      {
+        "letter": "B",
+        "text": "Xiyor oluvchining bildirishi hojati yõq."
+      },
+      {
+        "letter": "D",
+        "text": "Tõğri javob yõq."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 35,
+    "question": "Xiyor nimalar bilan soqit bõladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Muddatning õtishi."
+      },
+      {
+        "letter": "B",
+        "text": "Faqat roziligi bilan yokiy roziligiga dalolat qiladigan narsa bilan."
+      },
+      {
+        "letter": "D",
+        "text": "Ikkala javob ham tõğri."
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 36,
+    "question": "Xiyor tayyin nechtagacha bõladi .",
+    "options": [
+      {
+        "letter": "A",
+        "text": "3 tagacha"
+      },
+      {
+        "letter": "B",
+        "text": "4 tagacha"
+      },
+      {
+        "letter": "D",
+        "text": "5 tagacha."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 37,
+    "question": "Agar yozishni bilishni shart qilib sotib shart topilmasa .",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kelishilgan pulga oladi."
+      },
+      {
+        "letter": "B",
+        "text": "Kelishilgan  pulga qõshib oladi."
+      },
+      {
+        "letter": "D",
+        "text": "Kelishilgan pulga oladi yokiy tark qiladi."
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 38,
+    "question": "Xiyorni qaysi biri meros bõladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xiyori shart va xiyori rõya"
+      },
+      {
+        "letter": "B",
+        "text": "Xiyori ayyb va xiyori shart."
+      },
+      {
+        "letter": "D",
+        "text": "Xiyori ayyb va xiyori tayyin"
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 39,
+    "question": "Kõrmagan narsani sotib oluvchoda qanday xiyor bor.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xiyor rõya"
+      },
+      {
+        "letter": "B",
+        "text": "Xiyori shart"
+      },
+      {
+        "letter": "D",
+        "text": "Xiyori tayyin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 40,
+    "question": "Xiyori rõya qachongacha beriladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xiyori rõyani botil qiladigan narsa vujudga kelguncha."
+      },
+      {
+        "letter": "B",
+        "text": "Tijoratchilar naznida ayib bõladigan narsa vujudga kelguncha."
+      },
+      {
+        "letter": "D",
+        "text": "Ikkala javob ham tõğri."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 41,
+    "question": "Agar körmagan narsasini kõrishdan oldin olishga rozi bõlsa xiyor qoladimi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qolmaydi."
+      },
+      {
+        "letter": "B",
+        "text": "Qoladi."
+      },
+      {
+        "letter": "D",
+        "text": "Kõrgandan keyin qolmaydi."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 42,
+    "question": "Agar körmagan narsasini kõrishdan oldin olishdan bosh tortsa  joiz boladimi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz boladi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz  bõlmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Botil bõladi."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 43,
+    "question": "Xiyori rõya kimga beriladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xaridorga"
+      },
+      {
+        "letter": "B",
+        "text": "Sotuvchiga."
+      },
+      {
+        "letter": "D",
+        "text": "Ikkalasiga ham beriladi."
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 44,
+    "question": "Nima xiyori shart va xiyori rõyani botil qiladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xaridorning qõlida ayibga uchrashi."
+      },
+      {
+        "letter": "B",
+        "text": "Kõrmasdan oldin yoki keyin xiyor bermasdan sotish kabi boshqaga haqni vojib qiladigan tasarruf."
+      },
+      {
+        "letter": "D",
+        "text": "Ikkala javob ham tõğri."
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 45,
+    "question": "Nima xiyori rõyani faqat kõrgandan keyin botil qiladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ixtiyor ila sotish."
+      },
+      {
+        "letter": "B",
+        "text": "Baholashish va qõlga berilmagan hiba kabi boshqaga haqni vojin kilmaydigan tarruf."
+      },
+      {
+        "letter": "D",
+        "text": "Ikkala javob ham tõğri."
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 46,
+    "question": "Molnning qaysi qismini kôrish bilan xiyori rõya e'tiborga olinadi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Maqsad u bilan hosil bõladigan qismi"
+      },
+      {
+        "letter": "B",
+        "text": "Mutloq kõrish bilan."
+      },
+      {
+        "letter": "D",
+        "text": "Tõğri javob yõq."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 47,
+    "question": "Xayvoni qaysi qismini kõrish bilan xiyori rõya dagi maqsad rõyobga chiqadi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Beli va oyoqlari."
+      },
+      {
+        "letter": "B",
+        "text": "Mutloq tanasi."
+      },
+      {
+        "letter": "D",
+        "text": "Yuzi va orqasi."
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 48,
+    "question": "Belgili kiyimning qaysi qismini kõrish bilan xiyori rõya e'tibor olinadi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Belgilangan belgisi"
+      },
+      {
+        "letter": "B",
+        "text": "Mutloq õzini"
+      },
+      {
+        "letter": "D",
+        "text": "Egasini gapi e'tiborliy."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 49,
+    "question": "Xiyori rõya ni qabul qilib olish kim tomonidan amalga oshirilishi e'tiborliy.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tayyin qilingan vakil"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat õzi tomondan bõladi."
+      },
+      {
+        "letter": "D",
+        "text": "Oyila a'zolari tomonidan."
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 50,
+    "question": "Xiyor rõya da ko'zi ojiz kimsaning qaysi amallari e'tiborliy?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Siypalab , hidlab, tatib kõrishi."
+      },
+      {
+        "letter": "B",
+        "text": "Kõzi ojizga kõchmas mulkning oldida turib sofatlash."
+      },
+      {
+        "letter": "D",
+        "text": "Ikkala javob ham tõğri."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 51,
+    "question": "Bir kishi biror narsani oldin kõrgan bõlsayu,  sõngra sotib olganda u õzgargan bõlsa,  u uchun ixtiyor haqqi beriladimi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Haridorga ixtiyor haqqi beriladi."
+      },
+      {
+        "letter": "B",
+        "text": "Haridorni  ixtiyori qolmaydi ."
+      },
+      {
+        "letter": "D",
+        "text": "Bay fosid bõlib ketadi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 52,
+    "question": "Kimning savdo molining o‘zgargan-o‘zgarmagani haqidagi gapi qabul qilinadi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sotuvchining gapi"
+      },
+      {
+        "letter": "B",
+        "text": "Xaridorning gapi"
+      },
+      {
+        "letter": "C",
+        "text": "Ularning kelishuvi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 53,
+    "question": "Agar ikkovlari molning ko‘rilgani borasida ixtilof qilishsa, kimning ko‘rmaganligi haqidagi gapi qabul qilinadi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xaridorning gapi"
+      },
+      {
+        "letter": "B",
+        "text": "Sotuvchining gapi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat sud qarori bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 54,
+    "question": "Xaridor sotib olgan narsasida savdogarlar “bahosini pasaytiradi” deb aytadigan aybni topsa, uning qanday huquqlari bor?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Rad qilish va to‘liq bahosi evaziga sotib olish"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat rad qilish"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat savdoni bekor qilish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 55,
+    "question": "Savdoda nimalar qul uchun ayb hisoblanadi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qo‘chish; tushagida bavl (peshob) qilib qo‘yish; oqil yosh qulning o‘g‘riligi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat o‘g‘irlik"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tushagida peshob qilish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 56,
+    "question": "Quollardagi qaysi ayb yoshligida (oqil) alohida, katta bo‘lgandan keyin alohida ayb sifatida e’tibor qilinadi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "O‘g‘rilik"
+      },
+      {
+        "letter": "B",
+        "text": "Qo‘chish"
+      },
+      {
+        "letter": "C",
+        "text": "Peshob qilishi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 57,
+    "question": "Quollardagi qaysi ayb abadiy hisoblanadi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yosh qulning jinniyligi"
+      },
+      {
+        "letter": "B",
+        "text": "O‘g‘rilik"
+      },
+      {
+        "letter": "C",
+        "text": "Tushagida peshob qilish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 58,
+    "question": "Chü­rida og‘iz sasi, qultik sasi va zinokorlik ayb hisoblanadimi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, ayb hisoblanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qultik sasi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 59,
+    "question": "Qaysi nuqson chü­rilarda ayb bo‘lib, quollarda ayb hisoblanmaydi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zinodan tug‘ilishligi, og‘iz va qultik sasi va zinokorlik"
+      },
+      {
+        "letter": "B",
+        "text": "Tushagida peshob"
+      },
+      {
+        "letter": "C",
+        "text": "O‘g‘rilik"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 60,
+    "question": "Qaysi nuqsonlar qul va chü­ri uchun ham ayb hisoblanadi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikohli ekanligi va kofir ekanligi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat o‘g‘irlik"
+      },
+      {
+        "letter": "C",
+        "text": "Tushagida peshob"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 61,
+    "question": "Chü­rining xomiladorligi, istixozali ekanligi va 7 yoshli qizning hayz ko‘rmasligi ayb hisoblanadimi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, ayb hisoblanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat xomiladorlik"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 62,
+    "question": "Agar xaridorga qulning eski aybi ma'lum  bõlib qolsa nimalarning sodir bõlishi xaridorning zararni sotuvchidan qoplatib olishiga tõsqinlik qilmaydi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qulning vafot etishi"
+      },
+      {
+        "letter": "B",
+        "text": "Xaridor qulni xaqsiz ozod qilishi . Mudabbar qilish , chõridan farzand kõrish."
+      },
+      {
+        "letter": "D",
+        "text": "Barcha javob tõğri."
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 63,
+    "question": "Agar xaridorga tovarning (sotuvchining huzurida vujudga kelgan) eski aybi ma’lum bo‘lib qolsa, nimalarning sodir etilishi xaridorning zararini sotuvchidan qoplatib olishiga to‘sqinlik qiladi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xaridor haq evaziga qulni ozod qilishi; mukotab qilish; qatl qilish; uning ba’zisini yoki hammasini eb qo‘yishlik yoki kiyimni kiyib keyin yirtilishi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat qulni ozod qilish"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat kiyimni yirtish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 64,
+    "question": "Xaridor molni aybdor qilgandan keyin (sotuvchining huzurida) eski aybi ma’lum bo‘lsa, qanday hukm so‘bit bo‘ladi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xaridor zararni sotuvchidan qaytarib oladi, hamda sotuvchi aybdor molni qaytarib olib, pulni qaytaradi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat molni qaytaradi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat pulni qaytaradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 65,
+    "question": "Xaridorning huzurida yangi ayb paydo bo‘lgandan keyin narsani sotdi, keyin esa uning (sotuvchining huzurida paydo bo‘lgan) eski aybi ma’lum bo‘lsa, qaysi holatda zararni qoplatib oladi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "O‘zining molini aralashtirib keyin sotgan bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat molni sotgan bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat sotuvchi roziligi bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 66,
+    "question": "Xaridorning huzurida yangi ayb paydo bo‘lgandan keyin narsani sotdi, keyin esa uning (sotuvchining huzurida paydo bo‘lgan) eski aybi ma’lum bo‘lsa, qaysi holatda zararni qoplatib ololmaydi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "O‘zining molini aralashtirmay sotgan bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat molni aralashtirsa"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat sotuvchi roziligi bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 67,
+    "question": "Xaridor yong‘oq, tarvuz kabi narsalarni chaqqandan keyin uning (sotuvchining huzurida paydo bo‘lgan) eski aybi ma’lum bo‘lsa, qanday yo‘l tutiladi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qolgani foydalanishga yaroqli bo‘lsa, foydalan-ganini nuqsonini undiradi. Agar qolganining hammasi yoki ba’zisi foydalanishga yaroqli bo‘lmasa, hammasini qaytarib berib, pulini qaytarib oladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat foydalana oladigan qismini qaytaradi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat pulini qaytaradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 68,
+    "question": "Agar xaridor qulning qo‘chib ketganini da’vo qilsa, avvalo nima qilinadi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xaridor qulning qo‘chganligini dalil bilan isbotlaydi. Sotuvchi esa qulning xaridorning huzuridan qo‘chganligini bilishligi borasida qasam ichishdan bosh tortishi bilan isbot bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat sotuvchi javob beradi"
+      },
+      {
+        "letter": "C",
+        "text": "Xaridorga pul beriladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 69,
+    "question": "Xaridorning huzuridan qulning qo‘chganligini isbotlanganidan keyin da’voda nima qilinadi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xaridor qulning sotuvchining huzurida qo‘chganligi borasida hujjat keltiradi. Sotuvchi da’volashilayotgan qulni xaridorga sotib, topshirganligi va qul esa hech ham qo‘chmagani borasida qasam ichadi hamda bu da’vo bilan xaridorda pulni qaytarib olish huquqi yo‘qligi borasida sotuvchi qasam ichadi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat sotuvchi javob beradi"
+      },
+      {
+        "letter": "C",
+        "text": "Xaridor molni qaytaradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 70,
+    "question": "Qachon xaridorga moldagi ayb borasidagi da’vo sabab pulni qaytarish zimmaga yuklatilmaydi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Aybning yo‘qligi ma’lum bo‘lgunicha"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat mol sotilganidan keyin"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat sotuvchi roziligi bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 71,
+    "question": "Agar xaridorning hiëri ayb (aybi chiqsa qaytarib berishni sharti) bilan sotib olgan molini nima qilishi uning sotib olishga roziligi deb hisoblanadi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sotib olgandan keyin aybi ma’lum bo‘lgan molni davolashi va xaridor o‘zining ho‘jati uchun minishi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat molni qaytarib beradi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat pulini oladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 72,
+    "question": "Agar xaridorning hiëri ayb bilan sotib olgan molini nima qilishi uning sotib olishga roziligi deb hisoblanmaydi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xaridor sotuvchiga qaytarish uchun minishi yoki xaridor molning alafini (emishini) xarid qilib keltirish yoki su‘gorish uchun minishi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat molni qaytaradi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat pulini oladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 73,
+    "question": "Xaridor ikki qulni bir savdo bilan sotib olgandan keyin qullarning birida ayb borligi ma’lum bo‘ldi, shunda qaysi holatda bitta qulning o‘zini qaytarib berish mumkin bõlmay , kayliy va vazniy narsalar kabi ikkisini ham qaytaradi yokiy qabul qiladi ?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkisini ham qabz qilgan bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat birini qaytarish mumkin"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkisidan birini qabz qilgan bõlsa"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 74,
+    "question": "Xaridor qabz qilgach, qayli va vaznli narsalarning bir qismiga birov haqdor bo‘lib chiqsa, qanday hukm so‘bit bo‘ladi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Molning qolgan qismini qaytarib bermaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat molning qiymatini qaytaradi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat haqdor molni qaytaradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 75,
+    "question": "Nuqtalar o‘rniga mos jumlani qo‘ying: “Xaridor qabz qilgach, molning bir qismiga birov haqdor bo‘lib chiqsa, …ga xilof ularok, molning qolgan qismini qaytarib bermaydi”?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kiýmga"
+      },
+      {
+        "letter": "B",
+        "text": "Qurolga"
+      },
+      {
+        "letter": "C",
+        "text": "Molga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 76,
+    "question": "Sotuvchi savdo moli borasida har qanday aybdan o‘z zimmasini ozod qilgan savdo va sotuvchi savdo molidagi bor ayblarni aytmasdan qilingan savdo durust bo‘ladimi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har ikki holatda ham durust"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat molda"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qul bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 77,
+    "question": "Nima savdoda mol hisoblanmaydi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qon, ūlimtik va xur kimsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat mol"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qul"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 78,
+    "question": "Qon va ūlimtik kabi savdoda mol hisoblanmaydigan narsalar savdosining hukmi qanday?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Botil bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat mol qiymati bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat egalar bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 79,
+    "question": "Nima savdoda musulmon uchun qiymatsiz narsa hisoblanadi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hamr va tūñgiz"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat mol"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qul"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 80,
+    "question": "Qanday savdolar botil hisoblanadi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Musulmon uchun qiymatsiz bo‘lgan narsalarning savdosi; xurga qulni qo‘shib sotish; shartiy su‘yilganini ūlimtikka qo‘shib sotish"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat qul savdosi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat mol qiymati bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 81,
+    "question": "Xurmi qulga, yoki shartiy su‘yilganini ūlimtikka qo‘shib sotganda, har birining narxini alohida qilib sotsa, hukmi nima bo‘ladi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Barchasida savdo botil bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat qul qiymati hisoblanadi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat shartiy su‘yilgan hisoblanadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 82,
+    "question": "Mudabbarga yoki o‘ziga o‘xshash birovning qulga qo‘shib sotilgan qulning savdosi nima bo‘ladi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat o‘ziga tegishlisida durust bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat mol qiymati bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat haqdor bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 83,
+    "question": "Sotuvchi o‘z mulkini vakf mulkiga qo‘shib sotishi durust bo‘ladimi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat o‘ziga tegishli qismida durust bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat xaridor roziligi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat mol qiymati bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 84,
+    "question": "Agar molni xamr evaziga sotib olsa yoki uning aksini qilsa, savdo qanday bo‘ladi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Fосид bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Durust bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qul uchun"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 85,
+    "question": "Birovning mulki bo‘lmagan muboh narsalar (to‘rdagi dўlana, bodom va shu kabi barcha olilishi bilan mulk bo‘luvchi narsalar) savdosi joiz bo‘ladi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mulk qilinmagunicha joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Durust bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat mol qiymati bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 86,
+    "question": "Ovlanmagan hayvonlar kabi hiyla ishlatmasdan topishga qodir bo‘lilmagan narsalarni sotish joizmı?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mulk qilinmagunicha joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat mol bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qul bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 87,
+    "question": "Tomning yog‘ ustuni kabi topishirish bilan zarar etadigan narsalarni sotish joizmı?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Durust bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat mol qiymati bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 88,
+    "question": "Qorindagi xomila, sadafdagi lu’lu’ va elidagi sut kabi oqibati noaniq bo‘lgan va umuman noaniqligi nizoga sabab bo‘ladigan narsalarning savdosi joiz bo‘ladimi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Durust bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat mol qiymati bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 89,
+    "question": "Muzobana, mulomasa (ushlaganini olish qoidasi asosida savdo qilish), tosh tashlash, munobaza va muhoqola savdolari joizmi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat mol qiymati bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 90,
+    "question": "Muzobana qanday savdo?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Terib olingan xurmoni uning mislicha bo‘lgan daraxtda turgan xurmoga chamalab sotish"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat mol qiymati bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qul bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 91,
+    "question": "Yailovlarni sotish yoki ijaraga berish joizmi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkisi ham joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat sotish"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat ijaraga berish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 92,
+    "question": "Asalarini sotish joizmi?\nJavob:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, joiz"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q, joiz emas"
+      },
+      {
+        "letter": "C",
+        "text": "Bazida joiz"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 93,
+    "question": "Iqola qilishda qachon sotuvchi avvalgi narx mislidan kamroq pulni qaytarishi bilan ham joiz bõladi.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bu ish joiz emas."
+      },
+      {
+        "letter": "B",
+        "text": "Mol haridor qõlida aybga uchrasa."
+      },
+      {
+        "letter": "C",
+        "text": "Agar shart qilgan bõlsa."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 94,
+    "question": "Nonni bug‘doy yoki un evaziga ziyedasi bilan sotib olish (Imomayinning nazdilarida almashtirish) joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz bo‘ladi, lekin faqat naqd bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "Joiz bo‘ladi, garchi biri nasia bo‘lsa ham"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 95,
+    "question": "Bug‘doyni nimalar bilan savdosi umumán (nasia ham, tengma-teng ham, ortiqchasi ham) joiz emas?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Un yoki bug‘doyning talqoniga"
+      },
+      {
+        "letter": "B",
+        "text": "Har qanday mahsulot bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Go‘sht bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 96,
+    "question": "Kunjut qanday holatda o‘zining yog‘iga almashtirilsa (savdosi) joiz bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim joiz"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz emas, lekin yog‘ kunjutdagi narsadan (yog‘dan) ko‘proq bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tengma-teng bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 97,
+    "question": "Nonni qarzga olishida qanday e’tibor bilan olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Narx e’tibori bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Vazn e’tibori bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tengma-teng bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 98,
+    "question": "Kimlar orasida garchi riboning shartlari topilsa ham riba bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har bir musulmon orasida"
+      },
+      {
+        "letter": "B",
+        "text": "Qul va uning xojasi orasida va dor ul-harbda musulmon va harbiy o‘rtasida, lekin bugungi kunda dor ul-harbda ham riba bor"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qarz oluvchi bilan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 99,
+    "question": "Sotib olingan ko‘char mulkni qachon sotish joiz?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sotib olgandan darhol"
+      },
+      {
+        "letter": "B",
+        "text": "Qabz qilib olgandan so‘ng"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tengma-teng bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 100,
+    "question": "Sotilgan narsani xaridor qabz qilmasdan u sotuvchining huzurida bo‘qiy turganda, sotuvchi uni (sotilgan narsani) evazini tasarruf qilishi, narxini ko‘tarishi yoki tushurishi to‘g‘rimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, noto‘g‘ri"
+      },
+      {
+        "letter": "B",
+        "text": "Ha, to‘g‘ri"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tengma-teng bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 101,
+    "question": "Sotuvchi sotilgan narsani xaridor qabz qilishidan avval (garchi mol halok bo‘lgan bo‘lsa ham) unga ziyeda qilishi yoki kamaytirishi to‘g‘rimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, noto‘g‘ri"
+      },
+      {
+        "letter": "B",
+        "text": "Ha, to‘g‘ri"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tengma-teng bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 102,
+    "question": "Shafitsiga habar bermasdan sotuvchi bir molni sotdi, xaridor uni qabz qilmaganligi uchun sotuvchi uni narxini avvaliga arzonroq aytib, keyin qimmat aytdi. Shunda, uning shafitsi o‘z haqqini talab qilib chiqqanda qanday narx bilan sotib oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "O‘rtacha narx bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Eng arzon narxga chunki u haqqdor"
+      },
+      {
+        "letter": "C",
+        "text": "Eng qimmat narxga"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 103,
+    "question": "Bir xovuch donni ikki xovuchga, bir falsni (mayda tanğa chaqani) ikki falsga almashtirish joiz bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz, lekin bugungi kunda joiz emas"
+      },
+      {
+        "letter": "C",
+        "text": "Har doim joiz"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 104,
+    "question": "Go‘shtni hayvon evaziga sotish joiz bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tengma-teng bo‘lsa joiz"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 105,
+    "question": "Unni un evaziga sotish joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim joiz"
+      },
+      {
+        "letter": "B",
+        "text": "Tengma-teng bo‘lsagina joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Joiz emas"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 106,
+    "question": "Xul xurmoni nimalarga faqat tengma-teng qilib sotish joiz?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Un evaziga"
+      },
+      {
+        "letter": "B",
+        "text": "Xul va quruq xurmo evaziga"
+      },
+      {
+        "letter": "C",
+        "text": "Har qanday meva bilan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 107,
+    "question": "Uzumni nimalarga faqat tengma-teng qilish sharti bilan sotsa joiz?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Un va bug‘doyga"
+      },
+      {
+        "letter": "B",
+        "text": "Uzum va mayizga"
+      },
+      {
+        "letter": "C",
+        "text": "Go‘sht va sutga"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 108,
+    "question": "Xul bug‘doyni yoki namlanib qolgan bug‘doyni nimalar bilan faqat tengma-teng bo‘lish sharti ila savdo qilsa joiz bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har qanday mahsulot bilan"
+      },
+      {
+        "letter": "B",
+        "text": "O‘zaro o‘xshashlari yoki quruq bug‘doy evaziga savdo qilsa joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat un bilan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 109,
+    "question": "Ivitilgan xurmo yoki ivitilgan mayizni nimalar bilan faqat tengma-teng bo‘lish sharti ila savdo qilsa joiz bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Go‘sht bilan"
+      },
+      {
+        "letter": "B",
+        "text": "O‘zaro o‘xshashlarining evaziga; quruq xurmo va quruq mayiz evaziga; quruq xurmo va uzum evaziga"
+      },
+      {
+        "letter": "C",
+        "text": "Har qanday mahsulot bilan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 110,
+    "question": "Bir hayvonning go‘shtini boshqa turdagi hayvonning ortiqroq go‘shti evaziga sotib olish (almashtirish) joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tengma-teng bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 111,
+    "question": "Bir hayvonning sutini boshqa turdagi hayvonning ortiqroq suti evaziga sotib olish (almashtirish) joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tengma-teng bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 112,
+    "question": "Daq‘l (past navli) xurmoning sirkasini ortiqcha uzum sirkasi evaziga sotib olish (almashtirish) joiz bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat meva bilan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 113,
+    "question": "Charvining ortiqroq dumba yoki go‘sht evaziga sotib olish (almashtirish) joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tengma-teng bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 114,
+    "question": "Qarz va dayn (narsa evaziga berilishi kerak bo‘lgan pul) dan qay biriga muddat belgilash durust?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qarzga"
+      },
+      {
+        "letter": "B",
+        "text": "Daynga"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tengma-teng"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 115,
+    "question": "Xovlining savdosida nimalar hovlidan hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat bino va devorlar"
+      },
+      {
+        "letter": "B",
+        "text": "Bino, kalitlar, bolaxona va tahoratxona"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat daraxtlar va bog‘"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 116,
+    "question": "Qachon eshik ustidagi soyabon ham hovlidan deb e’tibor qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim hisoblanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Sotuvchi “hovlini unga oid barcha haq bilan sotdim” deb sotganida yoki “hovlini undagi katta-yo kichik narsalari bilan sotdim” deb sotganida"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat uying ichidagi narsalar bilan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 117,
+    "question": "Erni sotganda unga nimalar kiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat bino"
+      },
+      {
+        "letter": "B",
+        "text": "Daraxtlari"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat yerning markazi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 118,
+    "question": "Daraxtni sotganda uning mevalari ham kiradimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, avtomatik kiradi"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q, kirmaydi, lekin shart qilinsa kiradi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat yetilgan mevalar"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 119,
+    "question": "Uyini sotganda bolaxona (yuqori qavat) ham kiradimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, avtomatik kiradi"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q, kirmaydi, faqat ahdda shart qilinsa kiradi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat pastki qavat"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 120,
+    "question": "Manzil (gurar joy)ni sotganda nimalar faqat ahdda zikr qilinishi bilan, ijaraga berganda esa ahdda zikr qilmasa ham unga to‘g‘ri bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bino va daraxtlar"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘l va hovuzlar"
+      },
+      {
+        "letter": "C",
+        "text": "U uchun bo‘lgan yo‘l, shirbi (suv yo‘li) hamda ariqalari"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 121,
+    "question": "Xaridorning huzurida tug‘gan chu’riga boshqa (eski egasi) ega chiqsa, qaysi holatda eski ega ya’ni sotuvchi chu’rining bolasini ham oladi va qaysi holatda olmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim oladi"
+      },
+      {
+        "letter": "B",
+        "text": "Eski ega baiyina (hujjat) bilan ega chiqsa oladi; agar xaridorning iqrori bilan ega bo‘lsa bolani ololmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat xaridor ruxsati bilan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 122,
+    "question": "Boshqasi uning mulkini sotib yuborgan mulk egasida qanday huquq bor?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sotuvchini jazolash"
+      },
+      {
+        "letter": "B",
+        "text": "Savdoni buzish"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat shartnoma bekor qilish"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 123,
+    "question": "Qachon boshqa uning nomidan sotgan mulkdorning sotilgan moli borasidagi ijzosi (savdoning yurizishga roziligi) durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat xaridor rozi bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki ahd qiluvchi hayot bo‘lsa, sotiladigan narsa va shuningdek pul savdoga yarqli mol sifatida bo‘qiy turgan bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat mol zaxirada bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 124,
+    "question": "Fuzuliy tomonidan mulki sotilgan mulkdor savdoga ijzozat bergandan keyin pul sotuvchi (fuzuliy) uchun nima bo‘ladi, ijzozat beruvchi mulkdor uchinchi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sotuvchiga mulk, ijzozat beruvchiga pul"
+      },
+      {
+        "letter": "B",
+        "text": "Sotuvchiga omonat, ijzozat beruvchiga mulk"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat sotuvchi va xaridor o‘rtasida"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 125,
+    "question": "Boshqa mulkdorning mulkini sotgan fuzuliy (sotuvchi) da ham fasx (savdoni buzish) huquqi bormi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, huquq yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Huquqi bor, mulkdor ijzozat berishidan oldin"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat xaridor rozi bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 126,
+    "question": "Bir kishi fosib (birovning mulkini tortib olgan kishi) dan qulni xarid qilib, uni ozod qilsa, so‘ngra qulning mavlosi fosibini qulni sotganligiga ijzozat bersa, qanday hukm bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qul ozod bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Qul ozod bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qisqa muddatda ozod bo‘ladi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 127,
+    "question": "Adxam fosib (birovning mulkini tortib olgan kishi) dan qulni xarid qilib, uni boshqa bir kishiga sotsa, so‘ngra qulning mavlosi fosibini qulni sotganligiga ijzozat bersa, Adxamdan qulni sotib olgan kishining savdosi joiz bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, umuman joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Adxamni qulni sotib olishi joiz bo‘ladi, undan sotib olgan kishining savdosi emas"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat Adxam rozi bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 128,
+    "question": "“Salam” so‘zi lug‘atda qanday ma’noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Salomlashish"
+      },
+      {
+        "letter": "B",
+        "text": "Taslim qilish, topshirish"
+      },
+      {
+        "letter": "C",
+        "text": "Qabul qilmaslik"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 129,
+    "question": "“Salam” so‘zi shar’iy istilohda qanday ma’noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Molni ijaraga berish"
+      },
+      {
+        "letter": "B",
+        "text": "Zimmadagi vasf qilingan molning qiymatini oldindan berishdir"
+      },
+      {
+        "letter": "C",
+        "text": "Molni sotib olish"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 130,
+    "question": "Salam savdosi nimalarda durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat donalar va mevalarda"
+      },
+      {
+        "letter": "B",
+        "text": "Miqdori va sifati ma’lum, narxlangan qaysi va vaznli kabi narsalarda; uzunligi, eni hamda yupqa-kalinligi bayon qilingan ziro‘ bilan o‘lchanadigan kiyimga"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qimmatbaho buyumlar"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 131,
+    "question": "Salam savdosi nimalarda durust bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hayvonlar, ularning kalla-pochalari va terilari hamda javoriqlarida miqdorini bilib bo‘lmaydigan narsalar"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat donalar"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat mevalar"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 132,
+    "question": "Salamga qo‘yiladigan narsaning shartlari qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat miqdori ma’lum bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Salamga qo‘yiladigan narsaning “bug‘doy” deyish kabi jinsining bay’oni; “suforiladigan” deyish kabi navining bay’oni; “jayiid-yaxshisi” deyish kabi sifatining bay’oni"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat narxi belgilansa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 133,
+    "question": "Salam savdosida eng kam muddat qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir hafta"
+      },
+      {
+        "letter": "B",
+        "text": "Bir oy"
+      },
+      {
+        "letter": "C",
+        "text": "Uch oy"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 134,
+    "question": "Salamga qo‘yiladigan narsaning evaziga beriladigan sarmoyaning shartlari qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat narxi ma’lum bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Qayliy, vazniy va adadiy narsalarda sarmoyaning qiymatining bay’oni"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tengma-teng bo‘lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 135,
+    "question": "Tashish uchun xarajat ketadigan narsalarda topshiriladigan joyning bay’oni ham alohida shart hisoblanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, alohida shart hisoblanmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Ha, hisoblanadi (Imom Abu Hanifa roҳimahullohning nazdilarida)"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat yetkazib berilganda"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 136,
+    "question": "Kelishilgan salam savdosining bo‘qiy qolishligining sharti nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xaridor to‘lovni oldindan bersa"
+      },
+      {
+        "letter": "B",
+        "text": "Taraflar bir-biridan ayrilishidan oldin sarmoyani qo‘lga olishi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat narx belgilansa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 137,
+    "question": "Salam savdosida sarmoyaning bir qismini naqd, qolgan qismini dayn (keyin berish) qilsa, kelishilgan (berilishi kerak bo‘lgan) salam molidan qanchasi botil bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hammasi botil bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Dayn (keyin berishini aytgan) qilgan molning hissasi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat yarim hissasi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 138,
+    "question": "Sarmoya va salam qilingan savdo molida qachon tasarruf durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat naqd berilganda"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat dayn qilinganida"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkisida ham qabz qilgandan keyin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 139,
+    "question": "Muomalada bo‘ladimi yoki bo‘lmaydimi muddati belgilangan istisno (bir narsani yasab berish) nima hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Savdo"
+      },
+      {
+        "letter": "B",
+        "text": "Salam"
+      },
+      {
+        "letter": "C",
+        "text": "Ijaraga berish"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 140,
+    "question": "Muomalada bor narsani muddati belgilamasdan yasab berishga kelishish, nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Salam"
+      },
+      {
+        "letter": "B",
+        "text": "Savdo"
+      },
+      {
+        "letter": "C",
+        "text": "Ijara"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 141,
+    "question": "Muomalada bor narsani muddati belgilamasdan qilingan istisno shartnomasini tuzganidan keyin, mahsulotni tayyorlovchi yoki tayyorlatuvchi tonishi mumkinmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, tanishi mumkin"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkisi ham tonishi mumkin emas (hunarmand majburlanadi va buyurtmachi buyurtmasidan qaytmaydi)"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tayyorlovchi tanishi mumkin"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 142,
+    "question": "Istisno (hunarmandning nimadir yasab sotishi) savdosida savdolashiladigan narsa (mab’û) nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yasalgan sotilayotgan narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Buyurtma berilgan narsa"
+      },
+      {
+        "letter": "C",
+        "text": "Har qanday mahsulot"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 143,
+    "question": "Istisno savdosida hunarmand birov yasagan yoki o‘zi oldindan yasab qo‘ygan narsasini keltirib, uni buyurtmachiga sotsa durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Sotsa durust bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat narx belgilansa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 144,
+    "question": "Istisno savdosida yasalayotgan narsalar uning buyurtmachisiga qachon tayin topadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hunarmand xohlasa"
+      },
+      {
+        "letter": "B",
+        "text": "Buyurtmachi hunarmand yasalgan narsasini ixtiyor qilgachina tayin topadi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tugallanganda"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 145,
+    "question": "Hunarmand yasalgan narsasini buyurtmachisi ko‘rishidan oldin boshqasiga sotsa durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Ha, durust bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat narx belgilansa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 146,
+    "question": "It va yiqitqich hayvonlarni sotsa bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat o‘rgatilganlari"
+      },
+      {
+        "letter": "B",
+        "text": "O‘rgatilganmi yoki yo‘q sotsa bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech qachon"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 147,
+    "question": "Savdoda zimmiylar kimlar bilan teng huquqda?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har bir shaxs bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Musulmonlar bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat savdogar bilan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 148,
+    "question": "Zimmiylarning o‘zlari uchungina qimmatli hisoblangan hamr va tŭngiz musulmonlar uchun ham qimmatli bo‘lgan qaysi qiymiy va misliy narsalar e’tiborida bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Pul va oltin"
+      },
+      {
+        "letter": "B",
+        "text": "Sirka va qo‘y"
+      },
+      {
+        "letter": "C",
+        "text": "Har qanday mol-mulk"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 149,
+    "question": "Sochilgan dirhamlar birovning kiyimining ustiga tushsa, qachon unga egalik qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kiyimni dirham uchun yegan bo‘lsa va dirham tushgandan keyin uni yig‘ib olsa"
+      },
+      {
+        "letter": "B",
+        "text": "Dirham tushganda avtomatik"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat kiyim egasi rozi bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 150,
+    "question": "Sochilgan dirhamlar birovning kiyimining ustiga tushsa, qachon unga kiyimning egasi egalik qilolmaydi, balki kim bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim avtomatik egasi"
+      },
+      {
+        "letter": "B",
+        "text": "Kiyimni dirham uchun yegan bo‘lmasa va dirham tushgandan keyin uni yig‘ib olmasa"
+      },
+      {
+        "letter": "C",
+        "text": "Xaridor"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 151,
+    "question": "Muboh narsalar (asaldan boshqa), masalan: birovning yerida qushlar qo‘ygan tuxum yer egasiniki bo‘lishi uchun qanday shart qo‘yiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat uy egasi tasdiqlasa"
+      },
+      {
+        "letter": "B",
+        "text": "Ayni o‘sha narsa uchun yerni tayyorlab qo‘ygan bo‘lishi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat yetkazib berilganda"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 152,
+    "question": "“Sarf” so‘zi lug‘atda qanday ma’noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sotib olish"
+      },
+      {
+        "letter": "B",
+        "text": "Ko‘chirish"
+      },
+      {
+        "letter": "C",
+        "text": "Yetkazib berish"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 153,
+    "question": "“Sarf” so‘zi shar’iy istilohda qanday ma’noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Molni ijaraga berish"
+      },
+      {
+        "letter": "B",
+        "text": "Naqd pulni naqd pulga, xoh bir jinsdan bo‘lsin, xoh turli jinsdan bo‘lsin, sotishdir"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat pul almashtirish"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 154,
+    "question": "Pul almashtirish durust bo‘lishi uchun nima shart?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faol bank orqali"
+      },
+      {
+        "letter": "B",
+        "text": "Ajrashmasdan turib ikki tarafdan qo‘lma-qo‘l oldi-berdi bo‘lishi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat elektron pul bilan"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 155,
+    "question": "Sarf aqdini qiluvchi tomonlarning biri kelishilgan pulning ba’zisini topshursa, sarf aqdi durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, butun pul berilmasa bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Topshirgan qismida durust bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qolgan qism berilganda"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 156,
+    "question": "Bir kishi kumush idishni pul qilishga kelishib, idishni topshirdi, lekin xaridor idish bahosining ba’zisini berib ajralishdilar, bas, qanday hukm bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sarf aqdi butunlay durust"
+      },
+      {
+        "letter": "B",
+        "text": "Sarf aqdi pul qabz qilinmagan qismida botil bo‘lib, ikki tomon idishdagi haqda sheriklarga aylanadilar"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat idish qiymati kelishilganda"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 157,
+    "question": "Tillasini ajratib olish zararsiz bo‘lgan tilla bilan bezatilgan qilichni egasi mutloq lafz bilan sarf qilsa, nimaga ko‘ra sarf durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qilich egasi pul olgan bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Berilayotgan evaz bezakli qilichning tillasiga ko‘ra durust bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat zargarning so‘ziga ko‘ra"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 158,
+    "question": "Tillasini ajratib olish zararsiz bo‘lgan (tilla bilan bezatilgan) qilichni egasi mutloq lafz bilan sarf qilganda, qilich egasi aqdga ko‘ra evazni olmasa, qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sarf durust bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Berilayotgan evaz bezakli qilichning tillasiga ko‘ra sarf botil bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat zargarning so‘ziga ko‘ra"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 159,
+    "question": "Tillasini ajratib olish zarar bilan bo‘lgan (tilla bilan bezatilgan) qilichni egasi mutloq lafz bilan sarf qilganda, qilich egasi aqdga ko‘ra hech narsa olmasa qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sarf durust bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat qisman botil bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Aqd umuman botil bo‘ladi"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 160,
+    "question": "Shufa nima ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mushtariyning zarariga sotib olganining misliga aqorni qaytarib olish"
+      },
+      {
+        "letter": "B",
+        "text": "Evassiz aynni mulk qilish"
+      },
+      {
+        "letter": "D",
+        "text": "ikki aqlashuvchi borasida fasxdir"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 161,
+    "question": "Shufa haqqi kimda kuchliroq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yonqoshnida"
+      },
+      {
+        "letter": "B",
+        "text": "mulkdagi sherikda"
+      },
+      {
+        "letter": "D",
+        "text": "Eshigi boshqa kochada bolgan qoshni"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 162,
+    "question": "Shufa haqqi qachon talab qilinishi kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "bilgan paytidagi majlisga qaytlanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqatgina qozining huzurida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 163,
+    "question": "Shufa haqqi qancha muddatda kechikishi joiz ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1 yil"
+      },
+      {
+        "letter": "B",
+        "text": "4 oy"
+      },
+      {
+        "letter": "D",
+        "text": "1 oy"
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 164,
+    "question": "Shafi uchun qanday huquqlar bor?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hiyori shart"
+      },
+      {
+        "letter": "B",
+        "text": "Hiyori ruya va ayb"
+      },
+      {
+        "letter": "D",
+        "text": "xech qanday huquq yoq"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 165,
+    "question": "Sotib olingan mulking pulida kimning gapi e'tiborli ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "shafi"
+      },
+      {
+        "letter": "B",
+        "text": "mushtariy"
+      },
+      {
+        "letter": "D",
+        "text": "boyi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 166,
+    "question": "Mushtariy pulni iddao qilsa boyi undan puldan kamrogini aytsa kimning gapi etiborli ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "mushtari"
+      },
+      {
+        "letter": "B",
+        "text": "boyi"
+      },
+      {
+        "letter": "D",
+        "text": "shafi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 167,
+    "question": "Sotib olganda kegin kimning gapi e'tiborli",
+    "options": [
+      {
+        "letter": "A",
+        "text": "mushtari"
+      },
+      {
+        "letter": "B",
+        "text": "boyi"
+      },
+      {
+        "letter": "D",
+        "text": "shafi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 168,
+    "question": "Agar boyi mushtariga uyni boshqa uyga almashtirsa shofe shufani shu xolatda talab qilsa pulni qanday tolaydi ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "boyini uyi  miqdorida"
+      },
+      {
+        "letter": "B",
+        "text": "mushtariyning uyi miqdorida"
+      },
+      {
+        "letter": "D",
+        "text": "qozi hukm qilgan miqdorda tolaydi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 169,
+    "question": "xibada shufa xaqqi bormi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yoq"
+      },
+      {
+        "letter": "B",
+        "text": "bor"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 170,
+    "question": "Daraxtlarda va ekinda shufa xaqqi bormi",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yoq"
+      },
+      {
+        "letter": "B",
+        "text": "bor"
+      },
+      {
+        "letter": "D",
+        "text": "agar qaydlansa bor"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 171,
+    "question": "Shufa xaqqi qaysi orinlarda botil boladi ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "baydan oldi shufa xaqini topshirsa"
+      },
+      {
+        "letter": "B",
+        "text": "baydan kegi shufa xaqini topshirsa"
+      },
+      {
+        "letter": "D",
+        "text": "mushtari o'lsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 172,
+    "question": "Shufa xaqi qaysi korinishda botil bolmaydi",
+    "options": [
+      {
+        "letter": "A",
+        "text": "shofe sulh qilsa"
+      },
+      {
+        "letter": "B",
+        "text": "shofe o'lsa"
+      },
+      {
+        "letter": "D",
+        "text": "mushtari o'lsa"
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 173,
+    "question": "Bir uyni 5 ta kishi sotib olsa\nShofe shafi 1tasini xissasini talab qila oladimi? Aksidachi ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1chisi joiz 2 chisi joizmas"
+      },
+      {
+        "letter": "B",
+        "text": "1chisi joizmas 2chsi joiz"
+      },
+      {
+        "letter": "D",
+        "text": "mutloq joiz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 174,
+    "question": "Qismat nima ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "tayin topmagan xaqni tayin toptirish"
+      },
+      {
+        "letter": "B",
+        "text": "evassiz aynni mulk qilishdir"
+      },
+      {
+        "letter": "D",
+        "text": "ikki ahdlashuvchining ahdini fasq qilishdir"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 175,
+    "question": "Qismat qanday mollarda joiz",
+    "options": [
+      {
+        "letter": "A",
+        "text": "misli va vazni"
+      },
+      {
+        "letter": "B",
+        "text": "misli va adadi tafavutli"
+      },
+      {
+        "letter": "D",
+        "text": "faqat tafavutli"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 176,
+    "question": "Taqsimlovchining ulishi kim tamonida berilishligi mustaxabdir",
+    "options": [
+      {
+        "letter": "A",
+        "text": "taqsimlovchilad tamonidan"
+      },
+      {
+        "letter": "B",
+        "text": "baytul mol"
+      },
+      {
+        "letter": "D",
+        "text": "qozi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 177,
+    "question": "Taqsimlovchilar taqsimlovchiga ajr bersa joizmi",
+    "options": [
+      {
+        "letter": "A",
+        "text": "joiz"
+      },
+      {
+        "letter": "B",
+        "text": "qaydlansa joiz"
+      },
+      {
+        "letter": "D",
+        "text": "joizmas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 178,
+    "question": "Taqsimlovchilar taqsimlovchiga qanday korinishda ajr berishadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "taqsimlanayotgan narsadagi ulishga kora"
+      },
+      {
+        "letter": "B",
+        "text": "taqsimlovchilar adadiga kora"
+      },
+      {
+        "letter": "D",
+        "text": "ajr bermaydi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 179,
+    "question": "Taqsimlanilgan mulkda taqsim qilinganlardan biri xissasi kamligi sababli zarar korsa qaytta taqsimlanishligi joizmi ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "joiz"
+      },
+      {
+        "letter": "B",
+        "text": "joizmas"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 180,
+    "question": "Qulda javohirlarda va hammomda taqsimlanishlilik qanday boladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "taqsimlanmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "agar rozi bolishsagina taqsimlanadi"
+      },
+      {
+        "letter": "D",
+        "text": "mutloq taqsimlanishlilik joiz"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 181,
+    "question": "Mushtarak bolga mulkda yosh bola ham sherik bolib qolsa taqsim qilishlik joizmi ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "taqsimlanmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "agar rozi bolishsagina taqsimlanadi"
+      },
+      {
+        "letter": "D",
+        "text": "mutloq taqsimlanishlilik joiz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 182,
+    "question": "Meros xorlar bu zaydni merosi deb davo qilishsa meros taqsim qilinadimi ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "taqsim qilimmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "vorislari va zaydni olganiga dalil keltirilsa taqsimlanadi"
+      },
+      {
+        "letter": "D",
+        "text": "mutloq taqsimlash joiz"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 183,
+    "question": "Taqsimlanilgan mulk taqsimlanilganlarning biri ga suv kelmaslilik jihatida zarar bersa qaytta taqsimlaniladimi ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "taqsim qilinadi"
+      },
+      {
+        "letter": "B",
+        "text": "taqsimlanilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 184,
+    "question": "Umumiy moldan bazisi tayin topmagan narsada xaq talab qilinsa fasq qilinadmi",
+    "options": [
+      {
+        "letter": "A",
+        "text": "fasq qilinadi"
+      },
+      {
+        "letter": "B",
+        "text": "fasq qilinmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "hujjat keltirilsa qilinadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 185,
+    "question": "Uyni qulning xizmatini navbatlashish dursmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "mutloq saxix"
+      },
+      {
+        "letter": "B",
+        "text": "1chisida joiz 2 chsida joizmas"
+      },
+      {
+        "letter": "D",
+        "text": "2 chisida joiz 1 chsida joizmas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  }
+]

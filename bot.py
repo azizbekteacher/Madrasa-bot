@@ -54,12 +54,25 @@ CATALOG = {
             "muxtasar": {
                 "title": "📖 Muxtasarul Viqoya",
                 "sections": {
-                    "tahorat": {
-                        "title": "💧 Tahorat bobi",
-                        "file": "tahorat.json",
-                    },
-                    # Boshqa boblar kelajakda shu yerga qoʻshiladi
-                    # "namoz": {"title": "🕌 Namoz bobi", "file": "namoz.json"},
+                    "tahorat": {"title": "1. 💧 Tahorat bobi", "file": "tahorat.json"},
+                    "namoz": {"title": "2. 🕌 Namoz bobi", "coming_soon": True},
+                    "zakot": {"title": "3. 💰 Zakot bobi", "file": "zakot.json"},
+                    "roza": {"title": "4. 🌙 Roza bobi", "file": "roza.json"},
+                    "xajj": {"title": "5. 🕋 Xajj bobi", "file": "xajj.json"},
+                    "nikoh": {"title": "6. 💍 Nikoh bobi", "file": "nikoh.json"},
+                    "rizoat": {"title": "7. 🤱 Rizoat bobi", "coming_soon": True},
+                    "taloq": {"title": "8. 💔 Taloq bobi", "file": "taloq.json"},
+                    "qasamlar": {"title": "9. 🤝 Qasamlar bobi", "file": "qasamlar.json"},
+                    "bay": {"title": "10. 🛒 Bay va Shuf'a bobi", "file": "bay.json"},
+                    "qismat": {"title": "11. 📜 Qismat va Hiba bobi", "file": "qismat.json"},
+                    "oriya": {"title": "12. 🏷️ Oriya, Vadi'a, G'osb va Rohn bobi", "coming_soon": True},
+                    "kafolat": {"title": "13. 🖋️ Kafolat, Havola, Vakolat bobi", "coming_soon": True},
+                    "shirkat": {"title": "14. 🤲 Shirkat, Muzoroba, Muzoro'a va Ihyou Mavat bobi", "coming_soon": True},
+                    "vaqf": {"title": "15. 🌿 Vaqf, Karohiyat, Ashriba bobi", "coming_soon": True},
+                    "zabaih": {"title": "16. 🐑 Zabaih, Udhiya, Ov (Soyd) bobi", "coming_soon": True},
+                    "luqota": {"title": "17. 📂 Luqota, Mafqud, Qazo bobi", "coming_soon": True},
+                    "shahodat": {"title": "18. ⚖️ Shahodat, Iqror, Da'vo bobi", "coming_soon": True},
+                    "haddlar": {"title": "19. 🔒 Haddlar, O'g'rilik bobi", "coming_soon": True},
                 },
             },
         },
@@ -320,6 +333,10 @@ async def cb_section(cb: CallbackQuery):
     section = CATALOG[subject_key]["books"][book_key]["sections"].get(section_key)
     if not section:
         await cb.answer("Boʻlim topilmadi", show_alert=True)
+        return
+
+    if section.get("coming_soon"):
+        await cb.answer("Bu boʻlim hozircha tayyor emas. Tez orada qoʻshiladi! ⏳", show_alert=True)
         return
 
     questions = load_questions(section["file"])

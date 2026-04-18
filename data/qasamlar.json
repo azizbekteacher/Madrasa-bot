@@ -1,0 +1,4762 @@
+[
+  {
+    "number": 1,
+    "question": "“Qasam” so‘zi lug‘atda qanday ma’noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Chap tomon va kuchsizlik"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat qasam ichish ma’nosi"
+      },
+      {
+        "letter": "C",
+        "text": "O‘ng tomon, o‘ng qo‘l, quvvat"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat diniy amal"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat ibodat turi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 2,
+    "question": "“Qasam” so‘zi shar’iy istilohda qanday ma’noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oddiy gapni tasdiqlash"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat qilish"
+      },
+      {
+        "letter": "C",
+        "text": "Alloh taoloning ismi yoki sifati bilan bir ishni ta’kidlash"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat duo qilish"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat guvohlik berish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 3,
+    "question": "Shariatda hukm qilmoq uchun tartiblangan qasam necha qismdan iborat?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "2 ta"
+      },
+      {
+        "letter": "B",
+        "text": "4 ta"
+      },
+      {
+        "letter": "C",
+        "text": "3 ta: yolg‘on, behuda, mun’aqid"
+      },
+      {
+        "letter": "D",
+        "text": "5 ta"
+      },
+      {
+        "letter": "E",
+        "text": "1 ta"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 4,
+    "question": "Bir ishni o‘tgan zamonda qasddan yolg‘on gapirib qasam ichsa qanday qasam bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Behuda qasam"
+      },
+      {
+        "letter": "B",
+        "text": "Mun’aqid qasam"
+      },
+      {
+        "letter": "C",
+        "text": "Yolg‘on qasam (gunohkor bo‘ladi)"
+      },
+      {
+        "letter": "D",
+        "text": "Mubah qasam"
+      },
+      {
+        "letter": "E",
+        "text": "Mustahab qasam"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 5,
+    "question": "Bir narsani o‘tgan zamonda haq deb o‘ylab qasam ichsa, lekin noto‘g‘ri chiqsa qanday qasam bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yolg‘on qasam"
+      },
+      {
+        "letter": "B",
+        "text": "Mun’aqid qasam"
+      },
+      {
+        "letter": "C",
+        "text": "Behuda qasam (afv umid qilinadi)"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforatli qasam"
+      },
+      {
+        "letter": "E",
+        "text": "Harom qasam"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 6,
+    "question": "Kelasi zamonda qilish yoki qilmaslikka ichilgan qasam qanday qasam hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Behuda qasam"
+      },
+      {
+        "letter": "B",
+        "text": "Yolg‘on qasam"
+      },
+      {
+        "letter": "C",
+        "text": "Mun’aqid (bog‘langan) qasam"
+      },
+      {
+        "letter": "D",
+        "text": "Makruh qasam"
+      },
+      {
+        "letter": "E",
+        "text": "Mubah qasam"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 7,
+    "question": "Kishi qachon qasamida kafforat berishi lozim bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat qilsa"
+      },
+      {
+        "letter": "C",
+        "text": "Mun’aqid qasamni buzsa"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yolg‘on gapirsa"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat unutsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 8,
+    "question": "Qasam ichmoq qanday lafzlar bilan to‘g‘ri bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har qanday gap bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat arabcha bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Alloh nomi yoki Uning sifatlari bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyat bilan"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma shaklda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 9,
+    "question": "Qaysi narsalar bilan qasam ichish durust emas?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Alloh nomi bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Alloh sifatlari bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Nabiy, Ka’ba yoki boshqa narsalar bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Qur’on bilan"
+      },
+      {
+        "letter": "E",
+        "text": "Rahmon sifati bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 10,
+    "question": "Bir kishi “Allohga qasam” demay, boshqa ibora bilan ichsa qachon qasam bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qachon"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim"
+      },
+      {
+        "letter": "C",
+        "text": "Allohning sifatlariga bog‘lasa"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyat qilsa"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 11,
+    "question": "Kishi “Alloh bilan qasam ichmayman” desa, qachon qasam bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qachon"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat qilsa"
+      },
+      {
+        "letter": "C",
+        "text": "Alloh nomi bilan qasam ichsa"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozsa"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat guvoh bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 12,
+    "question": "Bir kishi “Zimmamga nazr bo‘lsin” desa, bu qasam hisoblanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat ba’zida"
+      },
+      {
+        "letter": "C",
+        "text": "Ha, qasam turiga kiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyat bilan"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 13,
+    "question": "Kishi “agar kofir bo‘lsam…” deb gap boshlasa, bu qanday hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oddiy gap"
+      },
+      {
+        "letter": "B",
+        "text": "Behuda qasam"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam turiga kiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Gunoh emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 14,
+    "question": "“Hudoga haqqi qasam ichaman” degan gapning hukmi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam emas"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam hisoblanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyatga bog‘liq"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat odat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 15,
+    "question": "“Talog‘” bilan qasam ichish to‘g‘rimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Ba’zida"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q, to‘g‘ri emas"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat zaruratda"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 16,
+    "question": "Kishi agar bir ishni qilsa, o‘zini la’natlashni aytsa, bu nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oddiy gap"
+      },
+      {
+        "letter": "B",
+        "text": "Behuda"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam turiga kirmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforatli"
+      },
+      {
+        "letter": "E",
+        "text": "Mustahab"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 17,
+    "question": "Bir ishni qilsa xotiniga taloq tushadi desa, bu qasammi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Ha, qasam turiga kiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozma"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat shart bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 18,
+    "question": "“Alloh la’nat qilsin” kabi ibora bilan qasam ichilsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam emas"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam hisoblanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat odat"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 19,
+    "question": "Biror amalni bajarishga qasam ichilsa, nima yuz beradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam turiga kiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Makruh"
+      },
+      {
+        "letter": "E",
+        "text": "Harom"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 20,
+    "question": "Qasamning kafforati nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ro‘za"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat sadaqa"
+      },
+      {
+        "letter": "C",
+        "text": "10 miskinni to‘ydirish yoki kiyintirish yoki ro‘za"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat duo"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 21,
+    "question": "Kishi kafforatni darhol berishi shartmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "Vaqt bor, kechiktirsa bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kechasi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat kunduz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 22,
+    "question": "Qasam buzilgandan keyin kafforat qachon beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oldin"
+      },
+      {
+        "letter": "B",
+        "text": "Hech qachon"
+      },
+      {
+        "letter": "C",
+        "text": "Buzilgandan keyin"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyat bilan"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 23,
+    "question": "Kofir qasam ichsa kafforat vojib bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Ba’zida"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyat bilan"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 24,
+    "question": "Musulmon qasam ichsa kafforat vojib bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Ba’zida"
+      },
+      {
+        "letter": "C",
+        "text": "Ha"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyat bilan"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 25,
+    "question": "Haram ishga qasam ichilsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Mustahab"
+      },
+      {
+        "letter": "C",
+        "text": "Harom bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Mubah"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 26,
+    "question": "Muboh ishga qasam ichish hukmi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Harom"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh"
+      },
+      {
+        "letter": "C",
+        "text": "Joiz (mumkin)"
+      },
+      {
+        "letter": "D",
+        "text": "Farz"
+      },
+      {
+        "letter": "E",
+        "text": "Vojib"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 27,
+    "question": "Qasamni buzish qachon joiz bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qachon"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim"
+      },
+      {
+        "letter": "C",
+        "text": "Yaxshiroq ish bo‘lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 28,
+    "question": "Qasamni buzib yaxshiroq ish qilsa nima qilish kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat tavba"
+      },
+      {
+        "letter": "C",
+        "text": "Kafforat berish kerak"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat duo"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat sadaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 29,
+    "question": "Qasamni bajarish har doim afzalmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "Har doim emas"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat ibodatda"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyatda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 30,
+    "question": "Qasamni buzib yaxshiroq ish qilish qanday baholanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Gunoh"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh"
+      },
+      {
+        "letter": "C",
+        "text": "Afzal bo‘lishi mumkin"
+      },
+      {
+        "letter": "D",
+        "text": "Harom"
+      },
+      {
+        "letter": "E",
+        "text": "Bekor"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 31,
+    "question": "“Uyga kirmayman” deb qasam ichib, boshqa eshikdan kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 32,
+    "question": "Kishi hovliga kirsa, uyga kirgan hisoblanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q, hisoblanmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kechasi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 33,
+    "question": "“Mana bu hovliga kirmayman” desa va boshqa hovliga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 34,
+    "question": "Aniq joy ko‘rsatib qasam ichish nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylikni"
+      },
+      {
+        "letter": "B",
+        "text": "Noaniqlikni"
+      },
+      {
+        "letter": "C",
+        "text": "Chegaralangan hukmni"
+      },
+      {
+        "letter": "D",
+        "text": "Bekorlikni"
+      },
+      {
+        "letter": "E",
+        "text": "Majburiylikni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 35,
+    "question": "Kishi ikki joydan birini aytsa, hukm qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiy"
+      },
+      {
+        "letter": "B",
+        "text": "Bekor"
+      },
+      {
+        "letter": "C",
+        "text": "Har ikkisi ham kiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat biri"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 36,
+    "question": "“Uyga kirmayman” deb, tashqarida qolsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Gunoh bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 37,
+    "question": "“Yo‘lga chiqmayman” degan kishi qisqa yurib chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 38,
+    "question": "Qasamda odat (urf) qanday rol o‘ynaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qanday"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Hukmni aniqlaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Bekor qiladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 39,
+    "question": "“Maskan tutmayman” degan qasam nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat uyga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat joyga"
+      },
+      {
+        "letter": "C",
+        "text": "Doimiy yashashga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyatga"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat vaqtga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 40,
+    "question": "“Shaharni tark etaman” degan qasamda nima muhim?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Masofa"
+      },
+      {
+        "letter": "B",
+        "text": "Vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Amalda chiqish"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 41,
+    "question": "Kishi chiqib, yana qaytib kelsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 42,
+    "question": "Qasamda amal bajarilishi nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Lafz va urfga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozma"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 43,
+    "question": "“Chiqmayman” degan kishi boshqa yo‘l bilan chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 44,
+    "question": "“Xonadan chiqmayman” degan kishi eshikdan chiqsa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 45,
+    "question": "“Masjidga kirmayman” degan kishi hovlisiga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 46,
+    "question": "“Masjidga kirmayman” degan kishi ichkariga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 47,
+    "question": "Qasamda chegaralangan joy nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylik"
+      },
+      {
+        "letter": "B",
+        "text": "Bekorlik"
+      },
+      {
+        "letter": "C",
+        "text": "Aniqlik"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Vaqt"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 48,
+    "question": "“Boraman” deb qasam ichib bormasa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 49,
+    "question": "Qasamda bajarilmagan amal nima olib keladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat tavba"
+      },
+      {
+        "letter": "C",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "D",
+        "text": "Mukofot"
+      },
+      {
+        "letter": "E",
+        "text": "Niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 50,
+    "question": "Qasamni buzmaslik uchun nima qilish kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Niyat qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Gapirish"
+      },
+      {
+        "letter": "C",
+        "text": "Qasamga amal qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozish"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat duo"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 51,
+    "question": "“Uyga kirmayman” deb qasam ichib, boshqa eshikdan kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 52,
+    "question": "Kishi hovliga kirsa, uyga kirgan hisoblanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q, hisoblanmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kechasi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 53,
+    "question": "“Mana bu hovliga kirmayman” desa va boshqa hovliga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 54,
+    "question": "Aniq joy ko‘rsatib qasam ichish nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylikni"
+      },
+      {
+        "letter": "B",
+        "text": "Noaniqlikni"
+      },
+      {
+        "letter": "C",
+        "text": "Chegaralangan hukmni"
+      },
+      {
+        "letter": "D",
+        "text": "Bekorlikni"
+      },
+      {
+        "letter": "E",
+        "text": "Majburiylikni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 55,
+    "question": "Kishi ikki joydan birini aytsa, hukm qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiy"
+      },
+      {
+        "letter": "B",
+        "text": "Bekor"
+      },
+      {
+        "letter": "C",
+        "text": "Har ikkisi ham kiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat biri"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 56,
+    "question": "“Uyga kirmayman” deb, tashqarida qolsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Gunoh bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 57,
+    "question": "“Yo‘lga chiqmayman” degan kishi qisqa yurib chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 58,
+    "question": "Qasamda odat (urf) qanday rol o‘ynaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qanday"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Hukmni aniqlaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Bekor qiladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 59,
+    "question": "“Maskan tutmayman” degan qasam nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat uyga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat joyga"
+      },
+      {
+        "letter": "C",
+        "text": "Doimiy yashashga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyatga"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat vaqtga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 60,
+    "question": "“Shaharni tark etaman” degan qasamda nima muhim?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Masofa"
+      },
+      {
+        "letter": "B",
+        "text": "Vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Amalda chiqish"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 61,
+    "question": "Kishi chiqib, yana qaytib kelsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 62,
+    "question": "Qasamda amal bajarilishi nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Lafz va urfga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozma"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 63,
+    "question": "“Chiqmayman” degan kishi boshqa yo‘l bilan chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 64,
+    "question": "“Xonadan chiqmayman” degan kishi eshikdan chiqsa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 65,
+    "question": "“Masjidga kirmayman” degan kishi hovlisiga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 66,
+    "question": "“Masjidga kirmayman” degan kishi ichkariga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 67,
+    "question": "Qasamda chegaralangan joy nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylik"
+      },
+      {
+        "letter": "B",
+        "text": "Bekorlik"
+      },
+      {
+        "letter": "C",
+        "text": "Aniqlik"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Vaqt"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 68,
+    "question": "“Boraman” deb qasam ichib bormasa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 69,
+    "question": "Qasamda bajarilmagan amal nima olib keladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat tavba"
+      },
+      {
+        "letter": "C",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "D",
+        "text": "Mukofot"
+      },
+      {
+        "letter": "E",
+        "text": "Niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 70,
+    "question": "Qasamni buzmaslik uchun nima qilish kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Niyat qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Gapirish"
+      },
+      {
+        "letter": "C",
+        "text": "Qasamga amal qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozish"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat duo"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 71,
+    "question": "“Uyga kirmayman” deb qasam ichib, boshqa eshikdan kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 72,
+    "question": "Kishi hovliga kirsa, uyga kirgan hisoblanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q, hisoblanmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kechasi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 73,
+    "question": "“Mana bu hovliga kirmayman” desa va boshqa hovliga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 74,
+    "question": "Aniq joy ko‘rsatib qasam ichish nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylikni"
+      },
+      {
+        "letter": "B",
+        "text": "Noaniqlikni"
+      },
+      {
+        "letter": "C",
+        "text": "Chegaralangan hukmni"
+      },
+      {
+        "letter": "D",
+        "text": "Bekorlikni"
+      },
+      {
+        "letter": "E",
+        "text": "Majburiylikni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 75,
+    "question": "Kishi ikki joydan birini aytsa, hukm qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiy"
+      },
+      {
+        "letter": "B",
+        "text": "Bekor"
+      },
+      {
+        "letter": "C",
+        "text": "Har ikkisi ham kiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat biri"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 76,
+    "question": "“Uyga kirmayman” deb, tashqarida qolsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Gunoh bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 77,
+    "question": "“Yo‘lga chiqmayman” degan kishi qisqa yurib chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 78,
+    "question": "Qasamda odat (urf) qanday rol o‘ynaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qanday"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Hukmni aniqlaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Bekor qiladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 79,
+    "question": "“Maskan tutmayman” degan qasam nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat uyga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat joyga"
+      },
+      {
+        "letter": "C",
+        "text": "Doimiy yashashga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyatga"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat vaqtga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 80,
+    "question": "“Shaharni tark etaman” degan qasamda nima muhim?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Masofa"
+      },
+      {
+        "letter": "B",
+        "text": "Vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Amalda chiqish"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 81,
+    "question": "Kishi chiqib, yana qaytib kelsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 82,
+    "question": "Qasamda amal bajarilishi nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Lafz va urfga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozma"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 83,
+    "question": "“Chiqmayman” degan kishi boshqa yo‘l bilan chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 84,
+    "question": "“Xonadan chiqmayman” degan kishi eshikdan chiqsa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 85,
+    "question": "“Masjidga kirmayman” degan kishi hovlisiga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 86,
+    "question": "“Masjidga kirmayman” degan kishi ichkariga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 87,
+    "question": "Qasamda chegaralangan joy nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylik"
+      },
+      {
+        "letter": "B",
+        "text": "Bekorlik"
+      },
+      {
+        "letter": "C",
+        "text": "Aniqlik"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Vaqt"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 88,
+    "question": "“Boraman” deb qasam ichib bormasa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 89,
+    "question": "Qasamda bajarilmagan amal nima olib keladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat tavba"
+      },
+      {
+        "letter": "C",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "D",
+        "text": "Mukofot"
+      },
+      {
+        "letter": "E",
+        "text": "Niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 90,
+    "question": "Qasamni buzmaslik uchun nima qilish kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Niyat qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Gapirish"
+      },
+      {
+        "letter": "C",
+        "text": "Qasamga amal qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozish"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat duo"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 91,
+    "question": "“Uyga kirmayman” deb qasam ichib, boshqa eshikdan kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 92,
+    "question": "Kishi hovliga kirsa, uyga kirgan hisoblanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q, hisoblanmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kechasi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 93,
+    "question": "“Mana bu hovliga kirmayman” desa va boshqa hovliga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 94,
+    "question": "Aniq joy ko‘rsatib qasam ichish nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylikni"
+      },
+      {
+        "letter": "B",
+        "text": "Noaniqlikni"
+      },
+      {
+        "letter": "C",
+        "text": "Chegaralangan hukmni"
+      },
+      {
+        "letter": "D",
+        "text": "Bekorlikni"
+      },
+      {
+        "letter": "E",
+        "text": "Majburiylikni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 95,
+    "question": "Kishi ikki joydan birini aytsa, hukm qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiy"
+      },
+      {
+        "letter": "B",
+        "text": "Bekor"
+      },
+      {
+        "letter": "C",
+        "text": "Har ikkisi ham kiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat biri"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 96,
+    "question": "“Uyga kirmayman” deb, tashqarida qolsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Gunoh bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 97,
+    "question": "“Yo‘lga chiqmayman” degan kishi qisqa yurib chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 98,
+    "question": "Qasamda odat (urf) qanday rol o‘ynaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qanday"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Hukmni aniqlaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Bekor qiladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 99,
+    "question": "“Maskan tutmayman” degan qasam nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat uyga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat joyga"
+      },
+      {
+        "letter": "C",
+        "text": "Doimiy yashashga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyatga"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat vaqtga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 100,
+    "question": "“Shaharni tark etaman” degan qasamda nima muhim?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Masofa"
+      },
+      {
+        "letter": "B",
+        "text": "Vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Amalda chiqish"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 101,
+    "question": "Kishi chiqib, yana qaytib kelsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 102,
+    "question": "Qasamda amal bajarilishi nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Lafz va urfga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozma"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 103,
+    "question": "“Chiqmayman” degan kishi boshqa yo‘l bilan chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 104,
+    "question": "“Xonadan chiqmayman” degan kishi eshikdan chiqsa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 105,
+    "question": "“Masjidga kirmayman” degan kishi hovlisiga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 106,
+    "question": "“Masjidga kirmayman” degan kishi ichkariga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 107,
+    "question": "Qasamda chegaralangan joy nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylik"
+      },
+      {
+        "letter": "B",
+        "text": "Bekorlik"
+      },
+      {
+        "letter": "C",
+        "text": "Aniqlik"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Vaqt"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 108,
+    "question": "“Boraman” deb qasam ichib bormasa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 109,
+    "question": "Qasamda bajarilmagan amal nima olib keladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat tavba"
+      },
+      {
+        "letter": "C",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "D",
+        "text": "Mukofot"
+      },
+      {
+        "letter": "E",
+        "text": "Niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 110,
+    "question": "Qasamni buzmaslik uchun nima qilish kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Niyat qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Gapirish"
+      },
+      {
+        "letter": "C",
+        "text": "Qasamga amal qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozish"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat duo"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 111,
+    "question": "“Uyga kirmayman” deb qasam ichib, boshqa eshikdan kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 112,
+    "question": "Kishi hovliga kirsa, uyga kirgan hisoblanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q, hisoblanmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kechasi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 113,
+    "question": "“Mana bu hovliga kirmayman” desa va boshqa hovliga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 114,
+    "question": "Aniq joy ko‘rsatib qasam ichish nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylikni"
+      },
+      {
+        "letter": "B",
+        "text": "Noaniqlikni"
+      },
+      {
+        "letter": "C",
+        "text": "Chegaralangan hukmni"
+      },
+      {
+        "letter": "D",
+        "text": "Bekorlikni"
+      },
+      {
+        "letter": "E",
+        "text": "Majburiylikni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 115,
+    "question": "Kishi ikki joydan birini aytsa, hukm qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiy"
+      },
+      {
+        "letter": "B",
+        "text": "Bekor"
+      },
+      {
+        "letter": "C",
+        "text": "Har ikkisi ham kiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat biri"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 116,
+    "question": "“Uyga kirmayman” deb, tashqarida qolsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Gunoh bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 117,
+    "question": "“Yo‘lga chiqmayman” degan kishi qisqa yurib chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 118,
+    "question": "Qasamda odat (urf) qanday rol o‘ynaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qanday"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Hukmni aniqlaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Bekor qiladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 119,
+    "question": "“Maskan tutmayman” degan qasam nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat uyga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat joyga"
+      },
+      {
+        "letter": "C",
+        "text": "Doimiy yashashga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyatga"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat vaqtga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 120,
+    "question": "“Shaharni tark etaman” degan qasamda nima muhim?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Masofa"
+      },
+      {
+        "letter": "B",
+        "text": "Vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Amalda chiqish"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 121,
+    "question": "Kishi chiqib, yana qaytib kelsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 122,
+    "question": "Qasamda amal bajarilishi nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Lafz va urfga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozma"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 123,
+    "question": "“Chiqmayman” degan kishi boshqa yo‘l bilan chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 124,
+    "question": "“Xonadan chiqmayman” degan kishi eshikdan chiqsa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 125,
+    "question": "“Masjidga kirmayman” degan kishi hovlisiga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 126,
+    "question": "“Masjidga kirmayman” degan kishi ichkariga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 127,
+    "question": "Qasamda chegaralangan joy nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylik"
+      },
+      {
+        "letter": "B",
+        "text": "Bekorlik"
+      },
+      {
+        "letter": "C",
+        "text": "Aniqlik"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Vaqt"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 128,
+    "question": "“Boraman” deb qasam ichib bormasa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 129,
+    "question": "Qasamda bajarilmagan amal nima olib keladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat tavba"
+      },
+      {
+        "letter": "C",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "D",
+        "text": "Mukofot"
+      },
+      {
+        "letter": "E",
+        "text": "Niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 130,
+    "question": "Qasamni buzmaslik uchun nima qilish kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Niyat qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Gapirish"
+      },
+      {
+        "letter": "C",
+        "text": "Qasamga amal qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozish"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat duo"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 131,
+    "question": "“Uyga kirmayman” deb qasam ichib, boshqa eshikdan kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 132,
+    "question": "Kishi hovliga kirsa, uyga kirgan hisoblanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q, hisoblanmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kechasi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 133,
+    "question": "“Mana bu hovliga kirmayman” desa va boshqa hovliga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 134,
+    "question": "Aniq joy ko‘rsatib qasam ichish nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylikni"
+      },
+      {
+        "letter": "B",
+        "text": "Noaniqlikni"
+      },
+      {
+        "letter": "C",
+        "text": "Chegaralangan hukmni"
+      },
+      {
+        "letter": "D",
+        "text": "Bekorlikni"
+      },
+      {
+        "letter": "E",
+        "text": "Majburiylikni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 135,
+    "question": "Kishi ikki joydan birini aytsa, hukm qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiy"
+      },
+      {
+        "letter": "B",
+        "text": "Bekor"
+      },
+      {
+        "letter": "C",
+        "text": "Har ikkisi ham kiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat biri"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 136,
+    "question": "“Uyga kirmayman” deb, tashqarida qolsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Gunoh bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 137,
+    "question": "“Yo‘lga chiqmayman” degan kishi qisqa yurib chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 138,
+    "question": "Qasamda odat (urf) qanday rol o‘ynaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qanday"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Hukmni aniqlaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Bekor qiladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 139,
+    "question": "“Maskan tutmayman” degan qasam nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat uyga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat joyga"
+      },
+      {
+        "letter": "C",
+        "text": "Doimiy yashashga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyatga"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat vaqtga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 140,
+    "question": "“Shaharni tark etaman” degan qasamda nima muhim?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Masofa"
+      },
+      {
+        "letter": "B",
+        "text": "Vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Amalda chiqish"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 141,
+    "question": "Kishi chiqib, yana qaytib kelsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 142,
+    "question": "Qasamda amal bajarilishi nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Lafz va urfga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozma"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 143,
+    "question": "“Chiqmayman” degan kishi boshqa yo‘l bilan chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 144,
+    "question": "“Xonadan chiqmayman” degan kishi eshikdan chiqsa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 145,
+    "question": "“Masjidga kirmayman” degan kishi hovlisiga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 146,
+    "question": "“Masjidga kirmayman” degan kishi ichkariga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 147,
+    "question": "Qasamda chegaralangan joy nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylik"
+      },
+      {
+        "letter": "B",
+        "text": "Bekorlik"
+      },
+      {
+        "letter": "C",
+        "text": "Aniqlik"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Vaqt"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 148,
+    "question": "“Boraman” deb qasam ichib bormasa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 149,
+    "question": "Qasamda bajarilmagan amal nima olib keladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat tavba"
+      },
+      {
+        "letter": "C",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "D",
+        "text": "Mukofot"
+      },
+      {
+        "letter": "E",
+        "text": "Niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 150,
+    "question": "Qasamni buzmaslik uchun nima qilish kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Niyat qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Gapirish"
+      },
+      {
+        "letter": "C",
+        "text": "Qasamga amal qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozish"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat duo"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 151,
+    "question": "“Uyga kirmayman” deb qasam ichib, boshqa eshikdan kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 152,
+    "question": "Kishi hovliga kirsa, uyga kirgan hisoblanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q, hisoblanmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kechasi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 153,
+    "question": "“Mana bu hovliga kirmayman” desa va boshqa hovliga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 154,
+    "question": "Aniq joy ko‘rsatib qasam ichish nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylikni"
+      },
+      {
+        "letter": "B",
+        "text": "Noaniqlikni"
+      },
+      {
+        "letter": "C",
+        "text": "Chegaralangan hukmni"
+      },
+      {
+        "letter": "D",
+        "text": "Bekorlikni"
+      },
+      {
+        "letter": "E",
+        "text": "Majburiylikni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 155,
+    "question": "Kishi ikki joydan birini aytsa, hukm qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiy"
+      },
+      {
+        "letter": "B",
+        "text": "Bekor"
+      },
+      {
+        "letter": "C",
+        "text": "Har ikkisi ham kiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat biri"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 156,
+    "question": "“Uyga kirmayman” deb, tashqarida qolsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Gunoh bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 157,
+    "question": "“Yo‘lga chiqmayman” degan kishi qisqa yurib chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Niyatga bog‘liq"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 158,
+    "question": "Qasamda odat (urf) qanday rol o‘ynaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qanday"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Hukmni aniqlaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Bekor qiladi"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat yozma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 159,
+    "question": "“Maskan tutmayman” degan qasam nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat uyga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat joyga"
+      },
+      {
+        "letter": "C",
+        "text": "Doimiy yashashga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyatga"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat vaqtga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 160,
+    "question": "“Shaharni tark etaman” degan qasamda nima muhim?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Masofa"
+      },
+      {
+        "letter": "B",
+        "text": "Vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Amalda chiqish"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 161,
+    "question": "Kishi chiqib, yana qaytib kelsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 162,
+    "question": "Qasamda amal bajarilishi nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat vaqt"
+      },
+      {
+        "letter": "C",
+        "text": "Lafz va urfga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozma"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat guvoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 163,
+    "question": "“Chiqmayman” degan kishi boshqa yo‘l bilan chiqsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat uzoq bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 164,
+    "question": "“Xonadan chiqmayman” degan kishi eshikdan chiqsa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat shart emas"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 165,
+    "question": "“Masjidga kirmayman” degan kishi hovlisiga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buzilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim buziladi"
+      },
+      {
+        "letter": "E",
+        "text": "Niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 166,
+    "question": "“Masjidga kirmayman” degan kishi ichkariga kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 167,
+    "question": "Qasamda chegaralangan joy nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umumiylik"
+      },
+      {
+        "letter": "B",
+        "text": "Bekorlik"
+      },
+      {
+        "letter": "C",
+        "text": "Aniqlik"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat"
+      },
+      {
+        "letter": "E",
+        "text": "Vaqt"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 168,
+    "question": "“Boraman” deb qasam ichib bormasa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat niyat"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat yo‘q"
+      },
+      {
+        "letter": "E",
+        "text": "Yarim buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 169,
+    "question": "Qasamda bajarilmagan amal nima olib keladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat tavba"
+      },
+      {
+        "letter": "C",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "D",
+        "text": "Mukofot"
+      },
+      {
+        "letter": "E",
+        "text": "Niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 170,
+    "question": "Qasamni buzmaslik uchun nima qilish kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Niyat qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Gapirish"
+      },
+      {
+        "letter": "C",
+        "text": "Qasamga amal qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozish"
+      },
+      {
+        "letter": "E",
+        "text": "Faqat duo"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  }
+]

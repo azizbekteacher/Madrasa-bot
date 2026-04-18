@@ -1,0 +1,1790 @@
+[
+  {
+    "number": 1,
+    "question": "Ro‘zaga oid to‘g‘ri berilgan ta’rifni toping:",
+    "options": [
+      {
+        "letter": "A",
+        "text": "tong otgandan to quyosh botguncha niyat bilan yemoq va ichmoq va jinsiy aloqani tark etish"
+      },
+      {
+        "letter": "B",
+        "text": "subhi kozibdan to quyosh botguncha niyat bilan yemoq va ichmoq, jinsiy aloqani tark etish"
+      },
+      {
+        "letter": "C",
+        "text": "tong otgandan to shar’iy kunning 1/3 qismini avvaligacha"
+      },
+      {
+        "letter": "D",
+        "text": "tong otgandan to shar’iy kunning yarmigacha niyat bilan yemoq, ichmoq, jinsiy aloqani tark etish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 2,
+    "question": "Shar’iy kunduzning yarmidan oldin qanday niyat(lar) bilan ramazon ro‘zasining adosi to‘g‘ri bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ramazon ro‘zasini niyati (faqatgina)"
+      },
+      {
+        "letter": "B",
+        "text": "ramazon, nafl, mutloq niyat boshqa vojib"
+      },
+      {
+        "letter": "C",
+        "text": "A va B to‘g‘ri"
+      },
+      {
+        "letter": "D",
+        "text": "umuman niyat qilmasa ham bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 3,
+    "question": "Qanday holatda ramazon ro‘zasini adosi shar’iy kunning yarmidan oldin ramazon ro‘zasidan boshqa niyat bilan durust bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "safar va uyquda"
+      },
+      {
+        "letter": "B",
+        "text": "safar va hushlikda"
+      },
+      {
+        "letter": "C",
+        "text": "safar va kasallik va hushlikda"
+      },
+      {
+        "letter": "D",
+        "text": "safar va kasallikda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 4,
+    "question": "Nafl va nazr muayyanida shar’iy kunning yarmidan oldin qaysi niyatda adosi durust bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "boshqa vojib"
+      },
+      {
+        "letter": "B",
+        "text": "mutloq niyat"
+      },
+      {
+        "letter": "C",
+        "text": "to‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "nafl niyat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 5,
+    "question": "Qaysi ro‘za uchun kechasi niyat qilib tayin qilish shart qilingan?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "qazo, kafforat, nafl ro‘za"
+      },
+      {
+        "letter": "B",
+        "text": "qazo, kafforat, mutloq nazr"
+      },
+      {
+        "letter": "C",
+        "text": "qazo, kafforat, ramazon ro‘za"
+      },
+      {
+        "letter": "D",
+        "text": "kafforat, qazo, nafl ro‘za"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 6,
+    "question": "Kimlar shak kuni ro‘za tutganda, shar’iy kunduzning yarmidan keyin og‘zini ochadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "xoslar va ro‘za tutishi odatda tutiladigan ro‘zasiga to‘g‘ri kelib qolgan kishilar"
+      },
+      {
+        "letter": "B",
+        "text": "barcha ro‘za tutuvchilar"
+      },
+      {
+        "letter": "C",
+        "text": "xos bo‘lmagan kishilar yoki ro‘za tutishi odatda tutiladigan ro‘zasiga to‘g‘ri kelmagan kishilar"
+      },
+      {
+        "letter": "D",
+        "text": "faqatgina xoslar"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 7,
+    "question": "Shak kuni ramazondan boshqa vojib ro‘zani niyat qilish qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "harom"
+      },
+      {
+        "letter": "B",
+        "text": "muboh"
+      },
+      {
+        "letter": "C",
+        "text": "halol"
+      },
+      {
+        "letter": "D",
+        "text": "makruh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 8,
+    "question": "“Agar ertaga ramazon bo‘lsa ro‘za tutdim, bo‘lmasa yo‘q” deb niyat qilgan kishining ro‘zasi durust bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yo‘q, durust bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "durust bo‘ladi, makruhligiga ko‘ra"
+      },
+      {
+        "letter": "C",
+        "text": "ba’zida durust bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "mutloq durust bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 9,
+    "question": "Ramazon ro‘zasi va undan boshqa ro‘za niyatida taraddudga tushish qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Muboh"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh"
+      },
+      {
+        "letter": "C",
+        "text": "Mustakrah"
+      },
+      {
+        "letter": "D",
+        "text": "Xarom"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 10,
+    "question": "“Agar ertaga ramazon bo‘lsa, uning farz ro‘zasini niyat qildim. Agar ertaga sha’bon bo‘lsa, nafl ro‘zani niyat qildim” — deb niyat qilgan kishining ro‘zasi agar ertesiga ramazonligi ayon bo‘lsa — qanday holat yuz beradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ro‘zasi ramazon ro‘zasidan bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Ro‘zasi naflga aylanadi"
+      },
+      {
+        "letter": "C",
+        "text": "Ro‘zasi makruh bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Ro‘zasi o‘tmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 11,
+    "question": "Agar ertaga ramazon bo‘lsa, uning farz ro‘zasini niyat qildim. Agar ertaga sha’bon bo‘lsa, nafl ro‘zani niyat qildim — deb niyat qilgan kishining ro‘zasi agar ertesiga ramazonligi ayon bo‘lmasa — qanday holat yuz beradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ro‘zasi ramazondan bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Ro‘zasi naflga aylanadi"
+      },
+      {
+        "letter": "C",
+        "text": "Ro‘zasi makruh"
+      },
+      {
+        "letter": "D",
+        "text": "Ro‘zasi o‘tmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 12,
+    "question": "Ro‘za tutish yoki ochish hilolini yolg‘iz o‘zi ko‘rgan odam nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "So‘zi qabul qilinsa tutadi, aks holda tutmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Umuman tutmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "So‘zi rad qilinsa ham, o‘zi tutadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 13,
+    "question": "Ro‘za tutish yoki ochish hilolini yolg‘iz o‘zi ko‘rgan kishi agar so‘zi qabul qilinmagandan keyin ro‘zasini ochib yuborsa nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qazo tutadi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat tutadi"
+      },
+      {
+        "letter": "C",
+        "text": "Qazo tutmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Avval qazo, so‘ng kafforat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 14,
+    "question": "Bulutli kunda ro‘zani boshlash haqidagi guvohlikda kamida nechta va qanday sifatli odam bo‘lishi kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1 kishi, adolatli bo‘lishi kerak"
+      },
+      {
+        "letter": "B",
+        "text": "2 kishi, adolatli bo‘lishi kerak"
+      },
+      {
+        "letter": "C",
+        "text": "3 kishi adolatli bo‘lishi kerak"
+      },
+      {
+        "letter": "D",
+        "text": "1 kishi, fosiq bo‘lsa ham bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 15,
+    "question": "Quyidagilardan qaysi toifaning guvohligi o‘tadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qul, ayol"
+      },
+      {
+        "letter": "B",
+        "text": "Adolatli fosiq"
+      },
+      {
+        "letter": "C",
+        "text": "Adolatli kofir, adolatli fosiq"
+      },
+      {
+        "letter": "D",
+        "text": "Adolatli kofir, ayol"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 16,
+    "question": "Bulutli kunda ro‘zadan chiqish haqidagi guvohlikda nima shart bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Guvohlikning hisobi, lafzi va oilali bo‘lishi"
+      },
+      {
+        "letter": "B",
+        "text": "Guvohlikning hisobi, lafzi va adolat"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa shart qilinmagan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 17,
+    "question": "Bulutli kunda ro‘zadan chiqish borasidagi guvohlikda nima shart qilinmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Guvohlik"
+      },
+      {
+        "letter": "B",
+        "text": "Nisob (guvohlik)"
+      },
+      {
+        "letter": "C",
+        "text": "Da’vo"
+      },
+      {
+        "letter": "D",
+        "text": "Lafz (guvohlik)"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 18,
+    "question": "Bulutsiz kunda ro‘za tutish yoki ochish hilolini ko‘rganlik haqida necha kishining guvohligi shart?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "2 ta"
+      },
+      {
+        "letter": "B",
+        "text": "4 ta"
+      },
+      {
+        "letter": "C",
+        "text": "1 ta"
+      },
+      {
+        "letter": "D",
+        "text": "Ko‘p kishining"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 19,
+    "question": "1 adil kishining guvohligi bilan 30 kun ro‘za tutgandan keyin og‘iz ochish halol bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Ha"
+      },
+      {
+        "letter": "C",
+        "text": "Muftiy fatvo chiqarsa halol bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Qozi fatvo chiqarsa halol bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 20,
+    "question": "Qurbon hayitini belgilashning hukmi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Jumaniki kabi"
+      },
+      {
+        "letter": "B",
+        "text": "Ro‘za hayitini belgilashdagi hukm kabi"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Hajnikiga kabi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 21,
+    "question": "Ramazon ro‘zasida 2 yo‘ldan biriga jimo’ yaqinlik qilish yoki qilinish, qasddan ovqat yoki davo bo‘ladigan narsani yesa yoki ichsa – kimning kafforoti kabi kafforot lozim bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zihor qiluvchi kabi"
+      },
+      {
+        "letter": "B",
+        "text": "Zihor qiluvchi kabi"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq qiluvchi kabi"
+      },
+      {
+        "letter": "D",
+        "text": "Qasam ichuvchi kabi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 22,
+    "question": "Qachon kafforatni ado qilish lozim bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nazri muayyan ro‘zasini qasddan buzsa"
+      },
+      {
+        "letter": "B",
+        "text": "Boshqa vojibni qasddan buzsa"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob A va D"
+      },
+      {
+        "letter": "D",
+        "text": "Ramazon farzi ro‘zasini qasddan buzsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 23,
+    "question": "Quyidagilardan qanday holatlarda ro‘zaning faqat qazosini tutmoq lozim bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xato tufayli, majburlanish oqibatida, mayda toshni yutganda"
+      },
+      {
+        "letter": "B",
+        "text": "Xato tufayli, majburlanish, qasddan ro‘zani buzganda"
+      },
+      {
+        "letter": "C",
+        "text": "Ro‘zadorning tomog‘iga pashsha kirganda"
+      },
+      {
+        "letter": "D",
+        "text": "Xato tufayli, majburlanish, tutun tomog‘iga kirganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 24,
+    "question": "Nazar solib turib maniy chiqarganda ro‘zada (farz) nima lozim bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qazo lozim bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat lozim bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Qazo lozim bo‘lmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Ham qazo, ham kafforat lozim bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 25,
+    "question": "Ramazon ro‘zasida “kechasi” deb gumon qilib yeb-ichganda, qorong‘i yoki dimog‘iga terining teshiklaridan boshqa tomondan dori yetganda nima lozim bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "B",
+        "text": "Hech nima lozim bo‘lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "A va D to‘g‘ri"
+      },
+      {
+        "letter": "D",
+        "text": "Qazo lozim bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 26,
+    "question": "Ro‘zadorga qusishning o‘zi kelib ketsa nima lozim bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech nima"
+      },
+      {
+        "letter": "B",
+        "text": "Qazo"
+      },
+      {
+        "letter": "C",
+        "text": "B va C to‘g‘ri"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 27,
+    "question": "Ro‘zadorga chang yoki tutun kirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qazo"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "C",
+        "text": "Ro‘zasi buziladi va ham qazo, ham kafforat"
+      },
+      {
+        "letter": "D",
+        "text": "Hech nima bo‘lmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 28,
+    "question": "Ro‘zador hayvonga, mayitga yoki farjdan boshqa yerga jinsiy yaqinlik qilsa va maniy nozil bo‘lsa nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qazo qiladi, kafforat yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Qazo va kafforatni birga tutadi"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Qazo qilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 29,
+    "question": "Ro‘zador o‘psa yoki ushlasa va maniy nozil bo‘lsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qazo tutmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Qazo tutadi va kafforat yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat tutadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 30,
+    "question": "Ro‘zador kishi tishi orasiga kirib qolgan no‘xatdan kattaroq narsani yesa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ro‘za buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Ro‘za buzilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Imomayn nazarida"
+      },
+      {
+        "letter": "D",
+        "text": "Safar masofasi chiqmasa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 31,
+    "question": "Qaysi imomning nazarida ro‘zador qusishini qasddan qaytarib yuborsa, ro‘za buziladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Imom Abu Hanifa (r.h)"
+      },
+      {
+        "letter": "B",
+        "text": "Imom Abu Yusuf (r.h)"
+      },
+      {
+        "letter": "C",
+        "text": "Imomayn nazarida"
+      },
+      {
+        "letter": "D",
+        "text": "Imom Muhammad (r.h)"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 32,
+    "question": "Ro‘zador biror narsaning ta’mini tatib ko‘rishi yoki chaynashi qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Makruh"
+      },
+      {
+        "letter": "B",
+        "text": "Haram"
+      },
+      {
+        "letter": "C",
+        "text": "Mustahab"
+      },
+      {
+        "letter": "D",
+        "text": "Muboh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 33,
+    "question": "Ro‘zador zarurat yuzasidan yosh bolaga ovqat chaynab berishi qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Makruh"
+      },
+      {
+        "letter": "B",
+        "text": "Muboh"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Mustahab"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 34,
+    "question": "Ro‘zador xotinini o‘pishi (o‘pish ortidan biror narsa bo‘lish xavfi bo‘lsa) qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Muboh"
+      },
+      {
+        "letter": "B",
+        "text": "Haram"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 35,
+    "question": "Ro‘zadorning misvok qilishi, surma qo‘yishi qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Muboh"
+      },
+      {
+        "letter": "B",
+        "text": "Haram"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 36,
+    "question": "O‘ta qari odam ro‘za tuta olmaydigan bo‘lsa, tutmagan kunlariga nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kafforat o‘taydi (60 kun ketma-ket ro‘za)"
+      },
+      {
+        "letter": "B",
+        "text": "Fitr sadaqasi miqdoricha miskinlarga taom beradi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech nima vojib bo‘lmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Qazo va taom beradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 37,
+    "question": "O‘ta qari odam ro‘za tutishlikdan ojiz bo‘lib, og‘zini ochsa va bir necha kundan keyin ro‘za tutishga qodir bo‘lib qolsa nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qazosini tutadi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat (60 kun)"
+      },
+      {
+        "letter": "C",
+        "text": "Hech nima vojib bo‘lmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Qazo va kafforat (60 kun)"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 38,
+    "question": "Quyidagilardan qaysi biri og‘zini ochadi va fidyani ro‘zasini qazo qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "O‘zi yoki bolasiga zarar yetishidan qo‘rqqan homilador, emizikli ayol"
+      },
+      {
+        "letter": "B",
+        "text": "Musofir, kasalligi ziyoda bo‘lishidan qo‘rqqan bemor"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Muqim va musofir"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 39,
+    "question": "Safarda ro‘za tutish qachon afzal bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kun va tun teng bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Safar 10 kundan oshmasa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 40,
+    "question": "Bemor tuzalgandan keyin bemorlik muddaticha yashab olsa, muqim bo‘lgandan keyin safar muddaticha yashab olsa merosxo‘rlari fidya beradimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, to‘liq 30 kunga beradi"
+      },
+      {
+        "letter": "B",
+        "text": "Ha, faqat 15 kunga beradi"
+      },
+      {
+        "letter": "C",
+        "text": "Ha, faqat qazo qilgan miqdoricha beradi"
+      },
+      {
+        "letter": "D",
+        "text": "Yo‘q, bermaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 41,
+    "question": "Vasiyatga amal qilish merosning necha qismidan bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1/4"
+      },
+      {
+        "letter": "B",
+        "text": "1/3"
+      },
+      {
+        "letter": "C",
+        "text": "A va D javoblar to‘g‘ri"
+      },
+      {
+        "letter": "D",
+        "text": "1/2"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 42,
+    "question": "Har bir qazo qilgan namozning fidyasi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir kunlik ro‘za fidyasi miqdoricha"
+      },
+      {
+        "letter": "B",
+        "text": "Har namozga 10 ta miskinning sadaqasi"
+      },
+      {
+        "letter": "C",
+        "text": "10 dirham"
+      },
+      {
+        "letter": "D",
+        "text": "200 dirham miqdori"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 43,
+    "question": "Bir kishi boshqasining o‘rniga uning qazo namozi yoki qazo ro‘za tutsa bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz"
+      },
+      {
+        "letter": "B",
+        "text": "Qarindoshi bo‘lsa joiz"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Yo‘q, joiz emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 44,
+    "question": "Nafl ro‘zani boshlagandan keyin oxirigacha tutish …",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Lozim"
+      },
+      {
+        "letter": "B",
+        "text": "Lozim emas"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Ixtiyoriydir"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 45,
+    "question": "Ro‘za tutish man qilingan kunlar qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Iydi fitr va iydi azho va undan keyingi 4 kun"
+      },
+      {
+        "letter": "B",
+        "text": "Iydi fitr va iydi azho va undan keyingi 3 kun"
+      },
+      {
+        "letter": "C",
+        "text": "Iydi fitr va iydi azho o‘zi"
+      },
+      {
+        "letter": "D",
+        "text": "Iydi fitr va iydi azho va undan keyingi 2 kun"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 46,
+    "question": "Ro‘za tutish man qilingan kunlarda nafl ro‘za tutgan kishi uni oxirigacha tutishi lozimmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Lozim"
+      },
+      {
+        "letter": "B",
+        "text": "Lozim bo‘lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Ixtiyoriy"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 47,
+    "question": "Ro‘za tutish man qilingan kunlarda nazr ro‘za tutsa bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, tutsa bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q, tutsa bo‘lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Yo‘q tutib bo‘lmaydi, undan boshqasini tutsa bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 48,
+    "question": "Ro‘za tutish man qilingan kunlarda nazr ro‘za tutsa keyin nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uni ochib yuboradi"
+      },
+      {
+        "letter": "B",
+        "text": "Uni oxirigacha olib boradi"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Muftiy fatvo chiqarganicha davom ettiradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 49,
+    "question": "Ro‘za tutish man qilingan kunlarda nazr ro‘za tutsa keyin uni ochsa nima lozim bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qazo"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "C",
+        "text": "Hech nima lozim bo‘lmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Ham qazo ham kafforat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 50,
+    "question": "Ro‘za tutish man qilingan kunlarda nazr ro‘zani oxirigacha tutsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ro‘zasi ro‘za bo‘laveradi"
+      },
+      {
+        "letter": "B",
+        "text": "Ro‘zasi o‘tmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Imomayn nazdida o‘tmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Bu borada ixtilof bor"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 51,
+    "question": "Nafl ro‘za tutuvchi ziyofat uzri bilan ro‘zasini ochsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qazo lozim bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat lozim bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech nima lozim bo‘lmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Qazo va kafforat lozim bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 52,
+    "question": "Musofir muqim bo‘lganda, hayzli ayol pok bo‘lganda kunning qolgan qismini qanday o‘tkazishi kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ro‘zani buzadigan narsalardan saqlaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Yesa-ichsa bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "1/3 qismini tiyadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 53,
+    "question": "Yosh bola balog‘atga yetsa, kofir musulmon bo‘lsa kunning qolgan qismini qanday o‘tkazadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yesa-ichsa bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Ro‘zani buzadigan narsalardan saqlanadi"
+      },
+      {
+        "letter": "C",
+        "text": "A va D"
+      },
+      {
+        "letter": "D",
+        "text": "1/3 qismini tiyadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 54,
+    "question": "Muqim safarga chiqib, ro‘zasini ochib yuborsa nima lozim bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "B",
+        "text": "Qazo"
+      },
+      {
+        "letter": "C",
+        "text": "A va B"
+      },
+      {
+        "letter": "D",
+        "text": "Hech nima lozim bo‘lmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 55,
+    "question": "Muqim safarga chiqsa, o‘sha kunning ro‘zasini nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yesa-ichsa bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "1/3 qismini tiyadi"
+      },
+      {
+        "letter": "C",
+        "text": "Oxiriga yetkazadi"
+      },
+      {
+        "letter": "D",
+        "text": "Muftiy fatvosiga qaraydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 56,
+    "question": "Quyidagilardan qaysi biridan ro‘za soqit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oyning ba’zisida majnun bo‘lgan"
+      },
+      {
+        "letter": "B",
+        "text": "Keyin tuzaladigan kasal"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Oyning hammasida majnun"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 57,
+    "question": "Oyning ba’zisida majnun bo‘lgan kishi tuzalgach nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Soqit bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Soqit bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Ixtiyorli"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 58,
+    "question": "Ramazonda hushidan ketib yotgan odam qazosini tutadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tutmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Tutadi"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Ixtiyorli"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 59,
+    "question": "Qaysi kuniga qazo tutmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Barchasiga"
+      },
+      {
+        "letter": "B",
+        "text": "Ixtiyoriy"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyat qilgan kuniga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 60,
+    "question": "E’tikof qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Muboh"
+      },
+      {
+        "letter": "B",
+        "text": "Mustahab"
+      },
+      {
+        "letter": "C",
+        "text": "Yaxshi amal"
+      },
+      {
+        "letter": "D",
+        "text": "Sunnati muakkada"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 61,
+    "question": "E’tikofning ozi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1 kun"
+      },
+      {
+        "letter": "B",
+        "text": "2 kun"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "3 kun"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 62,
+    "question": "E’tikofni buzgan kishi nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kafforat"
+      },
+      {
+        "letter": "B",
+        "text": "Qazo"
+      },
+      {
+        "letter": "C",
+        "text": "Sadaqa"
+      },
+      {
+        "letter": "D",
+        "text": "A va B"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 63,
+    "question": "E’tikofdagi kishi qachon chiqadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ehson uchun"
+      },
+      {
+        "letter": "B",
+        "text": "Qarindosh uchun"
+      },
+      {
+        "letter": "C",
+        "text": "Tijorat"
+      },
+      {
+        "letter": "D",
+        "text": "Insoniy hojat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 64,
+    "question": "Juma uchun qachon chiqadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bomdoddan keyin"
+      },
+      {
+        "letter": "B",
+        "text": "Peshindan oldin"
+      },
+      {
+        "letter": "C",
+        "text": "Chiqmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Zavoldan keyin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 65,
+    "question": "Juma uchun chiqib ko‘p qolsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "1/3 buziladi"
+      },
+      {
+        "letter": "C",
+        "text": "Yarmi buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Buzilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 66,
+    "question": "E’tikofda savdo qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oziq-ovqat sotish mumkin"
+      },
+      {
+        "letter": "B",
+        "text": "Mol olib kelib sotish mumkin"
+      },
+      {
+        "letter": "C",
+        "text": "Mol keltirmay savdo"
+      },
+      {
+        "letter": "D",
+        "text": "Umuman mumkin emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 67,
+    "question": "E’tikofdagi nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zikr qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Sukut"
+      },
+      {
+        "letter": "C",
+        "text": "To‘g‘ri javob yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Ko‘p uxlaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 68,
+    "question": "Jinsiy aloqa qilsa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Buzilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "1/4 buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Fatvoga qaraydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 69,
+    "question": "Boshqa joyga yaqinlik qilsa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Esdan chiqsa buzilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Shahvat bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Maniy chiqsa buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 70,
+    "question": "Bu amal hukmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Harom"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh"
+      },
+      {
+        "letter": "C",
+        "text": "Yoshi katta bo‘lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Mustakrah"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 71,
+    "question": "Ayol qayerda e’tikof qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Masjidda"
+      },
+      {
+        "letter": "B",
+        "text": "Uyida"
+      },
+      {
+        "letter": "C",
+        "text": "Har joyda"
+      },
+      {
+        "letter": "D",
+        "text": "Solih uyda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 72,
+    "question": "Nazr qilsa kechasi ham o‘tiradimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q javob"
+      },
+      {
+        "letter": "D",
+        "text": "Ixtiyoriy"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 73,
+    "question": "Ketma-ket shart qilinmasa?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Lozim"
+      },
+      {
+        "letter": "B",
+        "text": "Lozim emas"
+      },
+      {
+        "letter": "C",
+        "text": "B va D"
+      },
+      {
+        "letter": "D",
+        "text": "Ixtiyoriy"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 74,
+    "question": "2 kun nazr qilsa qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "2 kunduz"
+      },
+      {
+        "letter": "B",
+        "text": "2 kunduz 1 kecha"
+      },
+      {
+        "letter": "C",
+        "text": "1 kunduz 1 kecha"
+      },
+      {
+        "letter": "D",
+        "text": "2 kunduz 2 kecha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 75,
+    "question": "Kunduzi niyat qilsa bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "C",
+        "text": "Qari bo‘lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Ixtilof bor"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  }
+]

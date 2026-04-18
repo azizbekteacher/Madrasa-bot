@@ -1,0 +1,2810 @@
+[
+  {
+    "number": 1,
+    "question": "“Zakot” so‘zi lug‘atda qanday ma’noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Berish"
+      },
+      {
+        "letter": "B",
+        "text": "Poklik"
+      },
+      {
+        "letter": "C",
+        "text": "Rivojlanish"
+      },
+      {
+        "letter": "D",
+        "text": "Baraka"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 2,
+    "question": "“Zakot” so‘zi shar’iy istilohda qanday ma’noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Maxsus moldan maxsus juzni maxsus shaxsga Allohning rizoligi uchun shariatda tayin qilinganidek mulk qilib berish"
+      },
+      {
+        "letter": "B",
+        "text": "Molni kambag‘allarga taqsimlash"
+      },
+      {
+        "letter": "C",
+        "text": "Tijorat molidan sadaqa berish"
+      },
+      {
+        "letter": "D",
+        "text": "Qarzni uzish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 3,
+    "question": "Zakot kimlarga vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Musulmon, balog‘atga yetgan kishiga"
+      },
+      {
+        "letter": "B",
+        "text": "Boy, hur, musulmon kishiga"
+      },
+      {
+        "letter": "C",
+        "text": "Hur, musulmon, mukallaf, o‘suvchi nisobga to‘liq ega bo‘lgan molikka"
+      },
+      {
+        "letter": "D",
+        "text": "Tijoratchiga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 4,
+    "question": "Molning o‘sishi nimalar bilan bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Meros va hadya bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Pul bilan (tillo va kumushga o‘xshash) yoki (yilning aksarida) dalada boqish bilan, yoki tijorat niyatida bir yil aylanish sharti ila banda tomonidan talab qilinadigan qarz va asl хojatdan ortiqcha bo‘lishi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tijorat bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat chorva bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 5,
+    "question": "Qanday mollarda zakot vojib bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tijorat molida"
+      },
+      {
+        "letter": "B",
+        "text": "O‘suvchi molida"
+      },
+      {
+        "letter": "C",
+        "text": "Mukotobda, umid uzilganidan bir necha kun o‘tib qo‘liga tushgan molda, tan olinmagan, hujjati bo‘lmagan va musodara qilib olingan molda farz bo‘lmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Chorva molida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 6,
+    "question": "Zakotda niyat qaysi vaqtda shart qilingan?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nisobga yetganda"
+      },
+      {
+        "letter": "B",
+        "text": "Bir yil o‘tganda"
+      },
+      {
+        "letter": "C",
+        "text": "Ado etish yoki uni ajratish vaqtida niyat shart qilinadi."
+      },
+      {
+        "letter": "D",
+        "text": "Mol topilganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 7,
+    "question": "Zakotda niyyat qachon shart qilinmaydi",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Molning hammasini sadaqa qilib yuborsa"
+      },
+      {
+        "letter": "B",
+        "text": "Tijorat moli boʻlsa"
+      },
+      {
+        "letter": "C",
+        "text": "Pul bilan bersa"
+      },
+      {
+        "letter": "D",
+        "text": "b va c javob toʻgʻri"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 8,
+    "question": "Har besh tuyadan qancha zakot chiqarish farz bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir dona qo‘y"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki dona qo‘y"
+      },
+      {
+        "letter": "C",
+        "text": "Bir tuya"
+      },
+      {
+        "letter": "D",
+        "text": "Vojib boʻlmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 9,
+    "question": "Tuyalar soni yigirma beshtaga yetsa, qancha zakot chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir dona qo‘y"
+      },
+      {
+        "letter": "B",
+        "text": "Bitta “binti maxoz”"
+      },
+      {
+        "letter": "C",
+        "text": "Bitta “binti labun”"
+      },
+      {
+        "letter": "D",
+        "text": "Bir 3 yoshli tuya"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 10,
+    "question": "Tuyalar soni nechta yetganda bitta “binti labun” beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "25 ta"
+      },
+      {
+        "letter": "B",
+        "text": "30 ta"
+      },
+      {
+        "letter": "C",
+        "text": "36 ta"
+      },
+      {
+        "letter": "D",
+        "text": "46 ta"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 11,
+    "question": "Tuyalar soni nechta yetganda “hiqqa” beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "36 taga"
+      },
+      {
+        "letter": "B",
+        "text": "40 taga"
+      },
+      {
+        "letter": "C",
+        "text": "45 taga"
+      },
+      {
+        "letter": "D",
+        "text": "46 taga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 12,
+    "question": "1 yoshga toʻlib, 2 yoshga qarab ketayotgan tuya?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "binti labun"
+      },
+      {
+        "letter": "B",
+        "text": "hiqqo"
+      },
+      {
+        "letter": "C",
+        "text": "binti maxoz"
+      },
+      {
+        "letter": "D",
+        "text": "jazaa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 13,
+    "question": "Tuyalar soni 61 taga yetganda zakotga nima beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bitta qo‘y"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkita binti labun"
+      },
+      {
+        "letter": "C",
+        "text": "Jazaa"
+      },
+      {
+        "letter": "D",
+        "text": "Uchta hiqqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 14,
+    "question": "Tuyalar soni 76 tadan 90 gacha bo‘lsa, ularning zakoti qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkita hiqqa"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkita binti labun"
+      },
+      {
+        "letter": "C",
+        "text": "Bitta qo‘y"
+      },
+      {
+        "letter": "D",
+        "text": "3 ta hiqqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 15,
+    "question": "Tuyalar soni 91 tadan 120 gacha bo‘lsa, ularning zakoti qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkita hiqqa"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkita binti labun"
+      },
+      {
+        "letter": "C",
+        "text": "Bitta qo‘y va bitta binti maxoz"
+      },
+      {
+        "letter": "D",
+        "text": "Jaza"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 16,
+    "question": "120 ta tuyadan keyin tuyalarining har beshtasi va har 25 tasidan nima zakotga chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkita hiqqa"
+      },
+      {
+        "letter": "B",
+        "text": "Bitta qo‘y va bitta binti maxoz"
+      },
+      {
+        "letter": "C",
+        "text": "3 ta hiqqa"
+      },
+      {
+        "letter": "D",
+        "text": "Ikkita binti labun"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 17,
+    "question": "Tuyalar soni 150 ta bo‘lsa, ularning zakoti qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkita hiqqa"
+      },
+      {
+        "letter": "B",
+        "text": "Bitta qo‘y"
+      },
+      {
+        "letter": "C",
+        "text": "3 ta hiqqa"
+      },
+      {
+        "letter": "D",
+        "text": "Ikkita binti labun"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 18,
+    "question": "Tuyalarda har 46 tadan 50 tagacha nima ziyoda qilinadi? (ya’ni 196 tadan 204 tagacha zakot qanday bo‘ladi?)",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bitta qo‘y ziyoda qilinadi"
+      },
+      {
+        "letter": "B",
+        "text": "Bitta hiqqa ziyoda qilinadi (shunda 196 tadan 204 tagacha 4 ta hiqqa bo‘ladi)"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkita binti labun ziyoda qilinadi"
+      },
+      {
+        "letter": "D",
+        "text": "3 ta hiqqa bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 19,
+    "question": "Tuyalar soni 345 boʻlsa, ularning zakoti qanday boʻladi",
+    "options": [
+      {
+        "letter": "A",
+        "text": "7 ta hiqqa"
+      },
+      {
+        "letter": "B",
+        "text": "6 ta hiqqa 1 ta qoʻy, 1 ta binti maxoz"
+      },
+      {
+        "letter": "C",
+        "text": "6 ta hiqqa 1 ta binti labun"
+      },
+      {
+        "letter": "D",
+        "text": "5 ta hiqqa 1 ta qoʻy, 1 ta binti labun"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 20,
+    "question": "Qoramollar soni nechtaga yetganda zakot chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "40 taga"
+      },
+      {
+        "letter": "B",
+        "text": "60 taga"
+      },
+      {
+        "letter": "C",
+        "text": "30 taga"
+      },
+      {
+        "letter": "D",
+        "text": "50 taga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 21,
+    "question": "Qoramollar soni nechtaga yetganda bir yoshli erkak yoki urg‘ochi buzoq chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "40 ta"
+      },
+      {
+        "letter": "B",
+        "text": "30 ta"
+      },
+      {
+        "letter": "C",
+        "text": "60 ta"
+      },
+      {
+        "letter": "D",
+        "text": "20 ta"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 22,
+    "question": "Qoramollar soni 40 taga yetganda zakot uchun nima ajratiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir yoshli erkak yoki urg‘ochi buzoq"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki yoshli erkak yoki urg‘ochi buzoq"
+      },
+      {
+        "letter": "C",
+        "text": "Bitta qo‘y"
+      },
+      {
+        "letter": "D",
+        "text": "3 ta hiqqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 23,
+    "question": "Qoramollar soni nechtadan nechtagacha hisoblanadi? (ya’ni nechtaga bitta ziyoda bo‘lganda buzoqning (qiymatidan) 1/40 biridan zakot chiqaradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "30 tadan 40 gacha"
+      },
+      {
+        "letter": "B",
+        "text": "50 tadan 70 gacha"
+      },
+      {
+        "letter": "C",
+        "text": "40 tadan 60 gacha"
+      },
+      {
+        "letter": "D",
+        "text": "60 tadan 80 gacha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 24,
+    "question": "Har nechtadan nechtagacha bitta bir yoshli erkak buzoq ziyoda qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "40 tadan 50 gacha"
+      },
+      {
+        "letter": "B",
+        "text": "50 tadan 59 gacha"
+      },
+      {
+        "letter": "C",
+        "text": "60 tadan 69 gacha"
+      },
+      {
+        "letter": "D",
+        "text": "30 tadan 39 gacha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 25,
+    "question": "Nechtadan nechtagacha bitta ikki yoshli urg‘ochi buzoq ziyoda qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "80 tadan 89 gacha"
+      },
+      {
+        "letter": "B",
+        "text": "90 tadan 99 gacha"
+      },
+      {
+        "letter": "C",
+        "text": "100 tadan 109 gacha"
+      },
+      {
+        "letter": "D",
+        "text": "110 tadan 119 gacha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 26,
+    "question": "Qo‘y va echkilar soni nechtaga yetganda zakot chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "30 ta bo‘lganda"
+      },
+      {
+        "letter": "B",
+        "text": "35 ta bo‘lganda"
+      },
+      {
+        "letter": "C",
+        "text": "40 ta bo‘lganda"
+      },
+      {
+        "letter": "D",
+        "text": "50 ta bo‘lganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 27,
+    "question": "Qo‘y va echkilar soni nechtaga etganda ikkita qo‘y vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "101–120 gacha"
+      },
+      {
+        "letter": "B",
+        "text": "121–200 gacha"
+      },
+      {
+        "letter": "C",
+        "text": "201–399 gacha"
+      },
+      {
+        "letter": "D",
+        "text": "400 dan yuqori"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 28,
+    "question": "Qo‘y va echkilar soni nechtaga yetganda uchta qo‘y yoki echki vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "101–120 gacha"
+      },
+      {
+        "letter": "B",
+        "text": "121–200 gacha"
+      },
+      {
+        "letter": "C",
+        "text": "201–399 gacha"
+      },
+      {
+        "letter": "D",
+        "text": "400 dan yuqori"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 29,
+    "question": "Otlar soni nechtaga yetganda zakot chiqarish vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har biridan bir dinor"
+      },
+      {
+        "letter": "B",
+        "text": "Har biridan bir dirham"
+      },
+      {
+        "letter": "C",
+        "text": "Har biridan ikki dinor"
+      },
+      {
+        "letter": "D",
+        "text": "Zakot vojib bo‘lmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 30,
+    "question": "Otlardan zakot qay ko‘rinishda chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har bir otdan bir dinor"
+      },
+      {
+        "letter": "B",
+        "text": "Har bir otdan ikki dinor"
+      },
+      {
+        "letter": "C",
+        "text": "Har bir otdan 1/40"
+      },
+      {
+        "letter": "D",
+        "text": "A va C javob toʻgʻri"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 31,
+    "question": "Qanday hayvonlardan zakot berish farz bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uy hayvonlaridan"
+      },
+      {
+        "letter": "B",
+        "text": "Yilning ko‘p qismida yaylovda boqiladigan hayvonlardan"
+      },
+      {
+        "letter": "C",
+        "text": "Ish hayvonlaridan"
+      },
+      {
+        "letter": "D",
+        "text": "Har qanday hayvondan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 32,
+    "question": "Kichik hayvonlar va ish hayvonlaridan zakot chiqariladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, chiqariladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat kichiklaridan"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat ish hayvonlaridan"
+      },
+      {
+        "letter": "D",
+        "text": "Yo‘q, berilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 33,
+    "question": "Zakot chiqariluvchi hayvonlardan qandaylarini olish vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Eng yaxshisini"
+      },
+      {
+        "letter": "B",
+        "text": "Eng semizini"
+      },
+      {
+        "letter": "C",
+        "text": "O‘rtachasini"
+      },
+      {
+        "letter": "D",
+        "text": "Eng yoshini"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 34,
+    "question": "Qoramollar soni 120 taga yetganda qanday zakot chiqaradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "4 ta bir yoshli buzoq"
+      },
+      {
+        "letter": "B",
+        "text": "3 ta ikki yoshli buzoq"
+      },
+      {
+        "letter": "C",
+        "text": "2 ta bir yoshli buzoq 1 ta ikki yoshli buzoq"
+      },
+      {
+        "letter": "D",
+        "text": "A va B javob toʻgʻri"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 35,
+    "question": "Tilloning nisobi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "20 misqol"
+      },
+      {
+        "letter": "B",
+        "text": "25 misqol"
+      },
+      {
+        "letter": "C",
+        "text": "50 misqol"
+      },
+      {
+        "letter": "D",
+        "text": "85 misqol"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 36,
+    "question": "Kumushning nisobi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "100 dirham"
+      },
+      {
+        "letter": "B",
+        "text": "150 dirham"
+      },
+      {
+        "letter": "C",
+        "text": "200 dirham"
+      },
+      {
+        "letter": "D",
+        "text": "250 dirham"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 37,
+    "question": "Dirhamlarning har uchtasi necha misqolga teng keladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "10 misqolga"
+      },
+      {
+        "letter": "B",
+        "text": "7 misqolga"
+      },
+      {
+        "letter": "C",
+        "text": "8 misqolga"
+      },
+      {
+        "letter": "D",
+        "text": "9 misqolga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 38,
+    "question": "Ishlangan (ma’mul) va xom (tibr) kumush va tillolardan qancha zakot chiqarish farz bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "O‘ndan biri (1/10)"
+      },
+      {
+        "letter": "B",
+        "text": "Yigirmadan biri (1/20)"
+      },
+      {
+        "letter": "C",
+        "text": "Qirqdan biri (1/40)"
+      },
+      {
+        "letter": "D",
+        "text": "Beshdan biri (1/5)"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 39,
+    "question": "Imom Abu Hanifa rohimahulloh nazarlarida tillo va kumushlarning nisobiga ziyoda bo‘lgan har qancha miqdoridan zakot chiqariladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, chiqarilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Har beshdan biridan chiqariladi (1/5)"
+      },
+      {
+        "letter": "C",
+        "text": "Har qirqdan biridan chiqariladi (1/40"
+      },
+      {
+        "letter": "D",
+        "text": "Yarmidan chiqariladi (1/2)"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 40,
+    "question": "Tilloga biror narsa aralashtirilsa, tilloning hisobi qanday chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kumushga qarab chiqariladi"
+      },
+      {
+        "letter": "B",
+        "text": "Hammasi teng hisoblanadi"
+      },
+      {
+        "letter": "C",
+        "text": "G‘olibi e’tiborga olinadi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat tillo hisoblanadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 41,
+    "question": "Tillo-kumush, qoramol-chorvadan boshqa yana nimalardan zakot chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat dehqonchilik mahsulotlaridan"
+      },
+      {
+        "letter": "B",
+        "text": "Merosdan qolgan mol-mulkdan"
+      },
+      {
+        "letter": "C",
+        "text": "Meros yo‘lidan boshqa yo‘l bilan molik bo‘lib, tijorat niyatidagi narsaning qiymati tillo yoki kumush nisobiga yetsa, faqirlarga manfaatlirog‘idan zakot chiqariladi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat chorvadan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 42,
+    "question": "Zakot, fitr sadaqasi, kafforat, ushr va nazrlarda qiymatini berish joiz bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Ha, joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Makruh"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat zaruratda joiz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 43,
+    "question": "Nisobdagi molning bir yil turgandan so‘ng barchasi yoki ba’zisi nobud bo‘lganda zakot chiqariladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hammasidan chiqariladi"
+      },
+      {
+        "letter": "B",
+        "text": "Yarmidan chiqariladi"
+      },
+      {
+        "letter": "C",
+        "text": "Nobud bo‘lganlarining miqdoridan zakot soqit bo‘ladi, garchi molning barchasi halok bo‘lsa barchasidan soqit bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat qolganidan chiqariladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 44,
+    "question": "Agar aralashgan narsa tillodan koʻp boʻlsa nima qilinadi",
+    "options": [
+      {
+        "letter": "A",
+        "text": "teng hisoblanadi"
+      },
+      {
+        "letter": "B",
+        "text": "zakot berish shart emas"
+      },
+      {
+        "letter": "C",
+        "text": "hammasidan beradi"
+      },
+      {
+        "letter": "D",
+        "text": "tilloning qiymati aniqlanadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 45,
+    "question": "Zakot nisobga yetgach, afv qilinganidan ziyoda narsadan ham beriladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ba’zidan beriladi"
+      },
+      {
+        "letter": "B",
+        "text": "Afv qilingan narsada berilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Beriladi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yarimidan beriladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 46,
+    "question": "Qirqta tuyadan 15 tasi bir yil turgandan so‘ng halok bo‘lsa, nima qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zakot berilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki qo‘y beriladi"
+      },
+      {
+        "letter": "C",
+        "text": "Bitta binti maxoz beriladi"
+      },
+      {
+        "letter": "D",
+        "text": "bitta binti labun beriladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 47,
+    "question": "Yilning o‘rtasida ko‘paygan foydada zakot borasida qanday yo‘l tutiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yangi yil kutadi"
+      },
+      {
+        "letter": "B",
+        "text": "Yarim yil kutadi"
+      },
+      {
+        "letter": "C",
+        "text": "O‘z nisobidan bo‘lgan nisobga qo‘shiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Zakot berilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 48,
+    "question": "Zakot nisobini mukammal qilish uchun qanday yo‘l tutiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tilla kumushga qo‘shilib, tijorat mollari qiymati ikkisini qiymatiga qo‘shiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Tillo chorvaga qo‘shiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Alohida-alohida hisoblanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech biri qo‘shilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 49,
+    "question": "Nisobning yil ichida nuqsonga uchrashi zakotni soqit qiladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, soqit qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Soqit qilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat yarmini soqit qiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 50,
+    "question": "Zakotni bir yoki ikki yildan ko‘p yil uchun hamda bir nisobga ega boʻlgan kishi bir necha nisobning zakotini oldindan berishi joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat bir yil oldin beriladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat nisobda mumkin"
+      },
+      {
+        "letter": "D",
+        "text": "Joiz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 51,
+    "question": "Nima uchun yoʻlga ushrchi qo‘yiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Musulmon tijoratchilarodan zakot olish uchun"
+      },
+      {
+        "letter": "B",
+        "text": "Zimmiylardan ushr olish uchun"
+      },
+      {
+        "letter": "C",
+        "text": "Yoʻllarga qoʻyilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "A va B javob toʻgʻri"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 52,
+    "question": "Musulmon tijoratchilardan zakot va zimmiylardan ushr qancha miqdorda olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uchdan biri olinadi"
+      },
+      {
+        "letter": "B",
+        "text": "Musulmondan yigirmadan biri(1/20), zimmiydan qirqdan biri olinadi (1/40)"
+      },
+      {
+        "letter": "C",
+        "text": "Musulmondan qirqdan biri (1/40), zimmiydan uning ikki barobari olinadi (1/20)"
+      },
+      {
+        "letter": "D",
+        "text": "Teng olinadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 53,
+    "question": "Agar zimmiy va musulmon kishi bir yil o‘tganini yoki qarzdan forig‘ ekanini inkor qilsalar (yaʼni qarzim bor desa) qanday hukm chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Guvoh keltiradi"
+      },
+      {
+        "letter": "B",
+        "text": "Qarzini to‘laydi"
+      },
+      {
+        "letter": "C",
+        "text": "So‘zi olinmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Qasam ila ularning gaplari qabul qilinadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 54,
+    "question": "Borligi ma’lum boshqa ushrchiga yoki faqirga  ushr berganligini da’vo qilsalar da’volari qabul qilinadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, qabul qilinmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Guvoh bilan qabul qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Qasam ila qabul qilinadi"
+      },
+      {
+        "letter": "D",
+        "text": "B va C javob toʻgʻri"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 55,
+    "question": "Ushrchiga “hayvonlarning ushrini berganman” desa, tujjorlarning gaplari tasdiqlanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tasdiqlanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Tasdiqlanmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Guvoh kerak bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "A va C javob toʻgʻri"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 56,
+    "question": "Ushrchi harbiydan, agar ular bizdan qancha olishi noma’lum bo‘lsa, qancha ushr oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1/5"
+      },
+      {
+        "letter": "B",
+        "text": "1/10"
+      },
+      {
+        "letter": "C",
+        "text": "1/20"
+      },
+      {
+        "letter": "D",
+        "text": "1/40"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 57,
+    "question": "Ushrchi harbiydan, agar ular bizdan qancha olishi ma’lum bo‘lsa, qancha ushr oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ular oladigan miqdoricha oladi"
+      },
+      {
+        "letter": "B",
+        "text": "Ular oladigan miqdordan 2 barobar koʻp oladi"
+      },
+      {
+        "letter": "C",
+        "text": "1/5"
+      },
+      {
+        "letter": "D",
+        "text": "1/10"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 58,
+    "question": "Ushrchi harbiydan, agar harbiylar bizdan ushr olmasalar, qancha ushr oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1/10"
+      },
+      {
+        "letter": "B",
+        "text": "Musulmondan olingandek 1/40 olinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Olinmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "1/20"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 59,
+    "question": "Zimmiyning xamri, toʻng‘izi va qo‘lidagi omonatdan ushr olinadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xamir va toʻngʻizdan 1/20 olinadi, omonatdan olinmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Xamirdan 1/10 olinadi, toʻngʻiz va omonatdan olinmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Xamirdan 1/20 olinadi, toʻngʻiz va omonatdan olinmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech biridan olinmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 60,
+    "question": "Harbiy bir yil o‘tmasdan o‘z diyoridan kelib yana ushrchiga yo‘liqsa, undan ushr ikkinchi marta olinadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Olinadi"
+      },
+      {
+        "letter": "B",
+        "text": "Yarimi olinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Mutlaqo olinmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "1/10 olinadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 61,
+    "question": "Xiroj va ushr yeridan topilgan tilla va kumushdan qancha zakot olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1/10"
+      },
+      {
+        "letter": "B",
+        "text": "1/5"
+      },
+      {
+        "letter": "C",
+        "text": "1/40"
+      },
+      {
+        "letter": "D",
+        "text": "1/20"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 62,
+    "question": "Xiroj va ushr yerlaridan topilgan tilla va kumushlardan zakot olingach, qolganini nima qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Egasi oladi"
+      },
+      {
+        "letter": "B",
+        "text": "Agar yer egasi bo‘lmasa, topib olgan kishiga beriladi"
+      },
+      {
+        "letter": "C",
+        "text": "Sadaqa qilinadi"
+      },
+      {
+        "letter": "D",
+        "text": "A va B javob toʻgʻri"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 63,
+    "question": "O‘z hovlisidan topib olingan ma’dandan qancha zakot chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1/10"
+      },
+      {
+        "letter": "B",
+        "text": "1/40"
+      },
+      {
+        "letter": "C",
+        "text": "1/5"
+      },
+      {
+        "letter": "D",
+        "text": "Zakot chiqarilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 64,
+    "question": "Luʼluʼ(dur) va anbardan qancha zakot chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zakot chiqarilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "1/5 ni sadaqa qilish mustahab"
+      },
+      {
+        "letter": "C",
+        "text": "1/40"
+      },
+      {
+        "letter": "D",
+        "text": "1/5"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 65,
+    "question": "Tog‘da topilgan firuzadan qancha zakot chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zakot chiqarilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "1/5"
+      },
+      {
+        "letter": "C",
+        "text": "1/40"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 66,
+    "question": "Islomning belgisi va kufrning belgisi bor dafina (insonlar tomonidan yerga ko‘milgan narsa)dan qancha zakot olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hammasidan 1/10 qismi chiqariladi."
+      },
+      {
+        "letter": "B",
+        "text": "Islom belgisi bor dafina topib olingan narsaga o‘xshaydi. Kufrning belgisi bor dafinadan 1/5 chiqariladi."
+      },
+      {
+        "letter": "C",
+        "text": "Hech qanday zakot olinmaydi, hammasi topgan kishiga qoladi."
+      },
+      {
+        "letter": "D",
+        "text": "Faqat Islom belgisi bo‘lganidan 1/4 qismi zakot uchun olinadi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 67,
+    "question": "Kufrning belgisi bor dafinani zakotidan qolgani nima qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Musulmonlar baytulmoliga (davlat xazinasiga) topshiriladi."
+      },
+      {
+        "letter": "B",
+        "text": "Faqat kambag‘al va miskinlarga bo‘lib beriladi."
+      },
+      {
+        "letter": "C",
+        "text": "Topib olgan kishiga beriladi, yerning egasi bo‘lsa, yer egasiga beriladi."
+      },
+      {
+        "letter": "D",
+        "text": "Masjid va madrasalar qurilishiga sarflanadi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 68,
+    "question": "Harb diyorida omonlik so‘rab turgan kishi ularning sahrosidan yer osti boyliklaridan biron bir narsa topib olsa, qancha zakot chiqaradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Topgan narsasining yarmini zakot qilib beradi."
+      },
+      {
+        "letter": "B",
+        "text": "1/5 qismini musulmonlar baytulmoligaga topshiradi."
+      },
+      {
+        "letter": "C",
+        "text": "Hammasi topib olgan kishiga."
+      },
+      {
+        "letter": "D",
+        "text": "Sahro mulki bo‘lgani uchun davlatga qaytariladi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 69,
+    "question": "Harb diyorida omonlik so‘rab turgan kishi ularning hovlisidan (ya’ni ahli harbdan birining mulki bo‘lgan joydan) topib olingan yer osti boyliklaridan qancha zakot chiqariladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hovlining egasiga qaytib beriladi."
+      },
+      {
+        "letter": "B",
+        "text": "1/10 qismi zakot qilinadi, qolgani topuvchiga."
+      },
+      {
+        "letter": "C",
+        "text": "Faqat davlat tasarrufiga o‘tkaziladi."
+      },
+      {
+        "letter": "D",
+        "text": "Topgan kishining o‘ziga qoladi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 70,
+    "question": "Harb diyorida omonlik so‘rab turgan kishi egasi yo‘q yerdan ular ko‘mgan matoni topib olsa, mato nima qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hammasi o‘sha davlatning o‘zida qoladi."
+      },
+      {
+        "letter": "B",
+        "text": "1/5 ni musulmon davlatga berib, qolganini topib olgan kishi oladi."
+      },
+      {
+        "letter": "C",
+        "text": "Faqat kambag‘allarga tarqatiladi."
+      },
+      {
+        "letter": "D",
+        "text": "To‘liqligicha topib olgan kishiga beriladi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 71,
+    "question": "Tog‘ning, xirojiy yerning va ushriy yerning asalidan ushr beriladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat xirojiy yerdan olinadigan asaldan beriladi."
+      },
+      {
+        "letter": "B",
+        "text": "Hech biridan ushr berilmaydi."
+      },
+      {
+        "letter": "C",
+        "text": "Tog‘dan va ushriy yerdan beriladi. Xirojiy yerdan emas."
+      },
+      {
+        "letter": "D",
+        "text": "Barcha turdagi yerlardan ushr olinadi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 72,
+    "question": "Ushriy yerning mevasidan ushr beriladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har qanday holatda 1/10 qismi beriladi."
+      },
+      {
+        "letter": "B",
+        "text": "Berilmaydi. Agar yomg‘ir sug‘organ bo‘lsa, beriladi."
+      },
+      {
+        "letter": "C",
+        "text": "Faqat meva sotilgandan keyin pulidan beriladi."
+      },
+      {
+        "letter": "D",
+        "text": "Mevadan ushr olinmaydi, faqat g‘alladan olinadi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 73,
+    "question": "Ushriy yerning nimalaridan ushr berilmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bug‘doy va arpa kabi donlardan."
+      },
+      {
+        "letter": "B",
+        "text": "O‘tinga o‘xshagan narsalardan."
+      },
+      {
+        "letter": "C",
+        "text": "Paxta va zig‘ir kabi ekinlardan."
+      },
+      {
+        "letter": "D",
+        "text": "Uzum va xurmo kabi mevalardan."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 74,
+    "question": "Agar katta paqir yoki charxpalak ila sug‘orilsa, qancha ushr olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1/10"
+      },
+      {
+        "letter": "B",
+        "text": "1/5"
+      },
+      {
+        "letter": "C",
+        "text": "1/20"
+      },
+      {
+        "letter": "D",
+        "text": "1/40"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 75,
+    "question": "Yerdan ushr berilguncha ziroat uchun qilingan xarajat chiqarib tashlanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xarajatlar hisoblanib, ushrdan chiqarib tashlanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Chiqarib tashlanmaydi."
+      },
+      {
+        "letter": "C",
+        "text": "Faqat sug‘orish xarajatlari chiqarib tashlanadi."
+      },
+      {
+        "letter": "D",
+        "text": "Ishchilarning ish haqi chiqarib tashlanadi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 76,
+    "question": "Qanday yerlar ushriy yerlar hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ajamlar qazigan anhorlarning suvi va Iroq yerlari."
+      },
+      {
+        "letter": "B",
+        "text": "Osmon, buloq va quduqning suvi shuningdek, arab yerlari, islomni qabul qilib, ularning qo‘llarida qolgan yer, kuch bilan fath qilinib, lashkarimizga bo‘lib berilgan yer hamda Basra yerlari ushriydir."
+      },
+      {
+        "letter": "C",
+        "text": "Kuch bilan fath qilinib, so‘ng sulh tuzilgan barcha yerlar."
+      },
+      {
+        "letter": "D",
+        "text": "Faqatgina yangi ochilgan va ekin ekiladigan quruq yerlar."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 77,
+    "question": "Kimning nazdida to‘rt daryoning (Sayhun, Jayhun, Furot, Dajla) suvi ham ushriy hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Imom Abu Yusuf rohimahulloh."
+      },
+      {
+        "letter": "B",
+        "text": "Imom Abu Hanifa rohimahulloh."
+      },
+      {
+        "letter": "C",
+        "text": "Imom Muhammad rohimahulloh."
+      },
+      {
+        "letter": "D",
+        "text": "Imom Molik rohimahulloh."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 78,
+    "question": "Kimning nazdida to‘rt daryoning (Sayhun, Jayhun, Furot, Dajla) suvi ushriy hisoblanmaydi? (Balki xarojiy)",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Imom Abu Yusuf rohimahulloh."
+      },
+      {
+        "letter": "B",
+        "text": "Imom Muhammad rohimahulloh."
+      },
+      {
+        "letter": "C",
+        "text": "Imom Shofe’iy rohimahulloh."
+      },
+      {
+        "letter": "D",
+        "text": "Imom Ahmad ibn Hanbal rohimahulloh."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 79,
+    "question": "Qanday yerlar xarojiy yer hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqatgina Basra va uning atrofidagi yerlar."
+      },
+      {
+        "letter": "B",
+        "text": "Arab yerlari va islomni qabul qilgan aholi qo‘lidagi yerlar."
+      },
+      {
+        "letter": "C",
+        "text": "Ajamlar qazigan anhorlarning suvi, Iroq yerlari va kuch bilan fath qilinib o‘z egalariga qoldirilgan yerlar, kuch bilan fath qilinib sulh tuzilgan yerlar."
+      },
+      {
+        "letter": "D",
+        "text": "Osmon va buloq suvi bilan sug‘oriladigan barcha yerlar."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 80,
+    "question": "Yangi ochilgan quruq yer qanday yer hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim xarojiy yer hisoblanadi."
+      },
+      {
+        "letter": "B",
+        "text": "O‘z yaqinidagi yer e’tiborida bo‘ladi."
+      },
+      {
+        "letter": "C",
+        "text": "Har doim ushriy yer hisoblanadi."
+      },
+      {
+        "letter": "D",
+        "text": "Davlat tasarrufidagi yer hisoblanadi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 81,
+    "question": "Xaroj necha xil bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "3 xil."
+      },
+      {
+        "letter": "B",
+        "text": "4 xil."
+      },
+      {
+        "letter": "C",
+        "text": "5 xil"
+      },
+      {
+        "letter": "D",
+        "text": "2 xil"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 82,
+    "question": "Muqosama xaroj yeridan qancha soliq olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Undan chiqqan mahsulotning o‘ndan biri."
+      },
+      {
+        "letter": "B",
+        "text": "Undan chiqqan mahsulotning to‘rtdan biri yoki shunga o‘xshash ma’lum qismi."
+      },
+      {
+        "letter": "C",
+        "text": "Har bir jarib yer uchun bir dirham."
+      },
+      {
+        "letter": "D",
+        "text": "Faqatgina chorvachilik mahsulotlarining yarmi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 83,
+    "question": "Muqosama xarojining eng ko‘pini chegarasi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "To‘rtdan biri."
+      },
+      {
+        "letter": "B",
+        "text": "Uchdan biri."
+      },
+      {
+        "letter": "C",
+        "text": "Yarmi."
+      },
+      {
+        "letter": "D",
+        "text": "Chegarasi yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 84,
+    "question": "Muvazzafa xaroji qanday yerga o‘xshaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umar roziyallohu anhu Savod yerlari aholisiga solgan soliqqa o‘xshaydi."
+      },
+      {
+        "letter": "B",
+        "text": "Shom yerlari uchun belgilangan ushriy soliqqa o‘xshaydi."
+      },
+      {
+        "letter": "C",
+        "text": "Misr xalqi to‘laydigan zakot miqdoriga o‘xshaydi."
+      },
+      {
+        "letter": "D",
+        "text": "Basra aholisining maxsus yer solig‘iga o‘xshaydi."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 85,
+    "question": "Muvazzaf xarojida suv yetadigan har bir jaribdan qancha soliq olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikki dirham va ikki so‘ bug‘doy."
+      },
+      {
+        "letter": "B",
+        "text": "Faqatgina besh dirham kumush pul."
+      },
+      {
+        "letter": "C",
+        "text": "Bir dirham va bir so‘ bug‘doy, bir so‘ arpa va bir dirham."
+      },
+      {
+        "letter": "D",
+        "text": "Uch so‘ arpa va bir yarim dirham."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 86,
+    "question": "Muvazzaf xarojida bir jarib sabzavot maydonidan qancha soliq olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Olti dirham."
+      },
+      {
+        "letter": "B",
+        "text": "Ikki dirham"
+      },
+      {
+        "letter": "C",
+        "text": "O‘n dirham."
+      },
+      {
+        "letter": "D",
+        "text": "Besh dirham."
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 87,
+    "question": "Bir-biriga tutashgan bir jarib tokzor va xurmozorlardan qancha soliq olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "5 dirham"
+      },
+      {
+        "letter": "B",
+        "text": "10 dirham"
+      },
+      {
+        "letter": "C",
+        "text": "15 dirham"
+      },
+      {
+        "letter": "D",
+        "text": "Soliq olinmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 88,
+    "question": "Qanday holatlarda xaroj solig‘i berilmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hosil juda ko‘p bo‘lganda"
+      },
+      {
+        "letter": "B",
+        "text": "Yer egasi vafot etganda"
+      },
+      {
+        "letter": "C",
+        "text": "Suv uzilib qolsa, maydonni suv bosib ketsa, ekinga biror (shamol va shunga o‘xshash narsa sabab) ofat yetsa"
+      },
+      {
+        "letter": "D",
+        "text": "Dehqonchilik qilinmasa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 89,
+    "question": "Xaroj yerni egasi ishlatishga imkoni bo‘la turib, yerni ishlovsiz qoldirsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xaroj vojib bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Xaroj bekor qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Yer musodara qilinadi"
+      },
+      {
+        "letter": "D",
+        "text": "Jarima solinadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 90,
+    "question": "Xaroj yer egasi islomga kirsa yoki musulmon odam sotib olsa, qancha soliq olinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ushr solig‘iga aylanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Soliqdan ozod qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Soliq ikki baravar ko‘payadi"
+      },
+      {
+        "letter": "D",
+        "text": "Xaroj avvalgidek qolaveradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 91,
+    "question": "Agar kofir musulmonning ushriy yerini sotib olsa, nima qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Undan xaroj olinadi"
+      },
+      {
+        "letter": "B",
+        "text": "Undan ushr olinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech qanday soliq olinmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Yer davlat tasarrufiga o‘tadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 92,
+    "question": "Qanday kishi faqir hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech vaqosi yo‘q kishi"
+      },
+      {
+        "letter": "B",
+        "text": "Nisobdan oz moli bor kishi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat uyi bor kishi"
+      },
+      {
+        "letter": "D",
+        "text": "Qarzga botgan kishi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 93,
+    "question": "Qanday kishi miskin hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nisob miqdoricha moli bor kishi"
+      },
+      {
+        "letter": "B",
+        "text": "Musofir kishi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsasi yo‘q kishi"
+      },
+      {
+        "letter": "D",
+        "text": "Ishsiz qolgan kishi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 94,
+    "question": "Zakot yig‘uvchiga zakotning qanchasi sarflanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sakkizdan biri"
+      },
+      {
+        "letter": "B",
+        "text": "To‘rtdan biri"
+      },
+      {
+        "letter": "C",
+        "text": "Amaliga qarab belgilanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Yarmi sarflanadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 95,
+    "question": "Qanday qarzdorga zakot beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qarzi ko‘p bo‘lgan har qanday kishiga"
+      },
+      {
+        "letter": "B",
+        "text": "Qarzini berganda qolgan moli nisobga yetmaydigan kishi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tadbirkorlikdan qarz bo‘lganlarga"
+      },
+      {
+        "letter": "D",
+        "text": "Boy bo‘lsa ham qarzini to‘lay olmayotganlarga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 96,
+    "question": "Kimning nazdida Allohning yo‘lida yuruvchi kishilar \"g‘oziylar\" hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Imom Abu Hanifa rohimahulloh"
+      },
+      {
+        "letter": "B",
+        "text": "Imom Muhammad rohimahulloh"
+      },
+      {
+        "letter": "C",
+        "text": "Imom Abu Yusuf rohimahulloh"
+      },
+      {
+        "letter": "D",
+        "text": "Imom Molik rohimahulloh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 97,
+    "question": "Kimning nazdida Allohning yo‘lida yuruvchi kishilar \"hojilar\" hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Imom Muhammad rohimahulloh"
+      },
+      {
+        "letter": "B",
+        "text": "Imom Abu Yusuf rohimahulloh"
+      },
+      {
+        "letter": "C",
+        "text": "Imom Shofiiy rohimahulloh"
+      },
+      {
+        "letter": "D",
+        "text": "Imom Ahmad rohimahulloh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 98,
+    "question": "Zakot beriladigan \"ibn sabil\" deb kimlarga aytiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yetim bolalarga"
+      },
+      {
+        "letter": "B",
+        "text": "Moli bor-u, moli o‘zi bilan bo‘lmagan kishi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat ilm yo‘lidagi talabalarga"
+      },
+      {
+        "letter": "D",
+        "text": "Qarindosh-urug‘larga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 99,
+    "question": "Zakot kimlarga beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat boylarga va ularning farzandlariga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqirga, miskinga, zakot yigʻuvchiga, mukotobga, qarzdorga, Allohning yoʻlida yuruvchilarga, ibn sabilga"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat ota-onaga, farzandlarga va turmush oʻrtogʻiga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat ilm yoʻlidagi talabalarga va masjid qurilishiga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 100,
+    "question": "Zakot haqdordarga qanday qilib beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qarz sifatida beriladi"
+      },
+      {
+        "letter": "B",
+        "text": "Omonat sifatida vaqtinchalik beriladi"
+      },
+      {
+        "letter": "C",
+        "text": "Sovgʻa sifatida, lekin qaytarib olish sharti bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Mulk qilib beriladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 101,
+    "question": "Orasida tugʻishganlik yoki er-xotinlik bor kishiga va oʻzining quliga zakot beriladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yoʻq, berilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Ha, agar ular juda muhtoj boʻlsa"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat er xotiniga berishi mumkin"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat quliga berishi mumkin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 102,
+    "question": "Kimlarga zakot berilmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat musofirlarga va talabalarga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat kasalmand va ojiz kishilarga"
+      },
+      {
+        "letter": "C",
+        "text": "Baʼzisini ozod qilgan quliga, boyga, boyning quliga, boyning yosh bolasiga, Banu Hoshim avlodiga, zimmiyga"
+      },
+      {
+        "letter": "D",
+        "text": "Qarindosh boʻlmagan barcha faqir kishilarga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 103,
+    "question": "Zimmiyga zakotdan boshqa sadaqalarni berish joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yoʻq, mutlaqo mumkin emas"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat hayit kunlari joiz"
+      },
+      {
+        "letter": "D",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 104,
+    "question": "Agar zakotni haqdor deb oʻylagan kishiga bergan boʻlsa-yu, zakot berilgan kishi oʻzining quli ekani ayon boʻlsa nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zakotni qaytadan haqdorga beradi"
+      },
+      {
+        "letter": "B",
+        "text": "Zakot oʻtgan hisoblanadi, qaytarmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat yarmini qaytadan beradi"
+      },
+      {
+        "letter": "D",
+        "text": "Tavba qiladi, lekin qayta bermaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 105,
+    "question": "Agar zakotni oʻzining qulidan boshqaga haqdor deb bergan boʻlsa, soʻngra u zakot berishilishi man qilingan kishilardan ekani ayon boʻlsa, qanday hukm sobit boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zakotni albatta qayta berishi shart boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Bergan pulini qaytarib oladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat nisobning bir qismini qayta beradi"
+      },
+      {
+        "letter": "D",
+        "text": "Zakotni qayta bermaydi (soqit boʻladi)"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 106,
+    "question": "Haqdorga qancha miqdorda zakot berish mandub hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uni bir yilga yetadigan mablagʻ bilan taʼminlaydigan miqdor"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat nisob miqdorining oʻndan biri"
+      },
+      {
+        "letter": "C",
+        "text": "Bir kecha-yu bir kunduz tilamchilikdan bexojat qiladigan miqdor"
+      },
+      {
+        "letter": "D",
+        "text": "Uy-joy sotib olishga yetadigan miqdor"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 107,
+    "question": "Qarzdor boʻlmagan faqirga nisob miqdoricha zakot berish yoki zakotni boshqa shaharga olib borish qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har ikkisi ham makruh amal"
+      },
+      {
+        "letter": "B",
+        "text": "Har ikkisi ham vojib amal"
+      },
+      {
+        "letter": "C",
+        "text": "Sunnat amal hisoblanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Mustahab va savobli amal"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 108,
+    "question": "Yaqin kishisiga yoki oʻz yurti aholisidan koʻra muhtojroq qavmga zakotni olib borib berish joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Makruh hisoblanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Karohatsiz joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat yaqin kishiga berish makruh"
+      },
+      {
+        "letter": "D",
+        "text": "Mutlaqo mumkin emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 109,
+    "question": "Fitr sadaqasi bugʻdoy va undan olinadigan narsadan, hamda mayizdan qancha beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har biridan bir so miqdorida"
+      },
+      {
+        "letter": "B",
+        "text": "Bugʻdoydan bir so, mayizdan yarim so"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat bir kunda yeydigan miqdoricha"
+      },
+      {
+        "letter": "D",
+        "text": "Har ikkisidan yarim so"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 110,
+    "question": "Fitr sadaqasi arpa va xurmodan qancha beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yarim so"
+      },
+      {
+        "letter": "B",
+        "text": "Har ikkisidan bir so"
+      },
+      {
+        "letter": "C",
+        "text": "Toʻrtdan bir so"
+      },
+      {
+        "letter": "D",
+        "text": "Ikki so"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 111,
+    "question": "Fitr sadaqasi kimlarga vojib boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hur, musulmon, oʻsmasa ham zakot nisobicha moli bor kishiga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat dehqon va chorvadorlarga"
+      },
+      {
+        "letter": "C",
+        "text": "Mol-mulki yoʻq boʻlgan barcha musulmonlarga"
+      },
+      {
+        "letter": "D",
+        "text": "Musulmon, oʻsadigan zakot nisobicha moli bor kishiga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 112,
+    "question": "Oʻsmasa ham zakot miqdoricha moli bor kishiga qanday amallar harom boʻladi va nima vojib boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Roʻza tutish harom boʻladi, zakot berish vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Haj qilish harom boʻladi, sadaqa berish vojib boʻladi"
+      },
+      {
+        "letter": "C",
+        "text": "Sadaqa olish harom boʻladi, qurbonlik qilish va yaqinlariga nafaqa berish vojib boʻladi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech bir amal harom boʻlmaydi, faqat namoz vojib boʻladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 113,
+    "question": "Kishi kimlar nomidan fitr sadaqasini berishi vojib boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ota-onasi va turmush oʻrtogʻi nomidan"
+      },
+      {
+        "letter": "B",
+        "text": "Oʻzini nomidan, kambagʻal yosh bolasi nomidan, mulkida boʻlgan xodimi nomidan (u mudabbar, ummu valad yoki kofir boʻlsa ham)"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat voyaga yetmagan farzandlari nomidan"
+      },
+      {
+        "letter": "D",
+        "text": "Qoʻshnilari va barcha qarindoshlari nomidan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 114,
+    "question": "Kishi kimlar nomidan fitr sadaqasini berishi vojib boʻlmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xotini, katta bolasi va boy yosh bolasidan balki, uning oʻzini molidan beradi"
+      },
+      {
+        "letter": "B",
+        "text": "Oʻzining xizmatidagi kambagʻal xodimi nomidan"
+      },
+      {
+        "letter": "C",
+        "text": "Yosh va muhtoj farzandi nomidan"
+      },
+      {
+        "letter": "D",
+        "text": "Oʻzining nomidan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 115,
+    "question": "Kishi oʻz mukotabi, tijorat uchun boʻlgan quli, qochgan quli va sheriklik qulidan qaysi imom(lar)ga xilofan fitr sadaqasini bermaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Imom Abu Hanifa va imom Abu Yusuf rohimahumalloh"
+      },
+      {
+        "letter": "B",
+        "text": "Imom Muhammad va Imom Abu Yusuf rohimahumalloh"
+      },
+      {
+        "letter": "C",
+        "text": "Imom Molik rohimahulloh"
+      },
+      {
+        "letter": "D",
+        "text": "Ixtilof yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 116,
+    "question": "Fitr sadaqasi qachon vojib boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ramazon oyining ilk kunida"
+      },
+      {
+        "letter": "B",
+        "text": "Iydi fitrning tongi otishi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Qurbon hayiti namozidan soʻng"
+      },
+      {
+        "letter": "D",
+        "text": "Ramazonning oʻrtasida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 117,
+    "question": "1) Fitr sadaqasini ortga sursa, vojibligi soqit boʻladimi? 2) Fitr sadaqasini oldindan berish joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1) soqit boʻladi 2) joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "1) soqit boʻladi 2) joiz"
+      },
+      {
+        "letter": "C",
+        "text": "1) soqit boʻlmaydi 2) joiz"
+      },
+      {
+        "letter": "D",
+        "text": "1) soqit boʻlmaydi 2) joiz emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  }
+]

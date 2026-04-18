@@ -1,0 +1,5210 @@
+[
+  {
+    "number": 1,
+    "question": "Taloq so‘zi lug‘atda qanday ma’noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikohni bog‘lash"
+      },
+      {
+        "letter": "B",
+        "text": "Moddiy va ma’naviy tugunni yechish"
+      },
+      {
+        "letter": "C",
+        "text": "Birga yashashni va’da qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Ayolni hurmat qilish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 2,
+    "question": "Taloq so‘zi shar’iy istilohda qanday ma’noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Maxsus lafz bilan nikohni ketkazish yoki halolligini nuqsonga uchratish"
+      },
+      {
+        "letter": "B",
+        "text": "Oilaviy janjalni to‘xtatish"
+      },
+      {
+        "letter": "C",
+        "text": "Er va xotinning alohida yashashi"
+      },
+      {
+        "letter": "D",
+        "text": "Ayolga mahr berish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 3,
+    "question": "Taloq kimdan voqe’ bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ayoldan"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat mukallaf erdan voqe’ bo‘ladi. Agar u mast yoki qul bo‘lsa ham"
+      },
+      {
+        "letter": "C",
+        "text": "Erning ota-onasidan"
+      },
+      {
+        "letter": "D",
+        "text": "Yosh boladan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 4,
+    "question": "Taloq kimdan voqe’ bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mast kishidan"
+      },
+      {
+        "letter": "B",
+        "text": "Quldan"
+      },
+      {
+        "letter": "C",
+        "text": "Mukallaf qul erning xojasidan va uyqudagi kishidan"
+      },
+      {
+        "letter": "D",
+        "text": "G‘azablangan kishidan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 5,
+    "question": "Ahsan taloq qanday taloq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hayz paytida qo‘yilgan taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Jinsiy aloqa bo‘lmagan poklikda bir taloq qo‘yish"
+      },
+      {
+        "letter": "C",
+        "text": "Uchta taloqni birdan aytish"
+      },
+      {
+        "letter": "D",
+        "text": "Safarda aytilgan taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 6,
+    "question": "Hasan (sunniy) taloq qanday taloq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat hayz paytida aytilgan taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bir yilda bir marta aytilgan taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Duxul qilinmagan ayolni hayzida bo‘lsa ham bir taloq qilish; duxul qilingan ayolni, u hayz ko‘radigan bo‘lsa, uch taloqni bittadan yaqinliksiz uch poklikda; kichikligi yoki noumid bo‘lgani uchun hayz ko‘rmaydigan bo‘lsa yoki homilador bo‘lsa uch taloqni yaqinlik qilingan bo‘lsa ham uch oyda bo‘lib qo‘yish"
+      },
+      {
+        "letter": "D",
+        "text": "Guvohlar oldida aytilgan taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 7,
+    "question": "Bid’iy taloq qanday taloq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yaqinlik qilingan poklikda bir taloq qilish; duxul qilingan ayolni hayzida taloq qilish; bittadan ko‘p taloq qilish va bir poklik orasida raj’at qilmay bittadan ko‘p taloq qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Ayolning roziligi bilan bo‘lgan taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat niyatda qilingan taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Safardagi taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 8,
+    "question": "Agar hayz ichida taloq qilgan bo‘lsa nima qilishi lozim bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh buziladi, boshqa chora yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Raj’at qiladi, ayol pok bo‘lganidan so‘ng xohlasa taloq qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Jarima to‘laydi"
+      },
+      {
+        "letter": "D",
+        "text": "Ayol uydan chiqib ketadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 9,
+    "question": "Hur ayollarning talog‘i nechta?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bittagina"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkita"
+      },
+      {
+        "letter": "C",
+        "text": "Uchta, agar erlari ularning xilofida, ya’ni qul bo‘lsa ham"
+      },
+      {
+        "letter": "D",
+        "text": "To‘rtta"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 10,
+    "question": "Cho‘ri ayolning talog‘i nechta?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkita agar erlari ularning xilofida, ya’ni hur bo‘lsa ham"
+      },
+      {
+        "letter": "B",
+        "text": "Uchta"
+      },
+      {
+        "letter": "C",
+        "text": "Bitta"
+      },
+      {
+        "letter": "D",
+        "text": "To‘rtta"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 11,
+    "question": "Sarih (ochiq-oydin) taloq qanday taloq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yashirin aytilgan taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat taloqqa ishlatilib, undan boshqasiga ishlatilmaydigan taloqdir"
+      },
+      {
+        "letter": "C",
+        "text": "Kinoya bilan aytilgan taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Hazil bilan aytilgan taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 12,
+    "question": "Sarih (ochiq-oydin) taloqning lafzlari qaysi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "\"Ket\", \"Yo‘qol\", \"Tur\""
+      },
+      {
+        "letter": "B",
+        "text": "\"Sen taloq bo‘lguvchisan\", \"sen taloq qilingansan\" va \"seni taloq qildim\""
+      },
+      {
+        "letter": "C",
+        "text": "\"Seni ozod qildim\""
+      },
+      {
+        "letter": "D",
+        "text": "\"Sen men uchun begonasan\""
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 13,
+    "question": "Sarih lafzlar bilan qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir boin taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Bir raj’iy taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 14,
+    "question": "Masdarni zikr qilish bilan taloq aytsa necha taloqning niyati o‘tadi va niyat qilmaganda qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikki taloqning niyati o‘tadi, niyat qilmaganda tushmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Uch taloqning niyati o‘tadi. Niyat qilmaganda bir raj’iy taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Bir taloq niyati o‘tadi, niyat qilmaganda boin tushadi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qanday niyat o‘tmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 15,
+    "question": "Taloqni ayolning qayerlariga izofa qilsa durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat kiyimiga"
+      },
+      {
+        "letter": "B",
+        "text": "Ayolning butuniga va \"yarmi\" kabi ayolning tarqoq juziga: \"boshing\", \"bo‘yning\", \"ruhing\", \"yuzing\" va \"farjing\" kabi butunligini ifoda qiladigan narsalarga"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat sochiga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat qo‘liga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 16,
+    "question": "Taloqni ayolning qayerlariga izofa qilsa durust bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bo‘yniga"
+      },
+      {
+        "letter": "B",
+        "text": "Qo‘liga, oyog‘iga, orqasiga va qorniga"
+      },
+      {
+        "letter": "C",
+        "text": "Yuziga"
+      },
+      {
+        "letter": "D",
+        "text": "Ruhiga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 17,
+    "question": "Taloqning ba’zisi (masalan: yarimtasi) qanday hukmda bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yarim taloq bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Butun bir taloqdir"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq hisoblanmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Raj’iy taloq bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 18,
+    "question": "(Seni) \"ikkiga ikki\" (taloq qildim) deganda necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "To‘rt taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bir taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Ikki taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Uch taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 19,
+    "question": "(Seni) \"ikkiga ikki\" (taloq qildim) deganda \"bilan\"ni niyat qilsa necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikki taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "C",
+        "text": "To‘rt taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Bir taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 20,
+    "question": "G‘oyaning (masalan: \"1 dan, 3 gacha taloq qildim\" deganda) nimasi taloqqa kiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oxiri"
+      },
+      {
+        "letter": "B",
+        "text": "Hammasi"
+      },
+      {
+        "letter": "C",
+        "text": "Boshlanishi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech biri"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 21,
+    "question": "\"Seni birdan uchgacha taloq qildim\" deganda necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bir taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Ikki taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qancha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 22,
+    "question": "ما بين (ma bayna) nimaga o‘xshaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "من (min) ga"
+      },
+      {
+        "letter": "B",
+        "text": "الى (ila) ga"
+      },
+      {
+        "letter": "C",
+        "text": "فی (fiy) ga"
+      },
+      {
+        "letter": "D",
+        "text": "عن (an) ga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 23,
+    "question": "\"Seni bir bilan uch orasida taloq qildim\" deganda necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikki taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bir taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "D",
+        "text": "To‘rt taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 24,
+    "question": "\"Sen Makkada taloqsan\" deganda taloq qachon tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Makkaga kirganda"
+      },
+      {
+        "letter": "B",
+        "text": "O‘sha zahoti tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Safardan qaytganda"
+      },
+      {
+        "letter": "D",
+        "text": "Ertasi kuni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 25,
+    "question": "\"Sen Makkaga kirganingda taloqsan\" deganda taloq qachon tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Makkaga bog‘liq qilish bo‘lgani uchun Makkaga kirgan zahoti tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Niyat qilgan zahoti"
+      },
+      {
+        "letter": "C",
+        "text": "Makkadan chiqqanda"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qachon tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 26,
+    "question": "\"Sen ertaga taloqsan\" yoki \"Erta ichida taloqsan\" desa taloq qachon tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Quyosh botganda"
+      },
+      {
+        "letter": "B",
+        "text": "Tong otish paytida"
+      },
+      {
+        "letter": "C",
+        "text": "Peshin vaqtida"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim tunda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 27,
+    "question": "\"Sen erta ichida taloqsan\" deganda eng oxiri qaysi vaqtini niyat qilish to‘g‘ri bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Shomni"
+      },
+      {
+        "letter": "B",
+        "text": "Asrni"
+      },
+      {
+        "letter": "C",
+        "text": "Xuftonni"
+      },
+      {
+        "letter": "D",
+        "text": "Bomdodni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 28,
+    "question": "Kishi xotiniga \"Sen kecha taloqsan\" desa qachon taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kecha tushgan hisoblanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Mana shu lafzni aytgan zahoti tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Ertaga tushadi"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 29,
+    "question": "Bir kishi nikohiga olmoqchi bo‘lgan ayolga qarata \"Sen kecha taloqsan\" desa va lafzni aytib bo‘lgandan so‘ng nikohiga olsa taloq qachon tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh o‘qilgan zahoti"
+      },
+      {
+        "letter": "B",
+        "text": "Aytgan gapi behuda bo‘lib taloq tushmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Ertasi kuni"
+      },
+      {
+        "letter": "D",
+        "text": "Bir oydan keyin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 30,
+    "question": "Bir kishi nikohidagi ayoliga qarata \"Sen kecha taloqsan\" dedi lekin u ayolini kechadan keyin nikohiga olgan bo‘lsa, taloq qachon tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh o‘qilganda"
+      },
+      {
+        "letter": "B",
+        "text": "Aytgan gapi behuda bo‘lib taloq tushmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Kechagi kundan boshlab"
+      },
+      {
+        "letter": "D",
+        "text": "Uch kundan keyin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 31,
+    "question": "\"Agar seni taloq qilmasam taloqsan\" deganda taloq qachon tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir yildan keyin"
+      },
+      {
+        "letter": "B",
+        "text": "Umrining oxirida tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Darhol"
+      },
+      {
+        "letter": "D",
+        "text": "Uch kundan keyin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 32,
+    "question": "\"Qachonki seni taloq qilmasam .......\" desa va jim qolsa taloq qachon tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umrining oxirida"
+      },
+      {
+        "letter": "B",
+        "text": "Mana shu lafzni aytgan zahoti tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Bir oydan keyin"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qachon"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 33,
+    "question": "\"Qachon seni taloq qilmasam, taloqsan\" deb \"إذا\" (iza) bilan aytsa qachon taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Niyati so‘raladi, \"vaqtni niyat qilgan edim\" desa darxol taloq tushadi. Agar \"shartni niyat qilgan edim\" desa umrining oxirida tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat darhol tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat umrining oxirida tushadi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qachon tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 34,
+    "question": "\"Qachon seni taloq qilmasam, taloqsan\" deb \"إذا\" (iza) bilan aytib, niyat qilmagan bo‘lsa kimning nazdida \"agar\" so‘zi kabi bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Imom Molik"
+      },
+      {
+        "letter": "B",
+        "text": "Imom Abu Hanifa rohimahullohning, niyat qilmaganda faqat umrining oxirida tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Imom Shofe’iy"
+      },
+      {
+        "letter": "D",
+        "text": "Imom Ahmad"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 35,
+    "question": "\"Kun\" so‘zi \"Zayd kelgan kuni sening ishing o‘z qo‘lingda\" kabi cho‘ziladigan ish bo‘lsa qaysi vaqtni o‘z ichiga oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kechasini"
+      },
+      {
+        "letter": "B",
+        "text": "Kunduzni to‘liq o‘z ichiga oladi"
+      },
+      {
+        "letter": "C",
+        "text": "Bir soatni"
+      },
+      {
+        "letter": "D",
+        "text": "Bir haftani"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 36,
+    "question": "\"Kun\" so‘zi \"Zayd kelgan kuni taloqsan\" kabi cho‘zilmaydigan ishni ifodalasa qaysi vaqtni o‘z ichiga oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir kunni"
+      },
+      {
+        "letter": "B",
+        "text": "Mutloq vaqtni. Zayd kelishi bilan darhol taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Bir oyni"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kunduzni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 37,
+    "question": "Duxul qilinmagan (nikohdan keyin birga yashamagan) ayolga \"Sen uch taloqsan\" desa nechta taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bitta"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkita"
+      },
+      {
+        "letter": "C",
+        "text": "Aytgani tushadi (uchta)"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qancha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 38,
+    "question": "Agar er duxul qilinmagan ayolga atf (bog‘lovchi) bilan \"Sen taloqsan va taloqsan va taloqsan\" desa qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uch taloq tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Bir boin taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Ikki taloq tushadi"
+      },
+      {
+        "letter": "D",
+        "text": "Raj’iy taloq tushadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 39,
+    "question": "Agar er duxul qilinmagan ayolga nimagadir ta’liq qilib, shartni avval keltirib atf bilan \"Sen taloqsan va taloqsan va taloqsan\" desa va ta’liq qilgani voqe’ bo‘lsa qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir boin taloq tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Uch taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Bir raj’iy taloq tushadi"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 40,
+    "question": "Agar er duxul qilinmagan ayolga nimagadir ta’liq qilib, shartni kechiktirib atf bilan \"Sen taloqsan va taloqsan va taloqsan\" desa va ta’liq qilgani voqe’ bo‘lsa qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir taloq tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq tushadi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qancha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 41,
+    "question": "\"Sen bittadan oldin bitta taloqsan\" desa yoki \"sen birdan keyin bir bo‘lgan bir taloqsan\" deganda madxula (yaqinlik qilingan) va g‘oyru madxulaga necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har ikkisiga uchta"
+      },
+      {
+        "letter": "B",
+        "text": "G‘oyru madxulaga bir boin taloq, madxulaga ikki raj’iy taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Har ikkisiga ikkitadan"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 42,
+    "question": "\"Sen undan oldin bir bo‘lgan bir taloqsan\" va \"sen birdan keyin bir taloqsan\" deganda madxula va g‘oyru madxulaga necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "G‘oyru madxulaga ikki taloq, madxulaga ham ikki taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Birinchi ayolga bitta, ikkinchisiga uchta"
+      },
+      {
+        "letter": "C",
+        "text": "Har ikkisiga bittadan"
+      },
+      {
+        "letter": "D",
+        "text": "Tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 43,
+    "question": "\"Sen bir bilan bir taloqsan\", \"sen u bilan bir bo‘lgan bir taloqsan\" deganda madxula va g‘oyru madxulaga necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bitta boin"
+      },
+      {
+        "letter": "B",
+        "text": "G‘oyru madxulaga ikki taloq, madxulaga ham ikki taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Uchta raj’iy"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qancha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 44,
+    "question": "Agar barmoqlari bilan songa ishora qilib taloq qilganda nima e’tiborli?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ovozi"
+      },
+      {
+        "letter": "B",
+        "text": "Barmoqlarning oldi bilan ishora qilganda ezilganlari, barmoqlarning orti bilan ishora qilganda yumilganlari e’tiborli"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat niyati"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat ayolning ko‘rishi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 45,
+    "question": "Agar taloqni shiddat, uzunlik yoki kenglik bilan vasf qilsa yoxud shularga dalolat qiluvchi narsalarga o‘xshatsa necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim bitta"
+      },
+      {
+        "letter": "B",
+        "text": "Agar niyat qilgan bo‘lsa uch, bo‘lmasa bir boin"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat raj’iy taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 46,
+    "question": "Kinoya taloq qanday taloq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat taloqqa ishlatiladigan lafz"
+      },
+      {
+        "letter": "B",
+        "text": "Taloq va undan boshqa narsalar ham ehtimol qilinadigan taloqdir"
+      },
+      {
+        "letter": "C",
+        "text": "Hazil bilan aytilgan taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozma ravishda bo'ladigan taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 47,
+    "question": "Kinoya lafzlaridan rad (va javob) ehtimol qilinadiganlari qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "\"Xolisan\", \"poksan\""
+      },
+      {
+        "letter": "B",
+        "text": "\"Sana\", \"iddangni sana\""
+      },
+      {
+        "letter": "C",
+        "text": "\"Bas\", \"ket\", \"chiq\" va \"tur\""
+      },
+      {
+        "letter": "D",
+        "text": "\"Sen bittasan\""
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 48,
+    "question": "Kinoya lafzlaridan so‘kish ehtimol qilinadiganlari qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "\"Bas\", \"ket\""
+      },
+      {
+        "letter": "B",
+        "text": "\"Xolisan\", \"poksan\", \"ajragansan\", \"kesilgansan\" va \"haromsan\""
+      },
+      {
+        "letter": "C",
+        "text": "\"Ishing o‘z qo‘lingda\""
+      },
+      {
+        "letter": "D",
+        "text": "\"Sana\""
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 49,
+    "question": "Kinoya lafzlaridan ikkisi (rad va so‘kish) ham ehtimol qilinmaydiganlari qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "\"Bas\", \"chiq\""
+      },
+      {
+        "letter": "B",
+        "text": "\"Xolisan\", \"ajragansan\""
+      },
+      {
+        "letter": "C",
+        "text": "\"Sana\", \"bachadoningni tozaligini bil\", \"sen bittasan\", \"ixtiyoringni qilaver\", \"sen xursand\", \"yo‘lingni ochib qo‘ydim\", \"ishing o‘z qo‘lingda\", va \"sendan ajradim\""
+      },
+      {
+        "letter": "D",
+        "text": "\"Taloqsan\""
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 50,
+    "question": "Kinoya lafzlarining qaysilari rozilik holatida niyatga tavaqquf (qarab bo‘ladi) topadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat \"Bas\" lafzi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat \"Sana\" lafzi"
+      },
+      {
+        "letter": "C",
+        "text": "Hammasida"
+      },
+      {
+        "letter": "D",
+        "text": "Hech birida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 51,
+    "question": "Kinoya lafzlarining qaysilari g‘azab holatida niyatga tavaqquf (qarab bo‘ladi) topadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "\"Sana\" va \"sen bittasan\""
+      },
+      {
+        "letter": "B",
+        "text": "So‘kish va rad ehtimol qilinadiganlarida"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat \"chiq\" lafzida"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat \"haromsan\" lafzida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 52,
+    "question": "Kinoya lafzlarining qaysi turi taloq muzokarasi bo‘lib turganda niyatga qarab bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Avvalgisi (rad va javobni) ehtimol qiladigani"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat so'kish ehtimol qilinadigani"
+      },
+      {
+        "letter": "C",
+        "text": "Hammasi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech biri"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 53,
+    "question": "Kinoya lafzlar bilan taloq qilganda necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim bir raj'iy"
+      },
+      {
+        "letter": "B",
+        "text": "Agar uchni niyat qilgan bo‘lsa, o‘sha tushadi, bundan boshqasida bir boin tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat bir boin tushadi"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 54,
+    "question": "Bir kishi kinoya lafzlari bilan taloq qilayotib ikki taloq berishni niyat qilganda necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikki taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bir boin"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Bir raj'iy"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 55,
+    "question": "Qaysi kinoya lafzlari bilan raj’iy taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "\"Bas\", \"ket\", \"chiq\""
+      },
+      {
+        "letter": "B",
+        "text": "\"Iddangni sana\", \"bachadoning tozaligini bil\", va \"sen bittasan\""
+      },
+      {
+        "letter": "C",
+        "text": "\"Haromsan\", \"kesilgansan\""
+      },
+      {
+        "letter": "D",
+        "text": "\"Ixtiyoring o'zingda\""
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 56,
+    "question": "Baynuna va hurmatni (\"men senga boyinman\" va \"men senga haromman\" deb aytishi kabi) hamda taloqni kimlarga nisbat berish bilan taloq durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Baynuna va hurmatni erga-ayolga, taloqni faqat ayolga"
+      },
+      {
+        "letter": "B",
+        "text": "Hammasini faqat ayolga"
+      },
+      {
+        "letter": "C",
+        "text": "Hammasini faqat erga"
+      },
+      {
+        "letter": "D",
+        "text": "Baynunani faqat erga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 57,
+    "question": "Er: \"men senga taloqman\" deb taloqni niyat qilsa, qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir boin"
+      },
+      {
+        "letter": "B",
+        "text": "Bir raj'iy"
+      },
+      {
+        "letter": "C",
+        "text": "Tushmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Uch taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 58,
+    "question": "Xotinning talog‘i o‘ziga topshirilganda taloq nimaga bog‘liq bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Erning niyatiga"
+      },
+      {
+        "letter": "B",
+        "text": "Uni bilgan majlisga bog‘liq bo‘ladi, ya’ni ayol taloq qildim, desa ayolga taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Bir oylik muddatga"
+      },
+      {
+        "letter": "D",
+        "text": "Guvohlarning kelishiga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 59,
+    "question": "Qachon ayolning o‘zini taloq qilish (tafviyzi) ixtiyori xabar unga yetgandagi majlisga bog‘liq bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "\"Agar xohlasang\" desa"
+      },
+      {
+        "letter": "B",
+        "text": "Er \"har xohlaganingda taloqsan\", \"vaqtiki xohlaganingda taloqsan\", \"qachonki xohlaganingda\" lafzlari bilan bo‘lganda"
+      },
+      {
+        "letter": "C",
+        "text": "\"Bugun ishing o'z qo'lingda\" desa"
+      },
+      {
+        "letter": "D",
+        "text": "Bir marta aytganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 60,
+    "question": "Qachon ayolning taloq qilish ixtiyori xabar unga yetgandagi majlisga bog‘liq bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Er \"har xohlaganingda\" desa"
+      },
+      {
+        "letter": "B",
+        "text": "Er \"agar xohlasang taloqsan\" desa"
+      },
+      {
+        "letter": "C",
+        "text": "Er \"umring davomida\" desa"
+      },
+      {
+        "letter": "D",
+        "text": "\"Ertaga xohlasang\" desa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 61,
+    "question": "Qachon er tafviyz (er taloq qilish huquqini xotinining ixtiyoriga topshirish)dan qaytadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xotin rad qilsa"
+      },
+      {
+        "letter": "B",
+        "text": "Er tafviyzdan qaytmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Er majlisdan tursa"
+      },
+      {
+        "letter": "D",
+        "text": "Bir kundan keyin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 62,
+    "question": "Er agar ayoldan o‘zgaga tafviyz (er taloq qilish huquqini o‘zganing ixtiyoriga topshirish) qilsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xabar majlisga bog‘liq bo‘lmaydi ya’ni tafviyz topshirilgan shaxs istagan vaqtida taloq qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat o'sha majlisda qilishi kerak"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq huquqi yo'qoladi"
+      },
+      {
+        "letter": "D",
+        "text": "Ayolning roziligi shart bo'ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 63,
+    "question": "Qachon er tafviyz (er taloq qilish huquqini o‘zganing ixtiyoriga topshirish)dan qaytishi mumkin?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qachon qayta olmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Er tafviyzni xotinidan boshqaga topshirganda"
+      },
+      {
+        "letter": "C",
+        "text": "Ayol taloqni talab qilganda"
+      },
+      {
+        "letter": "D",
+        "text": "Er safarga ketganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 64,
+    "question": "Majlis nimalar bilan o‘zgaradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat uxlash bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Turish; o‘tgan mavzuga oid bo‘lmagan gap yoki ishga kirishib ketish yoki majlisdan ketish"
+      },
+      {
+        "letter": "C",
+        "text": "Ovqatlanish bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Kitob o'qish bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 65,
+    "question": "Ayolning kemasi ayolning nimasiga o‘xshaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kiyimiga"
+      },
+      {
+        "letter": "B",
+        "text": "Uyiga o‘xshaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Ot-uloviga"
+      },
+      {
+        "letter": "D",
+        "text": "Bog'iga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 66,
+    "question": "Er taloqni tafviyz qilgani borasidagi xabar xotiniga kemada turganida yetsayu, keyin kema yurib ketsa, qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Taloq qilish huquqi yo‘qoladi"
+      },
+      {
+        "letter": "B",
+        "text": "Taloq qilish huquqi ayolda qoladi"
+      },
+      {
+        "letter": "C",
+        "text": "Er tafviyzdan qaytgan hisoblanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Ayol darhol javob berishi shart"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 67,
+    "question": "Ayolning ulovini yurishi nimaga o‘xshaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayolning uyiga"
+      },
+      {
+        "letter": "B",
+        "text": "Ayolning yurishiga o‘xshaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Kemada yurishiga"
+      },
+      {
+        "letter": "D",
+        "text": "Bir joyda turishiga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 68,
+    "question": "Er taloqni tafviyz qilgani borasidagi xabar xotiniga ulov minib turganda yetsayu, keyin ulov yurib ketsa, qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Taloq qilish huquqi ayolda qoladi"
+      },
+      {
+        "letter": "B",
+        "text": "Taloq qilish huquqi erga qaytadi"
+      },
+      {
+        "letter": "C",
+        "text": "Ayol ulovdan tushishi kutiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Majlis o‘zgarmagan hisoblanadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 69,
+    "question": "Er tafviyz (topshirmoq) niyati ila \"ixtiyor qil\" deganda, ayol \"ixtiyor qildim\" desa necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir raj’iy"
+      },
+      {
+        "letter": "B",
+        "text": "Bir boin"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 70,
+    "question": "\"Ixtiyor\" so‘zini ishlatish bilan xotinga taloq qilishni tafviyz qilishda nima shart qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Guvohlar bo‘lishi"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkovlaridan biri \"nafs\" (o‘zlik) so‘zini zikr qilishi shart. Erning \"o‘zingni ixtiyor qil\" deyishi, va ayolning \"ixtiyor qildim\" deyishi shart"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat niyat bo‘lishi"
+      },
+      {
+        "letter": "D",
+        "text": "Yozma ravishda bo‘lishi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 71,
+    "question": "Agar er ayoliga \"Ixtiyor qil, ixtiyor qil, ixtiyor qil\" desa va ayol \"Avvalgisini ixtiyor qildim\" yoki \"O‘rtadagisini ixtiyor qildim\" yoki \"Oxirgisini ixtiyor qildim\" desa necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq tushadi"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 72,
+    "question": "Agar er ayoliga \"Ixtiyor qil, ixtiyor qil, ixtiyor qil\" desa va ayol ixtiyorga \"O‘zimga bir taloqni ixtiyor qildim\" desa necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bir boin taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Bir raj’iy taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Ikki taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 73,
+    "question": "Agar er ayoliga \"Ixtiyor qil, ixtiyor qil, ixtiyor qil\" desa va ayol ixtiyorga \"O‘zimni bir taloq qildim\" desa necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir boin taloq tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Bir raj’iy taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qancha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 74,
+    "question": "Agar er tafviyz niyatida \"Ishing o‘z qo‘lingda\" desa, va xotin o‘zini taloq qilsa qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Raj’iy taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Boin taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq tushmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyatga bog‘liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 75,
+    "question": "Agar er tafviyz niyatida \"Ishing o‘z qo‘lingda\" deb uch taloqni niyat qilsa va xotin o‘zini \"bitta taloq qildim\" desa qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq tushadi"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 76,
+    "question": "Er ayoliga \"Bir taloqda ishing o‘z qo‘lingda\" desa yoki \"Bir taloqni ixtiyor qil\" deganda ayol ixtiyor qilsa qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir boin taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bir raj’iy taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qanday"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 77,
+    "question": "Er ayoliga \"Bugun va ertaga ishing o‘z qo‘lingda\" deganda ayol ixtiyor haqqiga qaysi vaqtlarda ega bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat bugun"
+      },
+      {
+        "letter": "B",
+        "text": "Bugun, erta va orasidagi tun"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat ertaga"
+      },
+      {
+        "letter": "D",
+        "text": "Bir hafta davomida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 78,
+    "question": "Er ayoliga \"Bugun va ertaga ishing o‘z qo‘lingda\" deganda ayol o‘sha kuni ixtiyorni rad qilsa, keyingi kun uchun ayolda qanday ixtiyor qoladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ixtiyor qoladi"
+      },
+      {
+        "letter": "B",
+        "text": "Ixtiyor qolmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Yarim ixtiyor qoladi"
+      },
+      {
+        "letter": "D",
+        "text": "Erning niyatiga qarab qoladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 79,
+    "question": "Agar er \"Bugun va indinga ishing o‘z qo‘lingda\" deganda ayol ixtiyor haqqiga qaysi vaqtlarda ega bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bugun va indin (orasidagi kun va kechasida emas)"
+      },
+      {
+        "letter": "B",
+        "text": "Uch kun davomida"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat bugun"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat indin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 80,
+    "question": "Er ayoliga \"Bugun va indin ishing o‘z qo‘lingda\" deganda ayol o‘sha kuni ixtiyorni rad qilsa, keyingi kun uchun ayolda qanday ixtiyor qoladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ixtiyor qolmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Indin uchun ixtiyor haqqi qoladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat o'sha tunda qoladi"
+      },
+      {
+        "letter": "D",
+        "text": "Hammasi bekor bo'ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 81,
+    "question": "Er ayoliga \"O‘zingni taloq qil\" deganda er uch taloqni niyat qilgan bo‘lsa necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Hammasi tushadi (uchta)"
+      },
+      {
+        "letter": "D",
+        "text": "Tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 82,
+    "question": "Er ayoliga \"O‘zingni taloq qil\" deganda er uch taloqni niyat qilmagan bo‘lsa necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir raj’iy taloq tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Bir boin taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qancha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 83,
+    "question": "Er ayoliga \"O‘zingni taloq qil\" deganda er ikki taloqni niyat qilgan bo‘lsa necha taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikki taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bir raj’iy tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Bir boin"
+      },
+      {
+        "letter": "D",
+        "text": "Uch taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 84,
+    "question": "Er ayoliga \"Taloq qil - uchta\" deganda ayol bir taloq qilsa qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bir taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq tushmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Ikki taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 85,
+    "question": "Er ayoliga \"Taloq qil - bitta\" deganda ayol uch taloq qilsa qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq tushmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Ikki taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 86,
+    "question": "Agar er ayolga boin yoki raj’iy taloq qilishni buyursa va ayol teskarisini qilsa kimning iroda qilgani tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayolning irodasi"
+      },
+      {
+        "letter": "B",
+        "text": "Erning iroda qilgani"
+      },
+      {
+        "letter": "C",
+        "text": "Hech kimniki, taloq tushmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Ikkalasi ham"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 87,
+    "question": "Er ayoliga \"Agar xohlasang taloqsan\" deganda nima shart qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Guvohlar huzuri"
+      },
+      {
+        "letter": "B",
+        "text": "Bevosita xohish yoki borligi bilingan narsaga bog‘langan xohish"
+      },
+      {
+        "letter": "C",
+        "text": "Erning roziligi"
+      },
+      {
+        "letter": "D",
+        "text": "Ayolning yozma javobi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 88,
+    "question": "Xotin \"Agar sen xohlasang men ham xohladim\" deganda er \"Men ham xohladim\" deyishi kabi hali borligi bilingan narsaga bog‘langan xohishda qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir boin taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bunda taloq to‘g‘ridan-to‘g‘ri tushmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Raj’iy taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 89,
+    "question": "Er ayoliga \"Har xohlaganingda taloqsan\" desa ayol qanday taloq qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat bitta"
+      },
+      {
+        "letter": "B",
+        "text": "Alohida-alohida uch taloq qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq qila olmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyatiga qarab"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 90,
+    "question": "Er ayoliga \"Har xohlaganingda taloqsan\" desa va ayol o‘zini taloq qilgandan so‘ng halola qilinsa erining avvalgi bergan ixtiyoriga binoan yana necha taloqqa ega bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yana uchta"
+      },
+      {
+        "letter": "B",
+        "text": "Yana bitta"
+      },
+      {
+        "letter": "C",
+        "text": "Halol qilingandan so‘ng taloq qilolmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Erining yangi ruxsatiga qarab"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 91,
+    "question": "Er ayoliga \"Sen qanday xohlasang shunday taloqsan\" deganida ayol niyat qilsa va uning niyati erning niyatiga xilof bo‘lmasa qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayol bir boinni niyat qilgan bo‘lsa bir boin, agar uch taloqni niyat qilgan bo‘lsa uch taloq tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim bir raj’iy"
+      },
+      {
+        "letter": "C",
+        "text": "Har doim uch taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Niyati o‘tmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 92,
+    "question": "Er ayoliga \"Sen qanday xohlasang shunday taloqsan\" deganida ayolning niyati bo‘lmasa yoki uning niyati erning niyatiga xilof bo‘lsa qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1 boin"
+      },
+      {
+        "letter": "B",
+        "text": "1 raj’iy"
+      },
+      {
+        "letter": "C",
+        "text": "3 taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 93,
+    "question": "Er ayoliga \"Uchtadan xohlaganingni qo‘yaver\" desa ayol necha taloqqa ega bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uch taloqqa"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki taloqqa"
+      },
+      {
+        "letter": "C",
+        "text": "Bir taloqqa"
+      },
+      {
+        "letter": "D",
+        "text": "Ixtiyorsiz qoladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 94,
+    "question": "Ta’liq (taloqni shartga bog‘lash) durust bo‘lishining shartlari qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat guvohlar bo'lishi"
+      },
+      {
+        "letter": "B",
+        "text": "Taloq qilishga molik bo‘lish (nikohida bo‘lishi) yoki mulkka izofa qilinishi (nisbat berilishi)"
+      },
+      {
+        "letter": "C",
+        "text": "Ayolning roziligi"
+      },
+      {
+        "letter": "D",
+        "text": "Mahrning to'liq berilgani"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 95,
+    "question": "Ta’liqning lafzlari qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "\"Meni kechir\""
+      },
+      {
+        "letter": "B",
+        "text": "\"In\" (agar), \"iza\" (qachon), \"iza ma\" (qachondir), \"mata\" (vaqtiki), \"mata ma\" (vaqtidirki), \"kullu\" (har bir), \"kullama\" (har doimki)"
+      },
+      {
+        "letter": "C",
+        "text": "\"Taloqsan\", \"boinsan\""
+      },
+      {
+        "letter": "D",
+        "text": "\"Xulu’ qildim\""
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 96,
+    "question": "Mulk (nikoh)ning zoil bo‘lishi ta’liqqa ta’sir qiladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ta’liqni bekor qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Botil qilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Ta’liqni kuchaytiradi"
+      },
+      {
+        "letter": "D",
+        "text": "Niyatga bog‘liq bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 97,
+    "question": "Er xotiniga: \"agar falon hovliga kirsang taloqsan\" degandan keyin, xotiniga bevosita taloq aytdi. Iddasi tugagach qayta nikohiga oldi. Endi xotin o‘sha hovliga kirsa hukm nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Taloq tushmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Taloq tushadi. Chunki nikoh mulki zoil bo‘lishi ta’liqni botil qilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Qayta mahr beriladi"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat beradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 98,
+    "question": "Qaysi ta’liq lafzidan boshqasida shart mulk (nikoh)da bir marta topilishi bilan jazo (taloq tushishi)ga ko‘ra yechiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "\"In\" (agar)"
+      },
+      {
+        "letter": "B",
+        "text": "\"Kullama\" (har doimki)"
+      },
+      {
+        "letter": "C",
+        "text": "\"Iza\" (qachon)"
+      },
+      {
+        "letter": "D",
+        "text": "\"Mata\" (vaqtiki)"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 99,
+    "question": "\"Kullama\" (har doimki) lafzidan boshqasida shart nikoh mulkining tashqarisida vujudga kelsa, hukm nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Taloq tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Ta’liq yechiladi, jazo lozim bo‘lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Nikoh yangilanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Idda lozim bo'ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 100,
+    "question": "\"Kullama\" (har doimki) lafzi bilan ta’liq qilib taloq qilganda qachon ta’liq yechiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Birinchi marta shart bajarilganda"
+      },
+      {
+        "letter": "B",
+        "text": "Shart nikoh mulkida uch marta vujudga kelishi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Er vafot etganda"
+      },
+      {
+        "letter": "D",
+        "text": "Ayol xohlamaganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 101,
+    "question": "\"Kullama\" (har doimki) lafzi bilan ta’liq qilib taloq qilganda qachon shart nikoh mulkida topilsada taloq tushmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Er mast bo'lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Shart uch taloqdan so‘ng boshqa erga tegib qaytgandan keyin vujudga kelsa"
+      },
+      {
+        "letter": "C",
+        "text": "Ayol safarda bo'lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Guvohlar bo'lmasa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 102,
+    "question": "\"Kullama\" (har doimki) lafzi bilan ta’liq qilib taloq qilganda qaysi holatda ta’liq hech qachon yechilmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Safarga ta’liq qilsa"
+      },
+      {
+        "letter": "B",
+        "text": "Uylanishga ta’liq qilib taloq qilsa"
+      },
+      {
+        "letter": "C",
+        "text": "Uyga kirishga ta’liq qilsa"
+      },
+      {
+        "letter": "D",
+        "text": "Ovqat eyishga ta’liq qilsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 103,
+    "question": "Agar er-xotin shartning voqe’ bo‘lganligi borasida ixtilof qilib qolsalar, kimning gapi qabul qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayolning"
+      },
+      {
+        "letter": "B",
+        "text": "Erning"
+      },
+      {
+        "letter": "C",
+        "text": "Qozining"
+      },
+      {
+        "letter": "D",
+        "text": "Guvohlarning"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 104,
+    "question": "Agar er-xotin shartning voqe’ bo‘lganligi borasida ixtilof qilib qolsalar, qachon xotinning gapi qabul qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim"
+      },
+      {
+        "letter": "B",
+        "text": "Xotinning gapi hujjat bilan qabul qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Er vafot etsa"
+      },
+      {
+        "letter": "D",
+        "text": "Ayol qasam ichsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 105,
+    "question": "Qaysi shartlarda ayolning gapi qabul qilinadi, kimga nisbatan?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat erga nisbatan"
+      },
+      {
+        "letter": "B",
+        "text": "\"Agar hayz ko‘rsang, sen va falonchi taloq\" deganga o‘xshash faqat ayolning o‘zidan bilinadigan shartlarda o‘ziga nisbatan ayolning gapi qabul qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Moddiy masalalarda"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qachon qabul qilinmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 106,
+    "question": "\"Agar hayz ko‘rsang, sen va falonchi taloq\" deganga o‘xshash faqat ayolning o‘zidan bilinadigan shartlarda kimga nisbatan ayolning gapi qabul qilinadi va qachondan taloqqa hukm qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hamshasiga nisbatan"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat o‘ziga nisbatan gapi qabul qilinadi, hayz ko‘rgan kundan keyingi uch kunning avvalidan taloqqa hukm qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "O'sha zahoti"
+      },
+      {
+        "letter": "D",
+        "text": "Bir oydan keyin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 107,
+    "question": "\"Agar bitta hayz ko‘rsang taloqsan\" deb ta’liq qilganda qachon taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hayz boshlanishi bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Hayzdan pok bo‘lishi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Uch kundan keyin"
+      },
+      {
+        "letter": "D",
+        "text": "Niyat qilganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 108,
+    "question": "\"Agar bir kun ro‘za tutsang, taloqsan\" deb ta’liq qilganda qachon taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Saharlikda"
+      },
+      {
+        "letter": "B",
+        "text": "Ro‘zali holida quyosh botishi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Niyat qilganda"
+      },
+      {
+        "letter": "D",
+        "text": "Ertasi kuni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 109,
+    "question": "\"Agar ro‘za tutsang, taloqsan\" deb ta’liq qilganda qachon taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Quyosh botganda"
+      },
+      {
+        "letter": "B",
+        "text": "Ro‘za tutishni boshlashi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Iftorda"
+      },
+      {
+        "letter": "D",
+        "text": "Ro'za tugaganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 110,
+    "question": "Agar er ayolining o‘g‘il bola tug‘ishiga bir taloqni, qiz bola tug‘ishiga ikki taloqni ta’liq qilgan bo‘lsa, ayol ikkisini tug‘sa va qay biri oldin tug‘ilgani bilinmay qolsa, qozilik nechta taloqqa hukm qiladi va ehtiyotan nechchi deb qabul qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uch taloqqa"
+      },
+      {
+        "letter": "B",
+        "text": "Qozilik bir taloqqa hukm qiladi, ehtiyotan ikki deb qabul qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq tushmaydi deb"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat bitta deb"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 111,
+    "question": "Yuqoridagi holatda (o‘g‘il-qiz tug‘ish) idda qachon tugaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Birinchi bola tug'ilganda"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkinchi bola tug‘ilishi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Bir oydan keyin"
+      },
+      {
+        "letter": "D",
+        "text": "Pok bo'lganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 112,
+    "question": "Agar er taloqni ikki narsaga ta’liq qilsa, qachon taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Birinchisi bo'lganda"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkinchi bo‘lib voqe’ bo‘lgan shart nikoh mulkida vujudga kelishi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Er xohlaganda"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qachon"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 113,
+    "question": "Ta’liqni nima botil qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Safar"
+      },
+      {
+        "letter": "B",
+        "text": "Tanjiz (uch taloq aytish) botil qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Kasallik"
+      },
+      {
+        "letter": "D",
+        "text": "Mahr berish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 114,
+    "question": "Agar er ta’liq qilib turib, undan keyin tanjiz – bevosita uch taloq qilsa va ayol boshqa erga tekkandan keyin yana unga qaytib kelsa hamda avvalgi ta’liqdagi shart voqelikda sodir bo‘lsa, hukm nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Taloq tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Taloq tushmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Kafforat beradi"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh buziladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 115,
+    "question": "Taloqni ta’liq qilayotib \"In shaa Alloh\" kalimasini qo‘shsa hukm nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ta’liq kuchga kiradi"
+      },
+      {
+        "letter": "B",
+        "text": "Ta’liq botil bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Shartli taloq bo'ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Niyatga qaraladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 116,
+    "question": "Qanday shaxslar \"Marizul mavt\" (halokatga yaqinlashib qolgan o'lim to'shagidagi shaxslar) deyiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat qarilar"
+      },
+      {
+        "letter": "B",
+        "text": "Uydan tashqaridagi ishlarni qilishdan ojiz bo‘lib qolgan, yakkama-yakka olishuvga chiqqan, qasos va toshbo‘ron uchun taqdim qilinganlar"
+      },
+      {
+        "letter": "C",
+        "text": "Hamma kasallar"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat shifoxonadagilar"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 117,
+    "question": "Qachon boin taloq qilingan ayol eridan meros oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim"
+      },
+      {
+        "letter": "B",
+        "text": "O‘lim to‘shagida xotinini uning roziligisiz boin taloq qilgandan keyin er o‘sha kasalligi yoki boshqa narsa sababidan vafot etganda o‘sha xotini iddaning ichida bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat raj'iy taloqda"
+      },
+      {
+        "letter": "D",
+        "text": "Meros ololmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 118,
+    "question": "Qanday shaxslarga sog‘lom kishilarning hukmi beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kasalxonadagilarga"
+      },
+      {
+        "letter": "B",
+        "text": "Jangchilar safida turgan, isitmaga chalingan va qatl qilinishi uchun hibsga olingan shaxslarga"
+      },
+      {
+        "letter": "C",
+        "text": "Qariyalarga"
+      },
+      {
+        "letter": "D",
+        "text": "Safardagilarga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 119,
+    "question": "Qachon xotin qarz, vasiyat yoki merosdan ozrog‘ini oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Er sog'ligida"
+      },
+      {
+        "letter": "B",
+        "text": "Erning bemorligida ayolni taloq qilgani va uning iddasi ham tugaganini yoki ayolning amri (qistovi) bilan taloq qilganini (er-xotin) tasdiqlashsa, so‘ngra er undan (xotindan) qarzi borligiga iqror bo‘lsa yoki er unga nimadir vasiyat qilsa"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat meros bo'lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Ayol xohlasa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 120,
+    "question": "Er ayolning boin talog‘ini bir narsaga ta’liq qilgan bo‘lsayu, shart uning kasalligi (o‘lim to‘shagi)da vujudga kelgan bo‘lsa va shartni o‘zining yoki ayolining qilmasa bo‘lmaydigan fe’liga ta’liq qilsa yoki ikkovidan boshqaning fe’liga bemorligida ta’liq qilsa ayol meros oladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo'q"
+      },
+      {
+        "letter": "B",
+        "text": "Ha, meros oladi"
+      },
+      {
+        "letter": "C",
+        "text": "Yarmini oladi"
+      },
+      {
+        "letter": "D",
+        "text": "Niyatga bog'liq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 121,
+    "question": "Qachon raj’at qilish joiz bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uch taloqdan keyin"
+      },
+      {
+        "letter": "B",
+        "text": "G‘aliz boin yoki boin taloq bo‘lmagan raj’iy taloq iddasida"
+      },
+      {
+        "letter": "C",
+        "text": "Idda tugagach"
+      },
+      {
+        "letter": "D",
+        "text": "Nikohsiz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 122,
+    "question": "Raj’at qilishda ayolning bosh tortishi e’tiborlimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, e'tiborli"
+      },
+      {
+        "letter": "B",
+        "text": "Bosh tortishi e’tiborsiz"
+      },
+      {
+        "letter": "C",
+        "text": "Guvohlar bo'lsa e'tiborli"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yozma bo'lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 123,
+    "question": "Nimalar bilan raj’at qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat pul berish bilan"
+      },
+      {
+        "letter": "B",
+        "text": "\"Seni o‘zimga qaytarib oldim\" deyishlik, ayolga jinsiy yaqinlik qilish, shahvat bilan ushlash, farjining doxiliga shahvat bilan qarash"
+      },
+      {
+        "letter": "C",
+        "text": "Sovg'a berish bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat guvohlar oldida gapirish bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 124,
+    "question": "Raj’atda nimalar mandub (mustahab)?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Safarga ketish"
+      },
+      {
+        "letter": "B",
+        "text": "Raj’at qilganiga guvoh keltirish, ayoliga bildirish, agar raj’at qilishni qasd qilmagan bo‘lsa izn so‘ramasdan ayol oldiga kirmasligi"
+      },
+      {
+        "letter": "C",
+        "text": "Mahrni oshirish"
+      },
+      {
+        "letter": "D",
+        "text": "Ziyofat berish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 125,
+    "question": "Raj’iy taloq qilingan ayol erining huzurida qanday yuradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hijobda"
+      },
+      {
+        "letter": "B",
+        "text": "Ziynatlanib yuradi"
+      },
+      {
+        "letter": "C",
+        "text": "Alohida xonada"
+      },
+      {
+        "letter": "D",
+        "text": "Eriga ko'rinmay"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 126,
+    "question": "Raj’iy taloq qilingan ayolning eri unga jinsiy yaqinlik qilishi va raj’at qilganiga guvoh keltirmay turib safarga olib chiqishi borasida qanday hukmlar bor?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Jinsiy yaqinlik mumkin emas"
+      },
+      {
+        "letter": "B",
+        "text": "Vat’iy (jinsiy yaqinlik) qilish joiz. Raj’at qilganiga guvoh keltirmay turib xotinini safarga olib chiqolmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Safarga olib chiqish mumkin"
+      },
+      {
+        "letter": "D",
+        "text": "Ikkalasi ham taqiqlangan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 127,
+    "question": "Qachon xusumatda ayolning gapi tasdiqlanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim"
+      },
+      {
+        "letter": "B",
+        "text": "Iddasining o‘tgani borasida muddat o‘tishligini imkoni bo‘lsa va idda ichida ayolga raj’at qilganligi borasidagi xabarini yolg‘onga chiqarishni imkoni bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "Er vafot etsa"
+      },
+      {
+        "letter": "D",
+        "text": "Guvohlar bo'lmasa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 128,
+    "question": "Hur ayolni necha taloq qilgandan keyin taloq qiluvchiga harom bo‘ladi, cho‘rinichi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hurni ikki, cho'rini bir"
+      },
+      {
+        "letter": "B",
+        "text": "Hurni uch, cho‘rini ikki taloq qilgandan keyin"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkalasini ham uchta"
+      },
+      {
+        "letter": "D",
+        "text": "Ikkalasini ham bitta"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 129,
+    "question": "Qachon hur ayol uch taloqdan keyin taloq aytuvchi (er)ga nikohlanishi halol bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Idda tugashi bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Ayolga balog‘at yoshiga etgan yoki o‘smir odam sahih nikoh ila yaqinlik qilganidan so‘ng taloq yoki o‘lim iddasi chiqqanidan keyin"
+      },
+      {
+        "letter": "C",
+        "text": "Mahr to'lasa"
+      },
+      {
+        "letter": "D",
+        "text": "Er kechirsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 130,
+    "question": "\"Halola (uch taloq qiluvchiga ayolni halollash)\" sharti ila qilingan nikohning hukmi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Farz"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh, u nikohni halollaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Harom, nikoh o'tmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Sunnat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 131,
+    "question": "Qachon ayolning \"Men halol bo‘ldim\" deyishi bilan nikohi uch taloq qilgan eriga halol bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "O'sha zahoti"
+      },
+      {
+        "letter": "B",
+        "text": "Muddat ko‘tarsa va erning gumoniga ayol rost aytayotgani g‘olib kelsa"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat guvohlar tasdiqlasa"
+      },
+      {
+        "letter": "D",
+        "text": "Er ishonmasa ham"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 132,
+    "question": "Ayolning ikkinchi erga tegishi birinchi erdan nimani bekor qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat idda xarajatlarini"
+      },
+      {
+        "letter": "B",
+        "text": "Uch taloq va undan ozini ham"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat mahrni"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsani"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 133,
+    "question": "\"Ayolning ikkinchi erga tegishi birinchi erdan uch taloqdan ozini ham bekor qiladi\" degan hukmga kimga xilofan fatvo berilgan?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Imom Abu Hanifaga"
+      },
+      {
+        "letter": "B",
+        "text": "Imom Muhammad rohimahullohga"
+      },
+      {
+        "letter": "C",
+        "text": "Imom Abu Yusufga"
+      },
+      {
+        "letter": "D",
+        "text": "Imom Molikka"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 134,
+    "question": "\"Iylo\" so‘zining lug‘aviy ma’nosi nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ajrim"
+      },
+      {
+        "letter": "B",
+        "text": "Qasam ichmoq"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Bog'lash"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 135,
+    "question": "\"Iylo\"ning fiqh istilohidagi ma’nosi nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Savdo shartnomasi"
+      },
+      {
+        "letter": "B",
+        "text": "Hur zavjaning to‘rt oy, cho‘ri zavjaning ikki oy yaqinligini harom qilgan qasamdir"
+      },
+      {
+        "letter": "C",
+        "text": "Safarga chiqmaslik qasami"
+      },
+      {
+        "letter": "D",
+        "text": "Taomga qasam ichish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 136,
+    "question": "Iylo qilgan er iylo muddati ichida yaqinlik qilib qo‘ysa qanday hukmlar sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Taloq tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Qasami buziladi va agar Alloh nomiga qasam ichgan bo‘lsa, qasam kafforati vojib bo‘ladi, bordiyu Allohdan boshqasiga qasam ichgan bo‘lsa, jazo vojib bo‘ladi. Iylo soqit bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa bo'lmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh bekor bo'ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 137,
+    "question": "Iylo qilgan er iylo muddati ichida yaqinlik qilmasa qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Raj’iy taloq tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Bir boin taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq tushmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Uch taloq tushadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 138,
+    "question": "Iylo qilgan er iylo muddati ichida yaqinlik qilmasa bir boin taloq tushadi va shu taloq bilan iylo soqit bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Butunlay soqit bo'ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Muvaqqati soqit bo‘ladi, muabbadi emas"
+      },
+      {
+        "letter": "C",
+        "text": "Soqit bo'lmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Ayol xohlasa soqit bo'ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 139,
+    "question": "Muabbad iylo qilgan er iylo sababidan bir boin taloq tushgan ayolga ikkinchi bor uylansa va iylo muddati ichida yaqinlik qilmasa qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Raj’iy taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Yana bir boin taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq tushmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh bekor bo'ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 140,
+    "question": "Muabbad iylo qilingan ayolga iylo sababidan alohida-alohida ikki boin taloq tushdi, iylo qilgan er ayolga uchinchi bor uylansa va iylo muddati ichida yaqinlik qilmasa qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Yana bir boin taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Raj’iy taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Kafforat beradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 141,
+    "question": "Muabbad iylo qilingan xotinga iylo sababidan alohida-alohida uch boin taloq tushdi va boshqa erga tegib qaytdi, iylo qilgan er bu ayolga yana uylansa, iylo va qasamdan qay biri qoladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Iylo qoladi"
+      },
+      {
+        "letter": "B",
+        "text": "Qasam qoladi, iylo emas"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkalasi ham qoladi"
+      },
+      {
+        "letter": "D",
+        "text": "Ikkalasi ham ketadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 142,
+    "question": "Muabbad iylo qilingan xotinga iylo sababidan alohida-alohida uch boin taloq tushdi va boshqa erga tegib qaytdi, iylo qilgan er bu ayolga yana uylansa, qanday hukmlar sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har safar taloq tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Iylo sababidan taloq tushmaydi lekin iylo muddati ichida yaqinlik qilsa, qasam kafforati vojib bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Darhol taloq tushadi"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh o'tmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 143,
+    "question": "Ikkovlaridan birining bemorligi tufayli yoki boshqa sababga ko‘ra er yaqinlik ila qaytishdan ojiz bo‘lsa, erning qaytishi qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Pul berish bilan"
+      },
+      {
+        "letter": "B",
+        "text": "\"Men unga qaytdim\" deyish ila, agar iylo muddati ichida sog‘aysalar, qaytishi jinsiy yaqinlik bilan bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Sovg'a berish bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat niyatda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 144,
+    "question": "Er: \"Sen menga haromsan\" deganida nimani niyat qilgan bo‘lsa, o‘shalar to‘g‘ri bo‘lib ketaveradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat taloqni"
+      },
+      {
+        "letter": "B",
+        "text": "Uch taloqni, zixorni, yolg‘onni"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat niyatini"
+      },
+      {
+        "letter": "D",
+        "text": "Ovqatni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 145,
+    "question": "Er: \"Sen menga haromsan\" deganida harom qilishni niyat qilgan bo‘lsa, qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Boin taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Iylo"
+      },
+      {
+        "letter": "C",
+        "text": "Zixor"
+      },
+      {
+        "letter": "D",
+        "text": "Raj'iy taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 146,
+    "question": "Er: \"Sen menga haromsan\" deganida taloqni niyat qilgan yoki hech narsani niyat qilmagan bo‘lsa qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "3 taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bir boin taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Raj'iy taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Iylo"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 147,
+    "question": "Er: \"Har bir halol menga haromdir\", \"Allohning haloli menga haromdir\" va \"Musulmonlarning haloli menga haromdir\" deganida nechta taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "3 taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bir boin taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq tushmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Raj'iy taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 148,
+    "question": "\"Xulu’\" so‘zining lug‘aviy ma’nosi nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bog'lash"
+      },
+      {
+        "letter": "B",
+        "text": "Echmoq"
+      },
+      {
+        "letter": "C",
+        "text": "Sotish"
+      },
+      {
+        "letter": "D",
+        "text": "Qasam ichish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 149,
+    "question": "\"Xulu’\"ning fiqh istilohidagi ma’nosi nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Erning ayoliga sovg'asi"
+      },
+      {
+        "letter": "B",
+        "text": "Xulu’ lafzlari bilan nikoh mulki barobaridagi molni erning olishi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat ajrim"
+      },
+      {
+        "letter": "D",
+        "text": "Mahrni qaytarish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 150,
+    "question": "Hojat tushganda nima evaziga xulu’ qilsa durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat tilla"
+      },
+      {
+        "letter": "B",
+        "text": "Mahrga yaroqli narsa evaziga"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat kiyim"
+      },
+      {
+        "letter": "D",
+        "text": "Uy evaziga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 151,
+    "question": "Xulu’ sababidan tushgan taloq qanday taloq bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Raj’iy taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Boin taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 152,
+    "question": "Xulu’ badalini berish kimga vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Erga"
+      },
+      {
+        "letter": "B",
+        "text": "Ayolga"
+      },
+      {
+        "letter": "C",
+        "text": "Ayolning otasiga"
+      },
+      {
+        "letter": "D",
+        "text": "Davlatga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 153,
+    "question": "Qancha miqdorda xulu’ badalini olish erga makruh bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har qanday miqdor"
+      },
+      {
+        "letter": "B",
+        "text": "Agar ayb erdan bo‘lsa, badalni olish. Ayb xotindan bo‘lsa, bergan mahridan ortig‘ini olish"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat kam bo'lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat tilla bo'lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 154,
+    "question": "Agar er mol evaziga yoki mol berish sharti bilan taloq qilsa-yu, ayol qabul qilsa qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Raj’iy"
+      },
+      {
+        "letter": "B",
+        "text": "Boin taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Taloq tushmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 155,
+    "question": "Agar er xamr yoki to‘ng‘iz evaziga taloq yoki xulu’ qilsa qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mol to'lanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Eriga biror-bir narsa berish vojib bo‘lmaydi. Xulu’da boin taloq tushadi. Taloqda raj’iy taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkalasi ham botil"
+      },
+      {
+        "letter": "D",
+        "text": "Ayol jazolanadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 156,
+    "question": "Agar ayol ming evaziga uch taloqni so‘rasa-yu, er bir taloq qilsa ayol zimmasiga qanchasi lozim bo‘ladi va qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hammasi lozim"
+      },
+      {
+        "letter": "B",
+        "text": "Mingning uchdan biri lozim bo‘ladi va bir boin taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa lozim emas"
+      },
+      {
+        "letter": "D",
+        "text": "Yarmi lozim bo'ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 157,
+    "question": "Agar ayol ming berish shartiga uch taloqni so‘rasa-yu, er bir taloq qilsa ayol zimmasiga qanchasi lozim bo‘ladi va qanday taloq tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ming tilla"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa vojib bo‘lmaydi va bir raj’iy taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Hammasi vojib"
+      },
+      {
+        "letter": "D",
+        "text": "Yarmi vojib"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 158,
+    "question": "\"Agar ayol ming berish shartiga uch taloqni so‘rasa-yu, er bir taloq qilsa ayol zimmasiga hech narsa vojib bo‘lmaydi va bir raj’iy taloq tushadi\" bu gap kimning ijtihodi hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Imom Abu Yusufning"
+      },
+      {
+        "letter": "B",
+        "text": "Imom Abu Hanifa rohimahullohning"
+      },
+      {
+        "letter": "C",
+        "text": "Imom Shofe'iyning"
+      },
+      {
+        "letter": "D",
+        "text": "Imom Molikning"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 159,
+    "question": "Xulu’ ayolning haqqi borasida nima hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qasam"
+      },
+      {
+        "letter": "B",
+        "text": "Evazlashuv (oldi-berdi) hisoblanadi. Ayolning xulu’dan qaytishi durust, unga xiyori shart beriladi, uning tomonidan xulu’ majlisga chegaralanadi"
+      },
+      {
+        "letter": "C",
+        "text": "Majburiyat"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 160,
+    "question": "Xulu’ erning haqqi borasida nima hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Evazlashuv"
+      },
+      {
+        "letter": "B",
+        "text": "Qasam. Erning xulu’dan qaytishi durust emas, unga xiyori shart berilmaydi, uning tomonidan xulu’ majlisga chegaralanmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Savdo"
+      },
+      {
+        "letter": "D",
+        "text": "Shart emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 161,
+    "question": "Qul xulu’dan qaytish, xiyori shart va shu kabi narsalarda kimning o‘rnida?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Erning"
+      },
+      {
+        "letter": "B",
+        "text": "Ayol o‘rnida"
+      },
+      {
+        "letter": "C",
+        "text": "Xojasining"
+      },
+      {
+        "letter": "D",
+        "text": "Guvohning"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 162,
+    "question": "Xulu’ va bir-birlaridan voz kechish er va xotindan qaysi huquqlarni soqit qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat merosni"
+      },
+      {
+        "letter": "B",
+        "text": "Nikohning huquqlarini"
+      },
+      {
+        "letter": "C",
+        "text": "Dunyoviy huquqlarni"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat mahrni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 163,
+    "question": "Agar ota kichik yoshdagi qizining moli evaziga xulu’ qilsa, nima borasida lag‘v (behuda) bo‘ladi-yu, nimada lag‘v (behuda) bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Taloqda lag'v bo'ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Xulu’da behuda bo‘ladi, taloqda emas"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkalasida ham behuda"
+      },
+      {
+        "letter": "D",
+        "text": "Ikkalasida ham behuda emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 164,
+    "question": "Er kichik yoshdagi xotiniga xulu’ni taklif qilganda, qiz qabul qilsa nima borasida lag‘v (behuda) bo‘ladi-yu, nimada lag‘v (behuda) bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Taloqda lag'v"
+      },
+      {
+        "letter": "B",
+        "text": "Xulu’da behuda bo‘ladi, taloqda emas"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa bo'lmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Hammasi durust"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 165,
+    "question": "Er kichik yoshdagi xotiniga xulu’ni taklif qilganda, qizning otasi molni men beraman desa va qiz qabul qilsa, kim zomin bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qizning o'zi"
+      },
+      {
+        "letter": "B",
+        "text": "Ota zomin bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Er zomin"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kim"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 166,
+    "question": "\"Zixor\" so‘zining lug‘aviy ma’nosi nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qorin"
+      },
+      {
+        "letter": "B",
+        "text": "Bel-orqa (tana a’zosi)"
+      },
+      {
+        "letter": "C",
+        "text": "Qo'l"
+      },
+      {
+        "letter": "D",
+        "text": "Yuz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 167,
+    "question": "\"Zixor\"ning fiqh istilohidagi ma’nosi nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayolni so'kish"
+      },
+      {
+        "letter": "B",
+        "text": "Xotinning taloq nisbat bersa bo‘ladigan narsasini (a’zosini) o‘z mahramining qarash harom bo‘lgan bir a’zosiga o‘xshatish"
+      },
+      {
+        "letter": "C",
+        "text": "Ayolga mahr bermaslik"
+      },
+      {
+        "letter": "D",
+        "text": "Erning safarga ketishi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 168,
+    "question": "Zixor nimalarni harom qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat gaplashishni"
+      },
+      {
+        "letter": "B",
+        "text": "Jinsiy yaqinlik qilish va unga oid ishlarni harom qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Ovqatlanishni"
+      },
+      {
+        "letter": "D",
+        "text": "Bir uyda yashashni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 169,
+    "question": "Zixor qanchongacha jinsiy yaqinlikni harom qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir yilgacha"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforat to‘lamaguncha"
+      },
+      {
+        "letter": "C",
+        "text": "Ayol kechirguncha"
+      },
+      {
+        "letter": "D",
+        "text": "Idda tugaguncha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 170,
+    "question": "Er xotiniga: \"Sen men uchun xuddi onamdeksan\" deganda qaysi niyatlar durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat so'kish"
+      },
+      {
+        "letter": "B",
+        "text": "Ehtirom, taloq, zixor qilish"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat safar"
+      },
+      {
+        "letter": "D",
+        "text": "Hech biri"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 171,
+    "question": "Er xotiniga: \"Sen men uchun xuddi onamdeksan\" deganda hech narsani niyat qilmasa qanday hukm joriy bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zixor"
+      },
+      {
+        "letter": "B",
+        "text": "Behuda gap bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Raj'at"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 172,
+    "question": "Er xotiniga: \"Sen men uchun xuddi onamdek haromsan\" deganda qaysi niyatlar durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ehtirom"
+      },
+      {
+        "letter": "B",
+        "text": "Zixor va taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat safar"
+      },
+      {
+        "letter": "D",
+        "text": "Yolg'on"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 173,
+    "question": "Er xotiniga: \"Sen men uchun onamning qornideksan (yoki sonideksan)\" desa nima bo'ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Zixor bo'ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa emas"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat so'kish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 174,
+    "question": "Zixor kafforati nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ro'za tutish"
+      },
+      {
+        "letter": "B",
+        "text": "Tartib bilan: bir qul ozod qilish; bunga qodir bo'lmasa ketma-ket ikki oy ro'za tutish; bunga ham qodir bo'lmasa 60 ta miskinni to'ydirish"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat sadaqa berish"
+      },
+      {
+        "letter": "D",
+        "text": "10 ta miskinni kiyintirish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 175,
+    "question": "Zixor kafforati uchun tutiladigan ro'za asnosida (kechasi yoki kunduzi) ayoliga yaqinlik qilib qo'ysa nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kafforatni qaytadan boshlaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Ro'zasini davom ettiradi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat o'sha kun qazosini tutadi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa qilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 176,
+    "question": "Miskinlarni to'ydirish asnosida ayoliga yaqinlik qilib qo'ysa nima bo'ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kafforatni qaytadan boshlaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Kafforatni qaytadan boshlamaydi, lekin qolganini bitiradi"
+      },
+      {
+        "letter": "C",
+        "text": "Jarima to'laydi"
+      },
+      {
+        "letter": "D",
+        "text": "Ro'za tutishga o'tadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 177,
+    "question": "\"Lio’n\" so'zi lug'atda qanday ma'noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kelishuv"
+      },
+      {
+        "letter": "B",
+        "text": "Haydash va uzoqlashtirish"
+      },
+      {
+        "letter": "C",
+        "text": "Guvohlik berish"
+      },
+      {
+        "letter": "D",
+        "text": "Kechirim so'rash"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 178,
+    "question": "Lio’n shar'iy istilohda nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Er-xotinning bir-birini duo qilishi"
+      },
+      {
+        "letter": "B",
+        "text": "Er xotinini zinoda ayblaganda (yoki bolani inkor qilganda) qozining huzurida maxsus lafzlarni aytib qasam ichishlari"
+      },
+      {
+        "letter": "C",
+        "text": "Taloqning bir turi"
+      },
+      {
+        "letter": "D",
+        "text": "Mahr ustidagi janjal"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 179,
+    "question": "Lio’n qilish qachon vojib bo'ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Er xotinini zinoda ayblasa va xotin buni inkor qilib qozidan jazo talab qilsa"
+      },
+      {
+        "letter": "B",
+        "text": "Har qanday janjalda"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq qilinganda"
+      },
+      {
+        "letter": "D",
+        "text": "Ayol mahrni so'raganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 180,
+    "question": "Lio’n qanday tartibda amalga oshiriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat er qasam ichadi"
+      },
+      {
+        "letter": "B",
+        "text": "Er to'rt marta \"Alloh nomi bilan qasam ichaman, men rostgo'yman\" deydi, beshinchisida \"Agar yolg'onchi bo'lsam, menga Allohning la'nati bo'lsin\" deydi. Keyin xotin ham xuddi shunday to'rt marta va beshinchisida \"g'azabi bo'lsin\" deb qasam ichadi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat xotin qasam ichadi"
+      },
+      {
+        "letter": "D",
+        "text": "Guvohlar gapiradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 181,
+    "question": "Lio’ndan keyin er-xotin orasidagi nikoh nima bo'ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "O'z-o'zidan buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Qozi ularning orasini ajratmaguncha nikoh turadi. Qozi ajratgach, bir boin taloq tushadi"
+      },
+      {
+        "letter": "C",
+        "text": "Raj'iy taloq tushadi"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh saqlanib qoladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 182,
+    "question": "\"Idda\" so'zi lug'atda qanday ma'noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kutish"
+      },
+      {
+        "letter": "B",
+        "text": "Sanamoq va hisoblamoq"
+      },
+      {
+        "letter": "C",
+        "text": "Ozod bo'lish"
+      },
+      {
+        "letter": "D",
+        "text": "Tozalanish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 183,
+    "question": "Idda shar'iy istilohda nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayolning boshqa erga tegishi"
+      },
+      {
+        "letter": "B",
+        "text": "Nikoh yoki uning shubhasi ketishi bilan ayol kishi zimmasiga lozim bo'ladigan ma'lum kutish muddati"
+      },
+      {
+        "letter": "C",
+        "text": "Mahrni qaytarish muddati"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat hayz muddati"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 184,
+    "question": "Eridan ajrashgan (taloq qilingan) va hayz ko'radigan ayolning iddasi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "To'rt oy o'n kun"
+      },
+      {
+        "letter": "B",
+        "text": "To'la uch hayz muddati"
+      },
+      {
+        "letter": "C",
+        "text": "Bir oy"
+      },
+      {
+        "letter": "D",
+        "text": "To'qqiz oy"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 185,
+    "question": "Hayz ko'rmaydigan (yosh yoki keksaygan) ayolning iddasi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir oy"
+      },
+      {
+        "letter": "B",
+        "text": "Uch oy"
+      },
+      {
+        "letter": "C",
+        "text": "To'rt oy"
+      },
+      {
+        "letter": "D",
+        "text": "Iddasi yo'q"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 186,
+    "question": "Homilador ayolning iddasi (taloq bo'lsa ham, er vafot etsa ham) qachon tugaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "To'rt oyda"
+      },
+      {
+        "letter": "B",
+        "text": "Homilasini tug'ishi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Uch oydan keyin"
+      },
+      {
+        "letter": "D",
+        "text": "To'qqiz oydan keyin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 187,
+    "question": "Eri vafot etgan ayolning (homilador bo'lmasa) iddasi qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uch oy"
+      },
+      {
+        "letter": "B",
+        "text": "To'rt oy-u o'n kun"
+      },
+      {
+        "letter": "C",
+        "text": "Bir yil"
+      },
+      {
+        "letter": "D",
+        "text": "Qirq kun"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 188,
+    "question": "Idda muddati qachondan boshlab hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayol xabar topgan kundan"
+      },
+      {
+        "letter": "B",
+        "text": "Taloq qilingan yoki er vafot etgan lahzadan boshlab (ayol bilmasa ham)"
+      },
+      {
+        "letter": "C",
+        "text": "Qozi hukm qilgan kundan"
+      },
+      {
+        "letter": "D",
+        "text": "Idda niyati qilingandan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 189,
+    "question": "Idda o'tirgan ayolga boshqa kishining sovchi qo'yishi yoki uylanishi mumkinmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, mumkin"
+      },
+      {
+        "letter": "B",
+        "text": "Mumkin emas (harom)"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat sovchi qo'yish mumkin"
+      },
+      {
+        "letter": "D",
+        "text": "Ayol xohlasa mumkin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 190,
+    "question": "Idda o'tirgan ayolning yashash joyi (maskani) va nafaqasi kimning zimmasida?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "O'zining zimmasida"
+      },
+      {
+        "letter": "B",
+        "text": "Uni taloq qilgan erning zimmasida (vafot etgan erning iddasi bundan mustasno)"
+      },
+      {
+        "letter": "C",
+        "text": "Davlat zimmasida"
+      },
+      {
+        "letter": "D",
+        "text": "Ayolning otasi zimmasida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 191,
+    "question": "Qaysi ayolga idda muddati davomida \"hadad\" (motam tutish, ziynatlarni tark etish) vojib bo'ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat taloq qilinganga"
+      },
+      {
+        "letter": "B",
+        "text": "Eri vafot etgan va boin taloq qilingan balog'atga yetgan musulmon ayolga"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat yosh bolalarga"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimga vojib emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 192,
+    "question": "\"Hadad\" nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Uydan chiqib ketish"
+      },
+      {
+        "letter": "B",
+        "text": "Xushbo'y narsalar, surma, bo'yoqlar va ziynatli kiyimlarni tark qilish"
+      },
+      {
+        "letter": "C",
+        "text": "Ro'za tutish"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat qora kiyim kiyish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 193,
+    "question": "Idda o'tirgan ayol uydan chiqishi mumkinmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Taloq qilingan ayol kechasi ham, kunduzi ham chiqmaydi. Eri vafot etgan ayol kunduzi va kechasining bir qismida ehtiyoji uchun chiqsa bo'ladi, lekin kechasi o'z uyida tunashi shart"
+      },
+      {
+        "letter": "B",
+        "text": "Umuman chiqish mumkin emas"
+      },
+      {
+        "letter": "C",
+        "text": "Istagan payt chiqishi mumkin"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat juma kuni chiqsa bo'ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 194,
+    "question": "\"Istibro\" nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qarzdan qutulish"
+      },
+      {
+        "letter": "B",
+        "text": "Cho'ri sotib olganda yoki qo'lga kiritilganda uning homilador emasligini aniqlash uchun bir hayz muddati kutish"
+      },
+      {
+        "letter": "C",
+        "text": "Tahoratning bir turi"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh shartnomasi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 195,
+    "question": "\"Nasab\" (nasl-nasab)ni isbotlashda nikohli ayolning bolasi kimga tegishli bo'ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Onasiga"
+      },
+      {
+        "letter": "B",
+        "text": "Eriga (nikoh sobit bo'lsa)"
+      },
+      {
+        "letter": "C",
+        "text": "Bobosiga"
+      },
+      {
+        "letter": "D",
+        "text": "Davlatga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 196,
+    "question": "Taloq qilingan ayol necha kundan keyin bola tug'sa, nasabi eridan sobit bo'ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kamida 6 oydan keyin, ko'pi bilan 2 yilgacha"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat 9 oyda"
+      },
+      {
+        "letter": "C",
+        "text": "Bir yilda"
+      },
+      {
+        "letter": "D",
+        "text": "4 yilda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 197,
+    "question": "Eri vafot etgan ayol necha muddatgacha tug'sa, nasab o'sha erdan deyiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "9 oy"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki yilgacha (agar boshqa erga tegmagan bo'lsa)"
+      },
+      {
+        "letter": "C",
+        "text": "6 oy"
+      },
+      {
+        "letter": "D",
+        "text": "10 oy"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 198,
+    "question": "\"Hidona\" (bolani tarbiyalash) huquqi birinchi navbatda kimga tegishli?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Otaga"
+      },
+      {
+        "letter": "B",
+        "text": "Onaga"
+      },
+      {
+        "letter": "C",
+        "text": "Onaning onasiga (momo)"
+      },
+      {
+        "letter": "D",
+        "text": "Ammasiga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 199,
+    "question": "Ona bo'lmasa yoki onaning tarbiyasiga monelik bo'lsa, hidona huquqi tartib bilan kimga o'tadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat otaga"
+      },
+      {
+        "letter": "B",
+        "text": "Onaning onasi, otaning onasi, opa-singillar, xolalar, ammalar"
+      },
+      {
+        "letter": "C",
+        "text": "Amakilarga"
+      },
+      {
+        "letter": "D",
+        "text": "Qo'shnilarga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 200,
+    "question": "Ona qachon hidona huquqini yo'qotadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ishga kirsa"
+      },
+      {
+        "letter": "B",
+        "text": "Bolaga begona bo'lgan kishiga turmushga chiqsa"
+      },
+      {
+        "letter": "C",
+        "text": "Kasal bo'lib qolsa"
+      },
+      {
+        "letter": "D",
+        "text": "Boshqa shaharga ko'chsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 201,
+    "question": "O'g'il bola necha yoshgacha ayollar tarbiyasida bo'ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "15 yoshgacha"
+      },
+      {
+        "letter": "B",
+        "text": "7 yoshgacha (mustaqil ovqatlanib, kiyina olguncha)"
+      },
+      {
+        "letter": "C",
+        "text": "2 yoshgacha"
+      },
+      {
+        "letter": "D",
+        "text": "Balog'atga yetguncha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 202,
+    "question": "Qiz bola necha yoshgacha ayollar (ona yoki momo) tarbiyasida bo'ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "7 yoshgacha"
+      },
+      {
+        "letter": "B",
+        "text": "9 yoshgacha (hayz ko'rguncha yoki shahvat paydo bo'lguncha)"
+      },
+      {
+        "letter": "C",
+        "text": "To turmushga chiqquncha"
+      },
+      {
+        "letter": "D",
+        "text": "18 yoshgacha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 203,
+    "question": "\"Nafaqa\" so'zi lug'atda nima degani?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Jamg'arma"
+      },
+      {
+        "letter": "B",
+        "text": "Chiqarish va sarflash"
+      },
+      {
+        "letter": "C",
+        "text": "Qarz berish"
+      },
+      {
+        "letter": "D",
+        "text": "Boylik"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 204,
+    "question": "Xotinning nafaqasi kimga vojib?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Otasiga"
+      },
+      {
+        "letter": "B",
+        "text": "Eriga"
+      },
+      {
+        "letter": "C",
+        "text": "Akasiga"
+      },
+      {
+        "letter": "D",
+        "text": "O'ziga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 205,
+    "question": "Er xotinining nafaqasini berishdan bosh tortsa, qozi nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikohni buzadi"
+      },
+      {
+        "letter": "B",
+        "text": "Erning moli bo'lsa, undan olib beradi yoki qarz olishga buyuradi"
+      },
+      {
+        "letter": "C",
+        "text": "Erni qamaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Ayolni otasining uyiga yuboradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 206,
+    "question": "Kambag'al farzandlarning nafaqasi kimning zimmasida?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Onasining"
+      },
+      {
+        "letter": "B",
+        "text": "Otasining"
+      },
+      {
+        "letter": "C",
+        "text": "Amakisining"
+      },
+      {
+        "letter": "D",
+        "text": "Davlatning"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 207,
+    "question": "Kambag‘al va kasal ota-onaning nafaqasi kimning zimmasida?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Davlat zimmasida"
+      },
+      {
+        "letter": "B",
+        "text": "Boy bo‘lgan farzandlarining zimmasida"
+      },
+      {
+        "letter": "C",
+        "text": "Qarindosh-urug‘larning zimmasida"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat o‘g‘il farzand zimmasida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 208,
+    "question": "Ota-ona kofir bo‘lsa ham, musulmon farzand ularga nafaqa berishi vojibmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q, kofir bo‘lsa vojib emas"
+      },
+      {
+        "letter": "B",
+        "text": "Ha, farzand boy bo‘lsa, ota-onasi kofir bo‘lsa ham nafaqa berishi vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat ota kofir bo‘lsa vojib"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat ona kofir bo‘lsa vojib"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 209,
+    "question": "Ota-onadan boshqa qarindoshlar kofir bo‘lsa, ularga nafaqa berish vojibmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, qarindosh bo‘lgani uchun"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q, ota-onadan boshqa qarindoshlar kofir bo‘lsa, nafaqa vojib bo‘lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat opa-singillarga vojib"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat aka-ukalarga vojib"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 210,
+    "question": "Otaning zimmasiga qaysi farzandlarining nafaqasi vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hamma farzandlarining"
+      },
+      {
+        "letter": "B",
+        "text": "Balog‘atga yetmagan kambag‘al farzandlarining va balog‘atga yetgan bo‘lsa-da, kasalligi tufayli ishga yaramaydigan o‘g‘illari hamda turmushga chiqmagan qizlarining"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat o‘g‘il farzandlarining"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat nogiron farzandlarining"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 211,
+    "question": "Ishga yaraydigan balog‘atga yetgan o‘g‘ilning nafaqasi otaga vojibmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, to uylanmaguncha"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q, ota uni ishlatib, o‘zining nafaqasini o‘ziga topdiradi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat talaba bo‘lsa vojib"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat safarda bo‘lsa vojib"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 212,
+    "question": "Mahram qarindoshlarning (aka-uka, opa-singil, amaki-xola kabi) nafaqasi qachon vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Doimo vojib"
+      },
+      {
+        "letter": "B",
+        "text": "Agar ular kambag‘al, yosh (o‘g‘il bola bo‘lsa), ayol kishi yoki ishga yaramaydigan darajada kasal bo‘lsalar, merosdagi ulushlariga qarab vojib bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat hayit bayramlarida vojib"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qachon vojib emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 213,
+    "question": "Sut emizuvchi ona o‘z bolasini emizishga majburmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, har qanday holatda"
+      },
+      {
+        "letter": "B",
+        "text": "Agar erning boshqa emizuvchi ayolga kuchi yetsa yoki bola boshqa ayolni emmasa, ona emizishga majbur emas (lekin emizgani afzal)"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q, bu otaning vazifasi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat pullik emizishi mumkin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 214,
+    "question": "Er o‘zining xotiniga (bolasining onasiga) bolani emizgani uchun haq (ish haqi) berishi kerakmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, albatta"
+      },
+      {
+        "letter": "B",
+        "text": "Nikohda turgan yoki raj’iy idda o‘tirgan onaga emizgani uchun haq berilmaydi. Boin taloq iddasidagi ayolga esa haq beradi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat bola xohlasa beradi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qachon haq berilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 215,
+    "question": "Ona vafot etgan bo‘lsa yoki emizishdan bosh tortsa, emizuvchi ayolning haqqini kim to‘laydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Davlat"
+      },
+      {
+        "letter": "B",
+        "text": "Otaning zimmasida bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Bolaning bobosi"
+      },
+      {
+        "letter": "D",
+        "text": "Onaning qarindoshlari"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 216,
+    "question": "\"Hozina\" (bolani tarbiyalayotgan ayol) bolani otasining ruxsatisiz boshqa shaharga olib ketishi mumkinmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, xohlagan joyiga"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q, faqat o‘zining tug‘ilgan shahri bo‘lsa va u yerda nikohi bo‘lgan bo‘lsa olib ketishi mumkin"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat chet elga mumkin"
+      },
+      {
+        "letter": "D",
+        "text": "Ota ruxsat bermasa ham mumkin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 217,
+    "question": "Qul yoki cho‘rining nafaqasi kimning zimmasida?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "O‘zining zimmasida"
+      },
+      {
+        "letter": "B",
+        "text": "Xojasining (egasining) zimmasida"
+      },
+      {
+        "letter": "C",
+        "text": "Davlat zimmasida"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimning"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  }
+]

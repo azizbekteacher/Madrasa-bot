@@ -1,0 +1,154 @@
+[
+  {
+    "number": 1,
+    "question": "Inson  Hali taqsimlanmagan mulkida xiba joiz boladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "joiz"
+      },
+      {
+        "letter": "B",
+        "text": "mumkinmas"
+      },
+      {
+        "letter": "D",
+        "text": "taqsimlasa so’ng taslim qilsa joiz"
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 2,
+    "question": "Togri shakldagi xibani toping",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yelindagi sutni xiba qilish"
+      },
+      {
+        "letter": "B",
+        "text": "bugdoyni un deb xiba qilish"
+      },
+      {
+        "letter": "D",
+        "text": "aqorni xiba qilish"
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 3,
+    "question": "Xotini un begona odam xiba qilsa eri qabz qilishi durustmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ha joiz"
+      },
+      {
+        "letter": "B",
+        "text": "yoq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 4,
+    "question": "2kishi 1kishiga xiba qilsa yoki 1kishi 2kishiga hovlini xiba qilsa joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1chisi joiz 2chisi joizmas"
+      },
+      {
+        "letter": "B",
+        "text": "2si ham joizmas"
+      },
+      {
+        "letter": "D",
+        "text": "1joizmas 2chisi joiz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 5,
+    "question": "10 ni 2ta boyga sadaqa qilish joizmi va 2 faqrga sadaqa qilsa joizmi ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1 joiz 2 joizmas"
+      },
+      {
+        "letter": "B",
+        "text": "1 joizmas 2 joiz"
+      },
+      {
+        "letter": "D",
+        "text": "2 lasi ham joizmas"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 6,
+    "question": "Xibani qaytarishlilik mumkin bolgan orinni toping ?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ziyodalik qoshilsa"
+      },
+      {
+        "letter": "B",
+        "text": "xiba qilinyotga vaqtida er-xotin bolsa"
+      },
+      {
+        "letter": "D",
+        "text": "2 begona biri  2-nchisiga xiba qilsa"
+      }
+    ],
+    "correct": "D",
+    "needs_review": false
+  },
+  {
+    "number": 7,
+    "question": "Xiba qaytishlilik joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "joizmas"
+      },
+      {
+        "letter": "B",
+        "text": "joiz"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 8,
+    "question": "xiba evaz bn bolganda qaysi korinishda ozgaradi",
+    "options": [
+      {
+        "letter": "A",
+        "text": "boshida xiba song bayga aylanadi"
+      },
+      {
+        "letter": "B",
+        "text": "omonat"
+      },
+      {
+        "letter": "D",
+        "text": "ijara boladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  }
+]

@@ -1,0 +1,4034 @@
+[
+  {
+    "number": 1,
+    "question": "Haj soʻzi lugʻatda qanday maʼnoni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kichik narsani qasd qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Maxsus ibodat"
+      },
+      {
+        "letter": "C",
+        "text": "Ulugʻ narsani qasd qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Safar qilish"
+      }
+    ],
+    "correct": "C",
+    "needs_review": false
+  },
+  {
+    "number": 2,
+    "question": "Haj soʻzi sharʼiy istilohda qanday maʼnoni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ulugʻ narsani qasd qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Maxsus makonda maxsus amallar bilan maxsus ibodatni ado etish"
+      },
+      {
+        "letter": "C",
+        "text": "Ehrom bogʻlash"
+      },
+      {
+        "letter": "D",
+        "text": "Tavof qilish"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 3,
+    "question": "Haj kimga farz boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sogʻlom, Mukalllaf,"
+      },
+      {
+        "letter": "B",
+        "text": "Yoʻlning omonligi bilan birga, oʻziga zarur narsalardan ortiqcha zodi  rohilasi bor har bir hur, sogʻ-salomat, koʻzi koʻradigan, mukallaf, musulmon kishiga"
+      },
+      {
+        "letter": "C",
+        "text": "Zod Rohila , Hur, Koʻzi koʻradigan"
+      },
+      {
+        "letter": "D",
+        "text": "Mukallaf, Musulmon,qul"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 4,
+    "question": "Haj amallarini bajarishda faqat ayollarga shart qilingan narsa qaysi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mahram bilan chiqish"
+      },
+      {
+        "letter": "B",
+        "text": "Ayol va Makka shahri orasi safar masofasicha boʻlsa, ayolga eri yoki mahrami boʻlishi"
+      },
+      {
+        "letter": "C",
+        "text": "Yolgʻiz chiqish"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qanday shart yoʻq"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 5,
+    "question": "Musulmon kishiga haj umrda necha marta farz boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har yili"
+      },
+      {
+        "letter": "B",
+        "text": "Bir marta"
+      },
+      {
+        "letter": "C",
+        "text": "Uch marta"
+      },
+      {
+        "letter": "D",
+        "text": "Ikki marta"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 6,
+    "question": "Agar yosh bola Ehrom bogʻlaganidan keyin balogʻatga yetib qolsa va ikki kishi ozod qilinsa, ikkisining haji qanday ado topadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkisi ham ado topadi"
+      },
+      {
+        "letter": "B",
+        "text": "Agar ikkisi (Arafotda turish vaqti oʻtmasdan) qaytadan Ehrom bogʻlasa, bolaning zimmasidagi farz ado topadi va qulning haji ado topmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat bola ado qiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech biri"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 7,
+    "question": "Hajning farzlari nechta va ular qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "5 ta Ehrom, Arofatda turish, Minoda turish, Tosh otish, Tavofi qudum"
+      },
+      {
+        "letter": "B",
+        "text": "3 ta: Ehrom, Arofatda turish va ziyorat tavofi"
+      },
+      {
+        "letter": "C",
+        "text": "2 ta Ehrom va Tavofi ziyorat"
+      },
+      {
+        "letter": "D",
+        "text": "4 ta Ehrom, Tavofi ziyorat, Arofatda turish, Tosh otish"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 8,
+    "question": "Hajning vojiblari nechta va ular qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "3 ta Ehrom, Arofatda turish, Tavofi ziyorat"
+      },
+      {
+        "letter": "B",
+        "text": "5 ta: Muzdalifada turish, Safo va Marva orasida say qilish, shaytonga tosh otish, chetdan kelganlar uchun vidolashuv tavofi va soch oldirish"
+      },
+      {
+        "letter": "C",
+        "text": "2 ta Ehrom, Tavofi qudum"
+      },
+      {
+        "letter": "D",
+        "text": "4 ta Ehrom, Tavofi ziyorat, Arofatda turish, Tosh otish"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 9,
+    "question": "Haj oylari qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ramazon, Shavvol"
+      },
+      {
+        "letter": "B",
+        "text": "Shavvol, Zulqaʼda va Zul-hijjaning avvalgi 10 kuni"
+      },
+      {
+        "letter": "C",
+        "text": "Zulqaʼda va Zul-hijja 10 kuni"
+      },
+      {
+        "letter": "D",
+        "text": "Muharram"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 10,
+    "question": "Haj oylaridan avval hajga Ehrom bogʻlash qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sunnat"
+      },
+      {
+        "letter": "B",
+        "text": "Makruhi tahrimiy"
+      },
+      {
+        "letter": "C",
+        "text": "Farz"
+      },
+      {
+        "letter": "D",
+        "text": "Joiz"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 11,
+    "question": "Umrani bajarish qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Farz"
+      },
+      {
+        "letter": "B",
+        "text": "Imkoniyati yetgan kishi uchun sunnati muakkada"
+      },
+      {
+        "letter": "C",
+        "text": "Vojib"
+      },
+      {
+        "letter": "D",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 12,
+    "question": "Umraning taʼrifi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat tavof"
+      },
+      {
+        "letter": "B",
+        "text": "Umra tavof va saydan iborat, yil davomida bajarish joiz, lekin Arafot kunida va undan keyingi toʻrt kunda makruh boʻlgan amal"
+      },
+      {
+        "letter": "C",
+        "text": "Ehrom va qurbonlik"
+      },
+      {
+        "letter": "D",
+        "text": "Ehrom va say"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 13,
+    "question": "Madinaliklarning miyqoti qaysi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zotu irq"
+      },
+      {
+        "letter": "B",
+        "text": "Zul-Hulayfa"
+      },
+      {
+        "letter": "C",
+        "text": "Juhfa"
+      },
+      {
+        "letter": "D",
+        "text": "Qorn"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 14,
+    "question": "Iroqliklarning miyqoti qaysi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zul-Hulayfa"
+      },
+      {
+        "letter": "B",
+        "text": "Zotu irq"
+      },
+      {
+        "letter": "C",
+        "text": "Juhfa"
+      },
+      {
+        "letter": "D",
+        "text": "Yalamlam"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 15,
+    "question": "Shomliklarning miyqoti qaysi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zul-Hulayfa"
+      },
+      {
+        "letter": "B",
+        "text": "Juhfa"
+      },
+      {
+        "letter": "C",
+        "text": "Qorn"
+      },
+      {
+        "letter": "D",
+        "text": "Yalamlam"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 16,
+    "question": "Najdliklarning miyqoti qaysi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zul-Hulayfa"
+      },
+      {
+        "letter": "B",
+        "text": "Qorn"
+      },
+      {
+        "letter": "C",
+        "text": "Juhfa"
+      },
+      {
+        "letter": "D",
+        "text": "Yalamlam"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 17,
+    "question": "Yamanliklarning miyqoti qaysi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zul-Hulayfa"
+      },
+      {
+        "letter": "B",
+        "text": "Yalamlam"
+      },
+      {
+        "letter": "C",
+        "text": "Qorn"
+      },
+      {
+        "letter": "D",
+        "text": "Juhfa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 18,
+    "question": "Makkaga kirishni niyat qilganlar uchun Ehromni miyqotdan oʻtganidan keyin bogʻlash qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sunnat"
+      },
+      {
+        "letter": "B",
+        "text": "harom"
+      },
+      {
+        "letter": "C",
+        "text": "Joiz"
+      },
+      {
+        "letter": "D",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 19,
+    "question": "Kimlarga Makkaga Ehromsiz kirish halol boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hammaga"
+      },
+      {
+        "letter": "B",
+        "text": "Miyqotning ichida yashovchilarga"
+      },
+      {
+        "letter": "C",
+        "text": "Madina ahliga"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimga"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 20,
+    "question": "Miyqotning ichida yashovchilarning miyqoti qayer?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zul-Hulayfa"
+      },
+      {
+        "letter": "B",
+        "text": "Hill"
+      },
+      {
+        "letter": "C",
+        "text": "Juhfa"
+      },
+      {
+        "letter": "D",
+        "text": "Qorn"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 21,
+    "question": "Makkadagi kishilarga haj va umra uchun miyqot qaysi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zul-Hulayfa"
+      },
+      {
+        "letter": "B",
+        "text": "Haj uchun miyqoti – Haram, umra uchun miyqoti – hill"
+      },
+      {
+        "letter": "C",
+        "text": "Yalamlam"
+      },
+      {
+        "letter": "D",
+        "text": "Zotu irq"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 22,
+    "question": "Hajga Ehrom bogʻlashni iroda qilgan kishi nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tahorat qiladi, Xushboʻylik surtadi"
+      },
+      {
+        "letter": "B",
+        "text": "Tahorat qiladi. Gʻusl qilishi yaxshiroq. Yuvingandan soʻng pokiza rido va izor kiyadi, xushboʻylik surtadi va ikki rakat namoz oʻqiydi"
+      },
+      {
+        "letter": "C",
+        "text": "Rido va izor kiyadi, talbiya aytadi"
+      },
+      {
+        "letter": "D",
+        "text": "Tahorat qiladi, Gʻusl qilishi yaxshiroq, Pokiza rido va izor kiyadi, Ikki rakat namoz oʻqiydi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 23,
+    "question": "Ifrod haji qilmoqchi boʻlgan kishi nima deb niyat qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hamd aytadi"
+      },
+      {
+        "letter": "B",
+        "text": "اللّهم إنّي أريد الحجّ فيسّره لي و تقبّله منّي   deb niyat qilib talbiyani kamaytirmagan holatda aytadi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat “Labbaykani aytadi”"
+      },
+      {
+        "letter": "D",
+        "text": "Bismillahni aytadi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 24,
+    "question": "Talbiyani qisqartirish yoki unga ziyoda qilish joiz boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qisqartirish joiz emas, ziyoda qilish joiz"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkisi ham joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qisqartirish joiz"
+      },
+      {
+        "letter": "D",
+        "text": "Hech biri joiz emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 25,
+    "question": "Qachondan Hoji Ehromga kirgan hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ehrom kiygan paytdan"
+      },
+      {
+        "letter": "B",
+        "text": "Niyat qilib talbiyani aytishi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Tavof qilgandan keyin"
+      },
+      {
+        "letter": "D",
+        "text": "Arafotga borgandan keyin"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 26,
+    "question": "Ehromdagi kishi uchun nimalar man qilingan?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ov qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Rofas, fisq va jang qilish  Quruqlik ov hayvonlarini oʻldirish va unga ishora qilish,  Xushboʻy narsalardan foydalanish va tirnoq olish , Yuz va boshni toʻsish, bosh va soqolni xitmiy bilan yuvish, soch-soqolni olish va qisqartirish, Tikilgan kiyim, salla va xushboʻy narsa ila boʻyalgan kiyim kiyish"
+      },
+      {
+        "letter": "C",
+        "text": "Rofas, ov qilish, Tikilgan narsa, salla kiyish"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 27,
+    "question": "Ehromdagi kishiga nimalar joiz qilingan?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ov qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Hammomga tushish, uy yoki soyabon bilan soyalanish va beliga xamyon bogʻlash"
+      },
+      {
+        "letter": "C",
+        "text": "Xushboʻy surtish"
+      },
+      {
+        "letter": "D",
+        "text": "Tikilgan kiyim kiyish"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 28,
+    "question": "Ehromdagi kishi qachon talbiyani koʻpaytiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat namozda"
+      },
+      {
+        "letter": "B",
+        "text": "Namoz oʻqisa, balandlikka koʻtarilsa va vodiyga tushsa, ulovlilarga yoʻliqsa va sahar chogʻiga kirsa"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat Arafotda"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qachon"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 29,
+    "question": "Hoji Makkaga yetib borganda ibodatlarini qanday ketma-ketlikda bajaradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Avvalo, Masjidul Haramdan boshlaydi. Baytullohni koʻrish bilan takbir va tahlil aytadi va duo qiladi soʻng Hajarul Asvad qarshisida toʻgʻri turib namozdagi kabi qoʻlni koʻtarib takbir va tahlil aytadi, agar ilojisini topsa hech kimga aziyat bermay istilom qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Tavof qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Avvalo say qiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Takbir aytadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 30,
+    "question": "Hajarul Asvadni borib istilom qilishga qodir boʻlmasa nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻlidagi biror narsani tekizib turib oʻpadi, agar qodir boʻlmasa unga toʻgʻri qarab turadi, takbir, tahlil, Allohga hamd va Nabiy alayhissalomga salovat aytadi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat ishora"
+      },
+      {
+        "letter": "D",
+        "text": "Oʻpmaydi"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 31,
+    "question": "Ifrod haji qiluvchi kishi hajarul Asvadni istilom qilgandan soʻng qaysi amalni bajaradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tavofi qudumni qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Say qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Takbir aytadi"
+      },
+      {
+        "letter": "D",
+        "text": "Qurbonlik"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 32,
+    "question": "Ifrod hajida chetdan kelganlar uchun tavofi qudumni qilish qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Farz"
+      },
+      {
+        "letter": "B",
+        "text": "Sunnat amal"
+      },
+      {
+        "letter": "C",
+        "text": "Vojib"
+      },
+      {
+        "letter": "D",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 33,
+    "question": "Hoji tavofda bajaradigan amallar ketma-ketligi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Avvalo, Kaʼba eshigining roʻparasidan, oʻng tarafidan boshlab tavofga kirishadi Hatiymni orqasidan 7 marta tavof qiladi. Hajarul Asvadning oldidan har safar oʻtganda avval aytilgan narsalarni qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat 7 marta aylanadi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat istilom"
+      },
+      {
+        "letter": "D",
+        "text": "Hech tartib yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 34,
+    "question": "Hoji iztibo’ holida tavofning nechtasida raml qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Avvalgi uchtasida ramal qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Hamma aylanishda"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat oxirgisida"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qaysinisida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 35,
+    "question": "Rukni Yamoniy istilom qilish qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Farz"
+      },
+      {
+        "letter": "B",
+        "text": "Mustahab"
+      },
+      {
+        "letter": "C",
+        "text": "Vojib"
+      },
+      {
+        "letter": "D",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 36,
+    "question": "Hoji tavofni nima bilan boshlab, nima bilan tugatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hajarul Asvadni istilom qilish bilan boshlab, Hajarul Asvadni istilom qilish bilan tugatadi"
+      },
+      {
+        "letter": "B",
+        "text": "Maqomi Ibrohimda namoz oʻqish bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Say bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Talbiya bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 37,
+    "question": "Hoji tavofdan soʻng nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Maqomi Ibrohimda ikki rakat namoz oʻqiydi. Soʻngra qaytib Hajarul Asvadni istilom qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat duo qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Say qiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Talbiya aytadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 38,
+    "question": "Hoji Safoda bajaradigan amallar qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qiblaga qarab takbir, tahlil va Nabiy alayhissalomga salovat aytib, ikki qoʻlini koʻtaradi va oʻzi xohlagan duoni oʻqiydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat takbir"
+      },
+      {
+        "letter": "C",
+        "text": "Namoz"
+      },
+      {
+        "letter": "D",
+        "text": "Qurbonlik"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 39,
+    "question": "Hoji Safo va Marva orasida say qilish mobaynida qayerlarda tezlashtiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har gal ikki yashil ustun orasida tezlashtiradi"
+      },
+      {
+        "letter": "B",
+        "text": "Oxirida"
+      },
+      {
+        "letter": "C",
+        "text": "Har safarda"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qayerda tezlashtirmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 40,
+    "question": "Qachon Hoji ikki say qilgan boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Safodan Marvaga bir marta borib qaytishi ikki say boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "7 marta borib kelsa"
+      },
+      {
+        "letter": "C",
+        "text": "2 marta borib kelsa"
+      },
+      {
+        "letter": "D",
+        "text": "3 marta borib kelsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 41,
+    "question": "Safo va Marva orasida necha marta say qilinadi va qayerdan boshlanib qayerdan tugaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "7 marta say qilinib, Safodan boshlanib, Marvada tugaydi"
+      },
+      {
+        "letter": "B",
+        "text": "3 marta say qilinib, Safodan boshlanib, Marvada tugaydi"
+      },
+      {
+        "letter": "C",
+        "text": "5 marta say qilinib, Safodan boshlanib Marvada tugaydi"
+      },
+      {
+        "letter": "D",
+        "text": "4 marta say qilinib, Safodan boshlanib Marvada tugaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 42,
+    "question": "Ifrod haji qiluvchi Hoji tavofi qudumni qilgandan soʻng qanday holda boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Makkada Ehromli holda turadi va istagancha nafl tavof qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Ehromdan chiqadi"
+      },
+      {
+        "letter": "C",
+        "text": "Qurbonlik qiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Say qiladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 43,
+    "question": "Imom qachon hajda birinchi xutbani qilib beradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zul-hijjaning yettinchi kuni"
+      },
+      {
+        "letter": "B",
+        "text": "Zul-hijjaning toʻqqizinchi kuni"
+      },
+      {
+        "letter": "C",
+        "text": "Zul-hijjaning oʻninchi kuni"
+      },
+      {
+        "letter": "D",
+        "text": "Arafot kuni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 44,
+    "question": "Hajda imom qachon Arafotda xutba qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zul-hijjaning toʻqqizinchi kuni"
+      },
+      {
+        "letter": "B",
+        "text": "Zul-hijjaning ettinchi kuni"
+      },
+      {
+        "letter": "C",
+        "text": "Zul-hijjaning oʻninchi kuni"
+      },
+      {
+        "letter": "D",
+        "text": "Zul -Hijjaning sakkizinchi kuni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 45,
+    "question": "Hajda imom Minoda qachon xutba qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zul-hijjaning oʻn birinchi kuni"
+      },
+      {
+        "letter": "B",
+        "text": "Zul-hijjaning toʻqqizinchi kuni"
+      },
+      {
+        "letter": "C",
+        "text": "Zul-hijjaning ettinchi kuni"
+      },
+      {
+        "letter": "D",
+        "text": "Zul-hijjaning oʻn ikkinchi kuni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 46,
+    "question": "Hojilar qachon Minoga chiqadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zul-hijja oyining sakkizinchi kuni (tarviya kuni)"
+      },
+      {
+        "letter": "B",
+        "text": "Zul-hijjaning toʻqqizinchi kuni"
+      },
+      {
+        "letter": "C",
+        "text": "Zul-hijjaning oʻninchi kuni"
+      },
+      {
+        "letter": "D",
+        "text": "Zul-hijjaning birinchi kuni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 47,
+    "question": "Hojilar Minoda qachongacha turadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zul-hijjaning toʻqqizinchi kuni tongigacha"
+      },
+      {
+        "letter": "B",
+        "text": "Zul-hijjaning oʻninchi kuni"
+      },
+      {
+        "letter": "C",
+        "text": "Zul-hijjaning oʻn birinchi kuni"
+      },
+      {
+        "letter": "D",
+        "text": "Zul-hijjaning oʻn ikkinchi kuni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 48,
+    "question": "Zul-hijja oyining toʻqqizinchi kuni Hojilar Minodan qayerga yoʻl oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Arafotga"
+      },
+      {
+        "letter": "B",
+        "text": "Muzdalifaga"
+      },
+      {
+        "letter": "C",
+        "text": "Makkaga"
+      },
+      {
+        "letter": "D",
+        "text": "Jamarotga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 49,
+    "question": "Hojilar uchun Arafot togʻining qayerdan turishi mumkin emas?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Arafot togʻining Botni Urona degan joyida turish mumkin emas, qolgan qismlari turish joyidir"
+      },
+      {
+        "letter": "B",
+        "text": "Hamma joyda mumkin"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat markazida"
+      },
+      {
+        "letter": "D",
+        "text": "Chetida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 50,
+    "question": "Imom qachon Arafot togʻida xutba qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Arafot kuni quyosh zavolga ketgandan soʻng juma xutbasiga oʻxshash xutba qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Quyosh chiqqandan keyin"
+      },
+      {
+        "letter": "C",
+        "text": "Quyosh botgandan keyin"
+      },
+      {
+        "letter": "D",
+        "text": "Bomdod namozidan keyin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 51,
+    "question": "Imom Arafot kuni qaysi namozlarni qanday oʻqiydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Peshin bilan asrni jamlab bitta azon va ikkita iqomat bilan oʻqiydi"
+      },
+      {
+        "letter": "B",
+        "text": "Peshin bilan asrni jamlab ikkita azon va ikkita iqomat bilan oʻqiydi"
+      },
+      {
+        "letter": "C",
+        "text": "Asr bilan shomni jamlab bitta azon va ikkita iqomat bilan oʻqiydi"
+      },
+      {
+        "letter": "D",
+        "text": "Asr bilan shomni jamlab ikkita azon va ikkita iqomat bilan oʻqiydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 52,
+    "question": "Arafot kuni Arafotda boʻlgan kishi peshin va asrni jamlab oʻqish uchun nima shart qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Jamoat va Ehrom shart qilinadi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat Ehrom"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat jamoat"
+      },
+      {
+        "letter": "D",
+        "text": "Hech  qanday shart yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 53,
+    "question": "Arafot kuni Hoji peshin va asrni jamlashdagi ikki shartdan birini topolmasa qanday hukm joriy boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Asr namozi peshin vaqtida oʻqilgani uchun joiz boʻlmaydi va u asrni qaytadan oʻqiydi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz boʻladi"
+      },
+      {
+        "letter": "C",
+        "text": "peshin va asrni qaytadan oʻqiydi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa boʻlmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 54,
+    "question": "Arafotda gʻusl qilish qanday amal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Farz"
+      },
+      {
+        "letter": "B",
+        "text": "Sunnat"
+      },
+      {
+        "letter": "C",
+        "text": "Vojib"
+      },
+      {
+        "letter": "D",
+        "text": "Makruh"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 55,
+    "question": "Hojilar Arafotda peshin va asrni oʻqigandan soʻng nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sunnat gʻuslni qiladi va mavqifga boradi"
+      },
+      {
+        "letter": "B",
+        "text": "Muzdalifaga boradi"
+      },
+      {
+        "letter": "C",
+        "text": "Jamarotga boradi"
+      },
+      {
+        "letter": "D",
+        "text": "Say qiladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 56,
+    "question": "Arafotda qancha vaqt turish kifoya?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Arafot kunining zavolidan boshlab, hayit kunining tongigacha maʼlum vaqt tursa kifoya"
+      },
+      {
+        "letter": "B",
+        "text": "Bir namoz vaqtu"
+      },
+      {
+        "letter": "C",
+        "text": "Butun kun"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kechasi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 57,
+    "question": "Arafotda turish vaqti qachondan boshlanib qachon tugaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Arafot (9-zul-hijja) kunining zavolidan hayit (10-zul-hijja) kunining tongigacha"
+      },
+      {
+        "letter": "B",
+        "text": "Zul-hijjaning 10-kuni boshlanib 11-kuni tugaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Zul-hijjaning 8-kuni boshlanib 11-kuni tugaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Zul-hijjaning 7-kuni boshlanib 10-kuni tugaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 58,
+    "question": "Arafotda turish uchun belgilangan vaqt oraligʻida qancha vaqt mavqifda turish kifoya?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir lahza turish"
+      },
+      {
+        "letter": "B",
+        "text": "Butun kun"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat kechasi"
+      },
+      {
+        "letter": "D",
+        "text": "bir namoz vaqti"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 59,
+    "question": "Arafot kuni quyosh botgandan soʻng Hoji qayerga boradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Muzdalifaga boradi"
+      },
+      {
+        "letter": "B",
+        "text": "Minoga"
+      },
+      {
+        "letter": "C",
+        "text": "Makkaga"
+      },
+      {
+        "letter": "D",
+        "text": "Jamarotga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 60,
+    "question": "Muzdalifaning qaysi qismi mavqif hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Muzdalifaning Vodiy Muhassar qismidan boshqa hamma yeri mavqif hisoblanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat Vodiy Muhassar"
+      },
+      {
+        "letter": "C",
+        "text": "Arafot"
+      },
+      {
+        "letter": "D",
+        "text": "Mino"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 61,
+    "question": "Muzdalifada shom va xufton namozi qaysi vaqtda oʻqiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Shom va xufton namozlari jamlab xufton vaqtda oʻqiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Alohida oʻqiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Jamlab shom vaqtida oʻqiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 62,
+    "question": "Muzdalifada shom va xuftonning azon va iqomasi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bitta azon va bitta iqoma bilan oʻqiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Bitta azon va ikkita iqoma"
+      },
+      {
+        "letter": "C",
+        "text": "Bitta azon va bitta iqoma"
+      },
+      {
+        "letter": "D",
+        "text": "Ikkita azon va ikkita iqoma"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 63,
+    "question": "Agar Hoji Arafotda yoki yoʻlda Shomni oʻqisa soʻng Muzdalifaga kelsa, uning namozi nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Shom namozi durust boʻlmaydi. Tong otmasdan turib oʻqib olishi lozim boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh boʻladi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa boʻlmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Joiz boʻladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 64,
+    "question": "Hoji Muzdalifada shom va xuftonni oʻqigandan soʻng amallar ketma-ketligi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bomdodni tong qorongʻusida oʻqiydi. Muzdalifada vuquf qiladi va duo qiladi. Tong erishganda Minoga keladi va Aqaba jamrasini yetti marta chertib otadi va har birida takbir aytadi"
+      },
+      {
+        "letter": "B",
+        "text": "Bomdodni oʻqiydi, Qurbonlik qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Tavof qiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Say qiladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 65,
+    "question": "Hoji Aqaba jamrasini otayotganda qachon talbiyani toʻxtatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Birinchi toshni otgandan soʻng talbiyani toʻxtatadi va ifrod haji qiluvchi istasa jonlik soʻyadi"
+      },
+      {
+        "letter": "B",
+        "text": "Hamma toshlarni otgandan keyin"
+      },
+      {
+        "letter": "C",
+        "text": "Arafotda"
+      },
+      {
+        "letter": "D",
+        "text": "Muzdalifada"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 66,
+    "question": "Hoji birinchi toshni otgandan soʻng qiladigan amallar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Avvalo, ifrod haji qiluvchi kishi istasa jonlik soʻyadi. Soʻng sochni qisqartiradi. Erkaklar uchun sochni toʻliq oldirish afzal va hojiga ayollardan boshqa narsalar halol boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "2 rakat namoz"
+      },
+      {
+        "letter": "C",
+        "text": "Tavof"
+      },
+      {
+        "letter": "D",
+        "text": "Say"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 67,
+    "question": "Ziyorat tavofi qachon va qanday holatda qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Soʻyish kunlarining birida ziyorat tavofi 7 marta raml va avval say qilgan boʻlsa say qilmasdan qilinadi"
+      },
+      {
+        "letter": "B",
+        "text": "Soʻyish kunlarining avvalgi vaqtida"
+      },
+      {
+        "letter": "C",
+        "text": "Hayit kunining tongidan"
+      },
+      {
+        "letter": "D",
+        "text": "Muzdalifada"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 68,
+    "question": "Ziyorat tavofining avvalgi vaqti qachon?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ziyorat tavofining avvalgi vaqti soʻyish kunining tongidan boshlanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Arafot kuni"
+      },
+      {
+        "letter": "C",
+        "text": "Zul-hijjaning sakkizinchi kuni"
+      },
+      {
+        "letter": "D",
+        "text": "Zul-hijjaning oʻninchi kuni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 69,
+    "question": "Ziyorat tavofining afzal vaqti qachon?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hayit kuni"
+      },
+      {
+        "letter": "B",
+        "text": "Arafot kuni"
+      },
+      {
+        "letter": "C",
+        "text": "Mina da"
+      },
+      {
+        "letter": "D",
+        "text": "Muzdalifada"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 70,
+    "question": "Hojiga ayol qachon halol boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ziyorat tavofini qilishi bilan ayoli unga halol boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Soʻyish bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Tosh otish bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Say bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 71,
+    "question": "Tavofi ifozani soʻyish kunlaridan keyinga qoldirsa nima hukm joriy boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Makruh tahrimiy boʻladi va qon vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Toʻgʻri javob yoʻq"
+      },
+      {
+        "letter": "D",
+        "text": "Sunnat"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 72,
+    "question": "Hoji hayitning ikkinchi kuni toshni qanday otadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zavoldan keyin uch joyda, masjidul xayfga yaqin turganidan boshlab, soʻng undan keyingisi jamarotul vustoda va aqabada 7 tadan toshni har biriga takbir aytib otadi va duo qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Tongdan kechgacha otadi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat kechasi otadi"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 73,
+    "question": "Hoji hayitning uchinchi kuni qanday tosh otadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xuddi ikkinchi kundagidek qiladi, agar turib qolsa toʻrtinchi kuni ham ikkinchi kunnikidek qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat bir marta"
+      },
+      {
+        "letter": "C",
+        "text": "1-kun kabi otadi"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 74,
+    "question": "Hoji nima qilishi bilan toʻrtinchi hayit kunining vojib tosh otishi undan soqit boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hayitning toʻrtinchi kuni tongidan oldin joʻnab ketishi"
+      },
+      {
+        "letter": "B",
+        "text": "Toʻgʻri javob yoʻq"
+      },
+      {
+        "letter": "C",
+        "text": "Tavof qilishi"
+      },
+      {
+        "letter": "D",
+        "text": "Say qilishi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 75,
+    "question": "Hoji Minodan Makkaga qarab yoʻrsa qaerga tushadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Muhassabga tushadi"
+      },
+      {
+        "letter": "B",
+        "text": "Muzdalifaga"
+      },
+      {
+        "letter": "C",
+        "text": "Arafotga"
+      },
+      {
+        "letter": "D",
+        "text": "Jamarotga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 76,
+    "question": "Hoji toshlarni otib Makkaga tushganda amallar ketma-ketligi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "7 marta aylanib, vidolashuv tavofini qiladi va unda raml hamda say boʻlmaydi, soʻng zam-zam ichadi, ostonani oʻpadi va yuzini multazamga qoʻyadi. Keyin kabapoʻshga osiladi, ijtihod va hasrat ila duo qiladi keyin esa istigʻforni koʻpaytirib yigʻlaydi soʻngra masjiddan chiqqunicha orqasi bilan yurib chiqib ketadi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat vidolashuv tavofi"
+      },
+      {
+        "letter": "C",
+        "text": "faqat Namoz oʻqiydi"
+      },
+      {
+        "letter": "D",
+        "text": "Qurbonlik"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 77,
+    "question": "Qaysi tavofda raml qilinmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ziyorat tavofida va vidolashuv tavofida"
+      },
+      {
+        "letter": "B",
+        "text": "Tavofi qudumda"
+      },
+      {
+        "letter": "C",
+        "text": "Umra tavofida"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 78,
+    "question": "Ayol kishi bilan erkak kishining haji orasidagi farq qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayolning haji xuddi erkakning haji kabi, faqat ayol boshini ochmaydi va yuzini ochadi. Ovozini chiqarib talbiya aytmaydi, ikki yashil ustun orasida tezlashib yurmaydi, tikilgan narsa kiyaveradi, sochni oldirmaydi, balki qisqartiradi, tiqilinchda Hajarul asvadga yaqinlashmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Talbiyani baland aytmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Ayol sochini oldirmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech farq yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 79,
+    "question": "Hajda ayol kishining hayz koʻrishi ayolni nimalardan man qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tavofdan boshqa narsalarni man qilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Hamma amalni"
+      },
+      {
+        "letter": "C",
+        "text": "Ehromdan chiqishni"
+      },
+      {
+        "letter": "D",
+        "text": "Namozni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 80,
+    "question": "Arafotda turishdan qolgan shaxs hajini qanday yakunlaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hajni boy bergan kishi tavof va say qilib, Ehromdan chiqadi hamda kelgusi yil qazosini bajaradi"
+      },
+      {
+        "letter": "B",
+        "text": "Qurbonlik qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat say"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 81,
+    "question": "Qiron soʻzi lugʻatda qanday maʼnoni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yaqinlik va qoʻshilish"
+      },
+      {
+        "letter": "B",
+        "text": "otish"
+      },
+      {
+        "letter": "C",
+        "text": "qasd qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Haj qilish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 82,
+    "question": "Hajning qaysi turi mutlaq afzal hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "qiron haji"
+      },
+      {
+        "letter": "B",
+        "text": "Ifrod haji"
+      },
+      {
+        "letter": "C",
+        "text": "Tamattuʼ haji"
+      },
+      {
+        "letter": "D",
+        "text": "Umra"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 83,
+    "question": "Qiron soʻzi sharʼiy istilohda qanday maʼnoni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qiron haji bir miyqotdan haj va umraga birdan Ehromga kirishdir"
+      },
+      {
+        "letter": "B",
+        "text": "Umra uchun alohida haj uchun alohida ehromga kirish"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat haj uchun ehromga kirish"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat umra uchun ehromga kirish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 84,
+    "question": "Qiron haji qilmoqchi boʻlgan kishi nima deb niyat qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "“اللّهم إنّي أريد الحجّ  والعمرة فيسّره لي و تقبّله منّي  ” deb niyat qilib talbiya aytadi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat haj uchun niyat qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat umra uchun niyat qiladi"
+      },
+      {
+        "letter": "D",
+        "text": "toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 85,
+    "question": "Qaysi tavofda ramal qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tavofi qudumda va qiron haji qiluvchining umra uchun qilgan tavofida"
+      },
+      {
+        "letter": "B",
+        "text": "Ziyorat tavofida"
+      },
+      {
+        "letter": "C",
+        "text": "Vidolashuv tavofida"
+      },
+      {
+        "letter": "D",
+        "text": "Nafl tavofida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 86,
+    "question": "Qiron haji qiluvchi kishi umra uchun avvalgi uchtasida raml qilib tavof qilgandan soʻng nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Safo va Marva oʻrtasida say qiladi, soʻngra ifrod haji qiluvchi kabi haj qiladi va hayit kuni tosh otgandan soʻng qiron uchun jonlik soʻyadi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat say qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "toʻgʻri javob yoʻq"
+      },
+      {
+        "letter": "D",
+        "text": "Qurbonlik qilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 87,
+    "question": "Qiron haji qiluvchi kishi jonlik soʻyishdan ojiz boʻlib qolsa hajni qanday davom ettiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oxiri Arafot kuni boʻlish sharti ila uch kun ketma-ket roʻza tutadi va hajdan keyin xohlagan joyida 7 kun roʻza tutadi"
+      },
+      {
+        "letter": "B",
+        "text": "Qurbonlik qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa qilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Namoz oʻqiydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 88,
+    "question": "Qiron haji qiluvchi kishiga oxiri Arafot kuni boʻlish sharti ila uch kunlik roʻzani tutolmay oʻtkazib yuborsa nima hukm sobit boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Jonlik soʻyish vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Roʻza kifoya"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "D",
+        "text": "Qazo tutadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 89,
+    "question": "Tamattuʼ haji qaysi hajdan afzal hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ifrod hajidan afzal hisoblanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Qiron"
+      },
+      {
+        "letter": "C",
+        "text": "Umra"
+      },
+      {
+        "letter": "D",
+        "text": "hech qaysinisidan afzal emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 90,
+    "question": "Tamattuʼ haji nimalardan iborat?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Haj oylarida miyqotdan Ehrom bogʻlash. Tavof hamda say qilib sochni oldirish yoki qisqartirishdan iborat"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat umra"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat haj"
+      },
+      {
+        "letter": "D",
+        "text": "Tavof va Say"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 91,
+    "question": "Tamattuʼ haj qiluvchi kishi qachon talbiya aytishini toʻxtatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Umra tavofining avvalida toʻxtatadi"
+      },
+      {
+        "letter": "B",
+        "text": "Arafotda"
+      },
+      {
+        "letter": "C",
+        "text": "Mina da"
+      },
+      {
+        "letter": "D",
+        "text": "Muzdalifada"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 92,
+    "question": "Tamattuʼ haj qiluvchi kishi qachon hajga Ehrom bogʻlashligi yaxshi va qachon afzal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tarviya kuni bogʻlashligi yaxshi, undan oldin bogʻlashligi afzal"
+      },
+      {
+        "letter": "B",
+        "text": "Arafot kuni"
+      },
+      {
+        "letter": "C",
+        "text": "Zul-hijjaning sakkizinchi kuni"
+      },
+      {
+        "letter": "D",
+        "text": "Zul-hijjaning oʻninchi kuni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 93,
+    "question": "Qaysi haj turida qurbonlik qilish vojib?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qiron va tamattuʼ hajida"
+      },
+      {
+        "letter": "B",
+        "text": "Ifrodda"
+      },
+      {
+        "letter": "C",
+        "text": "faqat Tamattu"
+      },
+      {
+        "letter": "D",
+        "text": "faqat Qironda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 94,
+    "question": "Tamattuʼ haj qiluvchi kishi qurbonlik qilishdan ojiz boʻlsa nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oxiri Arafot kuni boʻlish sharti ila uch kun ketma-ket roʻza tutadi va hajdan keyin qayerda istasa oʻsha yerda 7 kun roʻza tutadi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa qilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Jonlik soʻyadi"
+      },
+      {
+        "letter": "D",
+        "text": "Namoz oʻqiydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 95,
+    "question": "Tamattuʼ haj qiluvchi kishi qurbonlik qilishdan ojiz boʻlib, hajda tutilishi vojib boʻlgan roʻzani tutolmay oʻtkazib yuborsa nima hukm sobit boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qurbonlik qilish vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Roʻza kifoya"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa qilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Qazo tutadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 96,
+    "question": "Tamattuʼ haj qiluvchi kishi qachon umrani ado etsada hajga Ehrom bogʻlaguncha Ehromdan chiqmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hoji oʻzi bilan hadiy (haj yoki umraga chiqqan odam oʻzi bilan birga qurbonlik qilish uchun olib chiqqan qoʻy, echki, mol yoki tuya kabi hayvonlar)ni olib chiqqan boʻlsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat umra qilganda"
+      },
+      {
+        "letter": "C",
+        "text": "Hadiy olib chiqmagan boʻlsa"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 97,
+    "question": "Makkaliklar ga qaysi hajlar joiz boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ifrod haji"
+      },
+      {
+        "letter": "B",
+        "text": "Qiron"
+      },
+      {
+        "letter": "C",
+        "text": "Tamattu"
+      },
+      {
+        "letter": "D",
+        "text": "toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 98,
+    "question": "Toʻliq bir aʼzosiga xushboʻy yoki moy surtsa, tikilgan narsa kiysa, boshining toʻrtdan biridagi sochni yoki toʻliq bir aʼzosidagi tukini olsa, bir qoʻli yoki oyogʻidagi tirnogʻini yoki hammasini bir majlisda olsa hukmi nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "jonliq(qoʻy) vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz boʻladi"
+      },
+      {
+        "letter": "C",
+        "text": "Makruh"
+      },
+      {
+        "letter": "D",
+        "text": "toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 99,
+    "question": "Betahorat holda farz tavofini qilsa yoki farzdan boshqa tavoflarni junub holda qilsa, bir amalni boshqasidan oldin oʻtkazib yuborsa jonlik (qoʻy) soʻyish vojib boʻladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xa, vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Yoʻq hech narsa Vojib boʻlmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza vojib boʻladi"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa Vojib boʻladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 100,
+    "question": "Ehromdagi shaxs imomdan oldin ifoza tavofini qilib qoʻysa nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qoʻy soʻyadi"
+      },
+      {
+        "letter": "B",
+        "text": "Sadaqa vojib boʻladi"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza tutishi vojib boʻladi"
+      },
+      {
+        "letter": "D",
+        "text": "Qazosini ado qiladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 101,
+    "question": "Ehromdagi shaxs vojib amalni yoki uning koʻp qismini tark qilsa nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa boʻlmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻy soʻyish vojib boʻladi"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza tutish kerak"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 102,
+    "question": "Ehromdagi shaxs bir amalni boshqasidan oldinga oʻtkazib yuborsa nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa boʻlmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻy soʻyish vojib"
+      },
+      {
+        "letter": "C",
+        "text": "Sadaqa berish kifoya"
+      },
+      {
+        "letter": "D",
+        "text": "Roʻza tutish"
+      }
+    ],
+    "correct": "B",
+    "needs_review": false
+  },
+  {
+    "number": 103,
+    "question": "Ehromdagi shaxs farz tavofni soʻyish kunlaridan kechga sursa yoki uning ozini tark qilib qoʻysa nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qoʻy soʻyish vojib"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa boʻlmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza tutadi"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa berish vojib"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 104,
+    "question": "Ehromdagi shaxs farz tavofining koʻpini tark qilib qoʻysa nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tavofni ado qilgunicha Ehromda qoladi"
+      },
+      {
+        "letter": "B",
+        "text": "Darhol Ehromdan chiqadi"
+      },
+      {
+        "letter": "C",
+        "text": "Qoʻy soʻyish kifoya"
+      },
+      {
+        "letter": "D",
+        "text": "Roʻza tutadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 105,
+    "question": "Ehromdagi shaxs farz tavofini junublik holida qilsa nima hukm sobit boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tuya soʻyish vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "C",
+        "text": "Sadaqa"
+      },
+      {
+        "letter": "D",
+        "text": "Roʻza"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 106,
+    "question": "Ehromdagi shaxs bajarishi vojib boʻladigan ishlarni ozini qilsa, nima hukm boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sadaqa (ikki kilogramm bugʻdoy) berish vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻy soʻyish"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Tuya soʻyish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 107,
+    "question": "Ehromdagi shaxs bir kundan oz muddat tikilgan kiyimni kiysa, boshining ¼ ning kaminini oldirsa va bir aʼzoning kamiga xushboʻylik surtsa, nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sadaqa (ikki kilogramm bugʻdoy) berish vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻy soʻyish"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 108,
+    "question": "Ehromdagi shaxs farz boʻlmagan tavoflarni betahorat holda qilsa, nima hukm sobit boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sadaqa (ikki kilogramm bugʻdoy) berish vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻy soʻyish"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 109,
+    "question": "Ehromdagi shaxs vojib amalning kaminini tark qilsa, nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sadaqa (ikki kilogramm bugʻdoy) berish vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻy soʻyish"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 110,
+    "question": "Ehromdagi shaxs boshqa kishining sochini olsa, nima hukm sobit boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sadaqa (ikki kilogramm bugʻdoy) berish vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻy soʻyish"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 111,
+    "question": "Agar bir aʼzosiga xushboʻy surtsa yoki uzr ila sochini oldirsa, nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Haramda bitta qoʻy soʻyadi yoki olti miskinga uch “so’” taom sadaqa qiladi yoki uch kun roʻza tutadi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tuya soʻyadi"
+      },
+      {
+        "letter": "D",
+        "text": "faqat roʻza tutadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 112,
+    "question": "Arafotda turishdan oldin jinsiy yaqinlik qilib qoʻysa nima hukm sobit boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hajini buzadi"
+      },
+      {
+        "letter": "B",
+        "text": "qoʻy soʻyadi"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 113,
+    "question": "Arafotda turishdan oldin jinsiy yaqinlik qilib hajni buzib qoʻysa qanday yoʻl tutadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Haj qilishda davom etadi, jonlik soʻyadi, kelasi yil qazo qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Darhol qaytadi"
+      },
+      {
+        "letter": "C",
+        "text": "Qoʻy soʻyadi"
+      },
+      {
+        "letter": "D",
+        "text": "Roʻza tutadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 114,
+    "question": "Arafotda turishdan oldin jinsiy yaqinlik qilib hajni buzsa er va xotin qazoni qanday bajaradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Er va xotin alohida boʻlishlari shart emas"
+      },
+      {
+        "letter": "B",
+        "text": "Toʻgʻri javob yoʻq"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat er bajaradi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat xotin bajaradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 115,
+    "question": "Hoji Arafotda turishdan keyin ayoliga yaqinlik qilsa, nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Jinoyat qilgani uchun tuya yoki qoramol soʻyadi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza tutadi"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa qiladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 116,
+    "question": "Soch oldirishdan keyin (tavofdan oldin) ayoliga yaqinlik qilsa nima sobit boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qoʻy vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Tuya"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 117,
+    "question": "Ehromdagi kishi bir ov hayvonini oʻldirsa yoki unga dalolat qilsa nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oʻldirgan narsaning qiymati vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 118,
+    "question": "Ehromdagi kishi ov hayvonlaridan oʻldirilgan narsaning qiymati qanday belgilanaladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikki adolatli kishi oʻldirilgan joyida yoki oʻldirilgan joyga yaqin joyda oʻldirilgan narsaning qiymatini belgilaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat bir kishi belgilaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Oʻzi belgilaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 119,
+    "question": "Ehromdagi kishi ov hayvonlaridan oʻldirilgan narsaning qiymati belgilangandan keyin nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Belgilangan miqdorga teng keladigan hadiy (qurbonlik uchun olingan qoʻy, echki, mol yoki tuya hayvonlar) xarid qilib Makkada soʻyadi yoki fitr sadaqasi kabi taom sotib olib sadaqa qiladi yoki bir kun roʻza tutadi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa qilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza tutadi"
+      },
+      {
+        "letter": "D",
+        "text": "faqat sadaqa qiladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 120,
+    "question": "Ehromdagi shaxs ov hayvonlaridan oʻldirilgan narsaning qiymatiga teng qiymatini fitr sadaqasi kabi taom sotib olib sadaqa qilganda, fitr sadaqasining miqdoridan kam miqdordagi narsa qolib ketsa nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sadaqa qiladi yoki bir kun roʻza tutadi"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻy soʻyadi"
+      },
+      {
+        "letter": "C",
+        "text": "3 kun roʻza tutadi"
+      },
+      {
+        "letter": "D",
+        "text": "tuya soʻyadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 121,
+    "question": "Agar Ehromdagi shaxs ov hayvoniga nuqson yetkazsa, qanday jazo lozim boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yetkazgan nuqsoni qiymaticha jazo oʻtashi vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "qoʻy soʻyadi"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 122,
+    "question": "Agar Ehromdagi shaxs ov hayvoniga zarar yetkazib (oʻzini ximoya qilolmaydigan) qilib qoʻysa yoki parrandaning tuxumini sindirsa, qanday jazo boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har ikkisida ham toʻliq qiymati miqdorida jazo oʻtaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat sadaqa"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 123,
+    "question": "Halol (Ehromda boʻlmagan) shaxs Haramning ov hayvonini soʻysa yoki sogʻsa qanday jazo vojib boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ehromdagi kishiga vojib boʻlgan narsa vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 124,
+    "question": "Haramning oʻt-oʻlanlari va daraxtini kesganligi uchun uning qiymati kimga vojib boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ehromdagi va Ehromsiz kishiga ham vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat Ehromdagiga"
+      },
+      {
+        "letter": "C",
+        "text": "Hech kimga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat Makkalikga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 125,
+    "question": "Qanday oʻsimliklarni kesgan kishiga hech narsa vojib boʻlmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kesuvchining mulkidagi oʻsimliklar. Kimdir tomonidan oʻstirilgan yoki qurib qolgan oʻsimliklarni"
+      },
+      {
+        "letter": "B",
+        "text": "Haramdagі barcha oʻsimliklar"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat daraxtlar"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qanday"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 126,
+    "question": "Haramning oʻsimligiga nimalar qilish joiz emas?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hayvon boqilmaydi va izxirdan boshqasi kesilmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Hamma narsa joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat kesish joiz"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat yigʻish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 127,
+    "question": "Ehromdagi kishi oʻzidagi bitni yoki chigirtkani oʻldirsa, nima vojib boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Oz boʻlsa ham sadaqa vojib boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "hech narsa"
+      },
+      {
+        "letter": "C",
+        "text": "Qoʻy soʻyish"
+      },
+      {
+        "letter": "D",
+        "text": "Roʻza tutish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 128,
+    "question": "Oʻldiruvchisiga hech narsani vojib qilmaydigan hayvonlar qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ola qargʻa, kalxat, chayon, ilon, sichqon va qopagʻon it"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat qoʻy va echki"
+      },
+      {
+        "letter": "C",
+        "text": "Hamma hayvonlar"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat qushlar"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 129,
+    "question": "Hoji qaysi hayvonlarni oʻldirib qoʻysa, jazo vojib boʻlmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Chivin, burga, kana, toshbaqani va hujum qiluvchi yirtqichlarni oʻldirsa"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat qoʻy"
+      },
+      {
+        "letter": "C",
+        "text": "Hech qaysi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat it"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 130,
+    "question": "Ehromdagi kishi uy hayvonlarini soʻyib qoʻysa qanday jazo lozim boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qanday, negaki uy hayvonlarini soʻyish joiz"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻy soʻyish"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 131,
+    "question": "Ehromdagi kishiga qachon ov hayvonining goʻshtidan yeyishi joiz boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ehromsiz kishi Ehromdagining dalolati va amrisiz ovlagan hamda soʻygan hayvonni yeyish joiz boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech qachon"
+      },
+      {
+        "letter": "C",
+        "text": "Oʻzi ovlasa"
+      },
+      {
+        "letter": "D",
+        "text": "Dalolat qilsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 132,
+    "question": "Haramga ov hayvoni bilan kirgan kishi nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ov hayvonini qoʻyib yuboradi"
+      },
+      {
+        "letter": "B",
+        "text": "Soʻyadi"
+      },
+      {
+        "letter": "C",
+        "text": "boshqaga dalolat qiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 133,
+    "question": "Ehromda boʻlmagan kishi oʻz ovlagan hayvonni Haramga olib kirib uni sotgan boʻlsa va ov hayvon xaridorning qoʻlida turganda qanday hukm joriy boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Savdo buziladi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Qoʻy soʻyish"
+      },
+      {
+        "letter": "D",
+        "text": "Roʻza"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 134,
+    "question": "Ehromda boʻlmagan kishi oʻzi ovlagan hayvonni Haramga olib kirib uni sotgan boʻlsa va  haridor ov hayvonni soʻyib qoʻygan boʻlsa, sotgan odamga qanday hukm sobit  boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ehromdagi odam ovni savdo qilgan kabi jazo oʻtaydi (qiymatini toʻlaydi)"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "C",
+        "text": "Savdo joiz"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat sadaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 135,
+    "question": "Kishi Ehromga kirishda oʻzi bilan birga boʻlgan ov hayvonini olib kirsa, nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qanday jazo lozim emas"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻy soʻyish"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 136,
+    "question": "Qachon ov hayvonini qoʻyib yuborgan odam ov hayvonini toʻlab beradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Agar egasi uni Ehromga kirishdan oldin ovlagan boʻlsa"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim"
+      },
+      {
+        "letter": "C",
+        "text": "Toʻgʻri javob yoʻq"
+      },
+      {
+        "letter": "D",
+        "text": "Arafotga chiqishdan oldin ovlangan boʻlsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 137,
+    "question": "Agar Ehromdagi kishi boshqa bir Ehromdagi kishining ovini oʻldirib qoʻysa, nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har ikkisi ham jazo (ov hayvonining qiymatini) oʻtaydi va ovlagan kishi ov hayvonining qiymatini oʻldirgandan toʻlatib oladi"
+      },
+      {
+        "letter": "B",
+        "text": "Qoʻy soʻyadi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "D",
+        "text": "Roʻza tutadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 138,
+    "question": "Ifrod haj qiluvchi uchun bir jonlikni vojib qiladigan jinoyatlarda boshqa haj uchun nechta jonlikni vojib qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "qiron haj qiluvchi uchun ikkita jonlikni vojib qiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Bitta"
+      },
+      {
+        "letter": "C",
+        "text": "Uchta"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻrtta"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 139,
+    "question": "Qiron haj qiluvchi kishi miyqotdan haj va umraga Ehrom bog‘lamay oʻtsa, nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bitta jazo oʻtaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkita jazo oʻtaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "D",
+        "text": "Roʻza tutadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 140,
+    "question": "Bir ovni ikki Ehromli shaxs oʻldirib qoʻysa, jazo qanday boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Jazo ikki barobar boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "3 barobar"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat sadaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 141,
+    "question": "Agar Haramning ovini ikki halol (Ehromda boʻlmagan) shaxs qatl qilsa, jazo qanday boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mahal eʼtibordan jazo bitta boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki barobar"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "D",
+        "text": "Roʻza"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 142,
+    "question": "Ehromdagi shaxs ovni sotib olsa yoki sotsa savdo nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har ikki holatda ham savdo botil boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat sotish joiz"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat sotib olish joiz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 143,
+    "question": "Agar Ehromdagi shaxs ovni soʻysa, ov goʻshtining hukmi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "harom boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Halol"
+      },
+      {
+        "letter": "D",
+        "text": "toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 144,
+    "question": "Agar Ehromli kishi oʻzi soʻygan hayvonning goʻshtini yesa, jazo qanday boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yeganining qiymatini toʻlab beradi. Lekin, boshqa birov soʻyganini yesa toʻlab bermaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 145,
+    "question": "Haramdan chiqarilgan kiyik tugʻsa va oʻzi ham, bolasi ham oʻlib qolsa, chiqaruvchi kishi qanday jazo oʻtaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkisini ham toʻlovini beradi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat bitta"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "D",
+        "text": "Roʻza tutadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 146,
+    "question": "Haramdan chiqarilgandan keyin kiyik tugʻsa, chiqaruvchi kishi qanday jazo oʻtaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Onasining jazosini ado qilgandan keyin bolasini toʻlab bermaydi, chunki bolasi Haram hayvoni hisoblanmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Ikkisini ham toʻlab beradi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat bolasini toʻlab beradi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa qilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 147,
+    "question": "Agar Ehromdagi shaxs dushman yoki bemorlik tufayli Ehsor  boʻlsa soʻyish kunini tayin qilgan boʻlsa va ifrodni niyat qilgan boʻlsa nechta jonlik yuboradi va qironni niyat qilgan boʻlsa nechta yuboradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ifrodni niyat qilgan bitta yuboradi, qironni niyat qilgan ikkita yuboradi"
+      },
+      {
+        "letter": "B",
+        "text": "5 ta"
+      },
+      {
+        "letter": "C",
+        "text": "4 ta"
+      },
+      {
+        "letter": "D",
+        "text": "3 ta"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 148,
+    "question": "Ehsor boʻlgan odam jonlikni Haramdan tashqarida soʻyish joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Haramdan tashqarida soʻyish joiz boʻlmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat Mina da"
+      },
+      {
+        "letter": "D",
+        "text": "Arafotda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 149,
+    "question": "Ehsor boʻlgan odam qachon Ehromdan chiqadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zimmasidagi jonlikni soʻyilishi bilan Ehromdan chiqadi"
+      },
+      {
+        "letter": "B",
+        "text": "Arafotdan keyin"
+      },
+      {
+        "letter": "C",
+        "text": "Mina dan keyin"
+      },
+      {
+        "letter": "D",
+        "text": "Tavofdan keyin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 150,
+    "question": "Ehsor boʻlgan kishi hajdan halol boʻlsa, zimmasiga nima lozim boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir haj va bir umra"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat haj"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat umra"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 151,
+    "question": "Ehsor boʻlgan kishi umradan halol boʻlsa, zimmasiga nima lozim boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir umra lozim boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Haj va umra"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "D",
+        "text": "Roʻza"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 152,
+    "question": "Ehsor boʻlgan kishi qiron hajidan halol boʻlsa, (hadiy yuborilgandan soʻng Ehromdan chiqsa) zimmasiga nima lozim boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir haj va ikki umra lozim boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat haj"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat umra"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 153,
+    "question": "Ehsor boʻlgan kishiga qachon hajga borishi shart boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hayvonni yuborgandan keyin Ehsor kishining toʻsilishi ketib hadiyga va hajga borishga imkoni tugʻilsa"
+      },
+      {
+        "letter": "B",
+        "text": "qachon xohlasa"
+      },
+      {
+        "letter": "C",
+        "text": "Hech qachon"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat hadiyga borishga imkoni tugʻilsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 154,
+    "question": "Ehsor boʻlgan kishi toʻsilishi ketib hadiy va hajga borish imkoni boʻlmasa, nima qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "yuborgan jonligi soʻyilgandan keyin Ehromdan chiqishi joiz boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Kutadi"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza tutadi"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa beradi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 155,
+    "question": "Kishi qachon Ehsor hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hajning ikki ruknidan man qilinsa Ehsor hisoblanadi, bittasidan man qilinsa Ehsor emas"
+      },
+      {
+        "letter": "B",
+        "text": "Har qanday holatda"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat bir rukndan"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qachon"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 156,
+    "question": "Kishi oʻzi ojiz boʻlgani uchun boshqaga haj qildirsa, haji joiz boʻladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Agar buyuruvchining ojizligi oʻlimigacha davom etsa va faqat buyuruvchining nomidan niyat qilingan boʻlsa joiz boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Joiz emas"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat umra"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 157,
+    "question": "Haji badalda Ehsor sababli vojib boʻlgan jonlik kimning zimmasiga boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Haji badalga buyurganning zimmasiga boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Haj qiluvchining"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkalasining"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimning"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 158,
+    "question": "Badal hajida qiron haji uchun vojib boʻlgan jonlik kimning zimmasiga boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Haji badal qiluvchining zimmasiga boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Buyuruvchining"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkalasining"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimning"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 159,
+    "question": "Badal hajida sodir boʻlgan jinoyat jonligi kimning zimmasiga boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Haj badal qiluvchining zimmasiga boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Buyuruvchining"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkalasining"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimning"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 160,
+    "question": "Birovning nomidan haj qiluvchi kishi Arafotda turishdan oldin jinsiy yaqinlik qilib qoʻysa nima boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sarf-xarajatlarini toʻlab beradi, chunki bunda haj fosid boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa boʻlmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Roʻza vojib boʻladi"
+      },
+      {
+        "letter": "D",
+        "text": "Sadaqa vojib boʻladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 161,
+    "question": "Birovning nomidan haj qiluvchi kishi yoʻlda oʻlib qolsa, haj qanday davom ettiriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buyuruvchining uyidan, Buyuruvchining qolgan molning uchdan biridan qaytadan haj qilinadi,"
+      },
+      {
+        "letter": "B",
+        "text": "Toʻxtatiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Haj badal qiluvchining oʻlgan joyidan"
+      },
+      {
+        "letter": "D",
+        "text": "Toʻgʻri javob yoʻq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 162,
+    "question": "Hadiy uchun qanday hayvon joiz boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qurbonlikka joiz boʻladigan hayvon hadiy uchun xam joiz boʻladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat qoʻy"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat tuya"
+      },
+      {
+        "letter": "D",
+        "text": "faqat tovuq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 163,
+    "question": "Hadiyning egasi qaysi hadiyning goʻshtidan yeyish mumkin boʻladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nafl hadiyning goʻshtini hamda tamattuʼ va qiron hadiysining goʻshtini yeyish joiz"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat tamattu"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qiron"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qaysi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 164,
+    "question": "Qaysi hadiylardan yeyishlik soʻyish kunlariga xos?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tamattuʼ va qirondan yeyish, ikkisidan boshqasi soʻyish kunlariga xos emas"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat qiron"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat nafl"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat tamattu"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 165,
+    "question": "Hadiylarning qaysisi Haramda soʻyiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Barcha hadiylar"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat nafl"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qiron"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat Tamattu"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 166,
+    "question": "Hadiyga taalluqli boʻlgan holatlar qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hadiyning jabduqlari va arqoni sadaqa qilinadi, qassobning haqqi hadiydan berilmaydi va hadiyni zarurat boʻlmasa minilmaydi va soʻyilganda halokatga uchragan yoki qattiq mayib boʻlgan vojib hadiy oʻrniga boshqasi badal qilinadi va mayib boʻlgani oʻziga qoladi"
+      },
+      {
+        "letter": "B",
+        "text": "Hamma joiz"
+      },
+      {
+        "letter": "C",
+        "text": "Hech qanday cheklov yoʻq"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat minish joiz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 167,
+    "question": "Qachon kishilarga Arafotda vuquf qilganligi borasidagi guvohlik qabul qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Vaqtidan avval (Arafotda turganlarida baʼzi kishilar “bugun tarviya kuni, arafa ertaga” deb) guvohlik bersalar qabul qilinadi, vaqtidan keyin (bugun hayit kuni, arafa kecha edi deb) guvohlik bersalar qabul qilinmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Har doim"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat Minoda"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qachon"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  },
+  {
+    "number": 168,
+    "question": "Birov piyoda haj qilishni nazr qilgan boʻlsa, qachongacha piyoda yuradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Farz tavofini qilgunicha"
+      },
+      {
+        "letter": "B",
+        "text": "Arafotda turgunicha"
+      },
+      {
+        "letter": "C",
+        "text": "Minogacha"
+      },
+      {
+        "letter": "D",
+        "text": "Say qilguncha"
+      }
+    ],
+    "correct": "A",
+    "needs_review": false
+  }
+]

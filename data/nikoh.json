@@ -1,0 +1,4082 @@
+[
+  {
+    "number": 1,
+    "question": "“Nikoh” so‘zi lug‘atda qanday ma’noni anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ajralish"
+      },
+      {
+        "letter": "B",
+        "text": "Qo‘shilish, jamlanish, yaqinlashish"
+      },
+      {
+        "letter": "C",
+        "text": "Do‘stlik"
+      },
+      {
+        "letter": "D",
+        "text": "Savdo"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 2,
+    "question": "Nikoh shar’iy istilohda nimani anglatadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat to‘y marosimini"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki inson o‘rtasidagi oddiy kelishuvni"
+      },
+      {
+        "letter": "C",
+        "text": "Ikki tomon o‘rtasida halol yaqinlikni ta’minlovchi bog‘lanishni"
+      },
+      {
+        "letter": "D",
+        "text": "Qarindoshlikni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 3,
+    "question": "Nikoh aqdi nima bilan bog‘lanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Guvoh bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Ijobo va qabul bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat ota-ona roziligi bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Pul bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 4,
+    "question": "Ijobo va qabul qanday lafzlar bilan bo‘lishi kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat hozirgi zamon fe’li bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Buyruq fe’li bilan"
+      },
+      {
+        "letter": "C",
+        "text": "O‘tgan zamon yoki buyruq shaklidagi lafzlar bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat arab tilida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 5,
+    "question": "Nikohlanayotgan ikki tomon boshqa tilda aytib, ma’nosini bilmasa, nikoh bog‘lanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Ba’zida"
+      },
+      {
+        "letter": "C",
+        "text": "Bog‘lanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat guvoh bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 6,
+    "question": "Fors tilidagi “dodi” va “bazirufti” kabi lafzlar bilan nikoh bog‘lanadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat erkak aytsa"
+      },
+      {
+        "letter": "C",
+        "text": "Bog‘lanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat ayol aytsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 7,
+    "question": "Qaysi holatda nikoh aqdi bog‘lanmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Guvohlar bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Ijobo-qabul bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "Guvohlar oldida er-xotin ekanini aytish bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh lafzi ishlatilsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 8,
+    "question": "Qaysi lafzlar bilan nikoh aqdi to‘g‘ri bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat nikoh lafzi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat savdo lafzi"
+      },
+      {
+        "letter": "C",
+        "text": "Nikoh, uylanish va mulk berishni anglatadigan lafzlar"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat arabcha lafzlar"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 9,
+    "question": "Nikoh aqdida ijobo nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Rad etishni"
+      },
+      {
+        "letter": "B",
+        "text": "Taklifni"
+      },
+      {
+        "letter": "C",
+        "text": "Guvohlikni"
+      },
+      {
+        "letter": "D",
+        "text": "To‘y marosimini"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 10,
+    "question": "Qabul nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Taklifni rad etishni"
+      },
+      {
+        "letter": "B",
+        "text": "Taklifni qabul qilishni"
+      },
+      {
+        "letter": "C",
+        "text": "Nikohni bekor qilishni"
+      },
+      {
+        "letter": "D",
+        "text": "Guvohlik berishni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 11,
+    "question": "Nikoh aqdida guvohlar uchun minimal shart qaysi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikki ayol"
+      },
+      {
+        "letter": "B",
+        "text": "Bir erkak, ikki ayol"
+      },
+      {
+        "letter": "C",
+        "text": "Ikki erkak yoki bir erkak va ikki ayol"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat ikki erkak"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 12,
+    "question": "Guvohlar qanday sifatlarga ega bo‘lishi shart?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat musulmon bo‘lishi"
+      },
+      {
+        "letter": "B",
+        "text": "Musulmon, hur va aql-fahmli bo‘lishi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat balog‘atga yetgan bo‘lishi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat erkak bo‘lishi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 13,
+    "question": "Nikohda erkak va ayol guvohlar soni teng bo‘lmasa, qaysi holat to‘g‘ri hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1 erkak + 1 ayol"
+      },
+      {
+        "letter": "B",
+        "text": "2 ayol"
+      },
+      {
+        "letter": "C",
+        "text": "1 erkak + 2 ayol"
+      },
+      {
+        "letter": "D",
+        "text": "3 ayol"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 14,
+    "question": "Ikki nikohlanuvchi bir-birlarining lafzlarini eshitmasa, hukm qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh sahih"
+      },
+      {
+        "letter": "B",
+        "text": "Nikoh shartli"
+      },
+      {
+        "letter": "C",
+        "text": "Nikoh buziladi"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh sahih emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 15,
+    "question": "Ikki fasih guvoh oldida nikoh lafzlari aytilsa, nima yuz beradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh shubhali bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Nikoh sahih bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Nikoh qayta o‘qiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh kechiktiriladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 16,
+    "question": "Agar guvohlar nikoh paytida ularning guvohligi ustida ittifoq qilmasalar, hukm qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh sahih"
+      },
+      {
+        "letter": "B",
+        "text": "Nikoh sahih emas"
+      },
+      {
+        "letter": "C",
+        "text": "Qayta guvoh chaqiriladi"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh vaqtincha to‘xtaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 17,
+    "question": "Zimmiy (musulmon bo‘lmagan) shaxslar o‘zaro nikohida guvohlik qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qabul qilinmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat musulmon bo‘lsa qabul qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Qabul qilinadi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat erkak bo‘lsa qabul qilinadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 18,
+    "question": "Vakil orqali nikohda guvohlar bo‘lishi shartmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat bir guvoh bo‘lsa yetadi"
+      },
+      {
+        "letter": "C",
+        "text": "Shart emas"
+      },
+      {
+        "letter": "D",
+        "text": "Shart"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 19,
+    "question": "Balog‘atga yetgan qiz nikohida kim tomonidan vakillik qilish mumkin?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ota"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat aka"
+      },
+      {
+        "letter": "C",
+        "text": "O‘zi yoki vakil orqali"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat qozilik orqali"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 20,
+    "question": "Nasab sababli nikohi harom qilingan ayollar qaysi qatorda to‘g‘ri berilgan?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xola, qo‘shni, dugona"
+      },
+      {
+        "letter": "B",
+        "text": "Ona, qiz, opa-singil"
+      },
+      {
+        "letter": "C",
+        "text": "Qaynona, kelin, qayni"
+      },
+      {
+        "letter": "D",
+        "text": "Do‘st qizi, qo‘shni qizi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 21,
+    "question": "Nikoh sababidan kimlarga nikoh harom qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat opa-singillarga"
+      },
+      {
+        "letter": "B",
+        "text": "Xotinining onasi va jinsiy yaqinlik qilingan xotinining qizi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat amakining qiziga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat qo‘shniga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 22,
+    "question": "Emikdosh (emizish) sababli nikoh hukmi qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Halol bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Harom bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Farz bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 23,
+    "question": "Qarindoshlik sababidan harom bo‘lganlar emikdosh jihatdan ham qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Halol bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Harom bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Makruh bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Mustahab bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 24,
+    "question": "Erkak zino qilgan ayolning qarindoshlari bilan nikoh qila oladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q, bo‘lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat ruxsat bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Vaqtincha mumkin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 25,
+    "question": "Besh yoshdan kichik qizlarda shahvat holati qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kuchli bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Umuman bo‘lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Ba’zan bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Har doim bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 26,
+    "question": "To‘qqiz yoshdan katta qizlarda shahvat holati qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bo‘lmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Kuchayadi"
+      },
+      {
+        "letter": "C",
+        "text": "Bor hisoblanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat ba’zida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 27,
+    "question": "5 yoshdan 9 yoshgacha bo‘lgan qizlar hukmi qanday baholanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Katta hisoblanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Kichik hisoblanadi"
+      },
+      {
+        "letter": "C",
+        "text": "Holatiga qaraladi"
+      },
+      {
+        "letter": "D",
+        "text": "Balog‘atga yetgan hisoblanadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 28,
+    "question": "To‘qqiz yoshdan kichik qizni shahvat bilan ushlagan kishiga qanday hukm bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ba’zi ayollarga uylanish harom bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech kimga uylanish harom bo‘lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat qarindoshlarga harom bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat begonaga harom bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 29,
+    "question": "Ikki ayolni biri erkak deb tasavvur qilinsa, qaysi holatda nikoh harom bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Do‘st bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Qarindosh bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "Begona bo‘lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Qo‘shni bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 30,
+    "question": "Mulk va nikoh jihatidan yaqinlik qilish nimaga olib keladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Halollikka"
+      },
+      {
+        "letter": "B",
+        "text": "Nikohni mustahkamlaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Haromlikka sabab bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsaga ta’sir qilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 31,
+    "question": "Ikki ayoldan biri erkak deb tasavvur qilinganda nima man qilinmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Yaqinlik qilish"
+      },
+      {
+        "letter": "C",
+        "text": "Muloqot qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Safarga chiqish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 32,
+    "question": "Bir ayolning nikohi yoki iddasi boshqa ayolga yaqinlikni harom qilsa, nima man qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Boshqasiga yaqinlik qilish"
+      },
+      {
+        "letter": "C",
+        "text": "Suhbatlashish"
+      },
+      {
+        "letter": "D",
+        "text": "Sovg‘a berish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 33,
+    "question": "Kimlarning nikohi durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat musulmon ayol bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Kitobiya ayol bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Har qanday ayol bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat qarindosh bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 34,
+    "question": "Quyidagilardan qaysi holatda nikoh durust hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Zino qilgan ayol bilan darhol"
+      },
+      {
+        "letter": "B",
+        "text": "Homiladorligi aniqlanmagan ayol bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Iddadagi ayol bilan"
+      },
+      {
+        "letter": "D",
+        "text": "To‘rtinchi ayol iddasida bo‘lgan paytda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 35,
+    "question": "Kimlarning nikohi durust bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Halol ayol bilan"
+      },
+      {
+        "letter": "B",
+        "text": "O‘z cho‘risi bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Kitobiya ayol bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Erkin ayol bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 36,
+    "question": "Kitobiya bo‘lmagan ayolga uylanish hukmi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Halol"
+      },
+      {
+        "letter": "B",
+        "text": "Farz"
+      },
+      {
+        "letter": "C",
+        "text": "Harom"
+      },
+      {
+        "letter": "D",
+        "text": "Mustahab"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 37,
+    "question": "Qaysi holatda nikoh durust bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Erkin ayolga uylanish"
+      },
+      {
+        "letter": "B",
+        "text": "Iddadagi ayolga uylanish"
+      },
+      {
+        "letter": "C",
+        "text": "Nikohdan keyin yashash"
+      },
+      {
+        "letter": "D",
+        "text": "Guvoh bilan nikoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 38,
+    "question": "Qaysi nikoh turlari durust emas?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Doimiy nikoh"
+      },
+      {
+        "letter": "B",
+        "text": "Mut’a va muvaqqat nikoh"
+      },
+      {
+        "letter": "C",
+        "text": "Sunnat nikoh"
+      },
+      {
+        "letter": "D",
+        "text": "Oddiy nikoh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 39,
+    "question": "Hur, mukallaf ayol valiy va tengliksiz nikoh qilsa, hukmi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh bekor"
+      },
+      {
+        "letter": "B",
+        "text": "Nikoh durust emas"
+      },
+      {
+        "letter": "C",
+        "text": "Nikoh nikoh bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Gunoh bo‘lmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 40,
+    "question": "Valiy tengliksiz nikohga qanday huquqqa ega?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sukut qilish"
+      },
+      {
+        "letter": "B",
+        "text": "Nikohni qabul qilish"
+      },
+      {
+        "letter": "C",
+        "text": "E’tiroz qilib, fasx qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qanday huquqi yo‘q"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 41,
+    "question": "Valiy kimlarni nikohga majburlashi joiz?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Balog‘atga yetgan ayolni"
+      },
+      {
+        "letter": "B",
+        "text": "Balog‘atga yetmagan qizni"
+      },
+      {
+        "letter": "C",
+        "text": "Har qanday ayolni"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat bevani"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 42,
+    "question": "Bokiradan izn so‘ralganda uning roziligi nimada bilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qattiq gapirishida"
+      },
+      {
+        "letter": "B",
+        "text": "Jim turishi, kulishi, ovozsiz yig‘lashi"
+      },
+      {
+        "letter": "C",
+        "text": "Qochib ketishida"
+      },
+      {
+        "letter": "D",
+        "text": "Yozma javobida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 43,
+    "question": "Bokiraning rad etishi qanday bilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Jim turish bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Kulish bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Ovoz bilan yig‘lash"
+      },
+      {
+        "letter": "D",
+        "text": "Sukut bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 44,
+    "question": "Bokiradan izn so‘ralganda nimani aytish shart?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mahr miqdorini"
+      },
+      {
+        "letter": "B",
+        "text": "Nikoh vaqtini"
+      },
+      {
+        "letter": "C",
+        "text": "Bo‘lajak erning ismini"
+      },
+      {
+        "letter": "D",
+        "text": "To‘y joyini"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 45,
+    "question": "Yaqin valiydan boshqa odam izn so‘rasa, rozilik qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sukut bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Qattiq rad etish bilan"
+      },
+      {
+        "letter": "C",
+        "text": "So‘z bilan, juvonnikiga o‘xshab"
+      },
+      {
+        "letter": "D",
+        "text": "Yozma tarzda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 46,
+    "question": "Kimlarning roziligi bokiraniki kabi hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat bevalarning"
+      },
+      {
+        "letter": "B",
+        "text": "Zino bilan yoki boshqa sabab bilan bokorati ketganlarning"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat yosh qizlarning"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat turmush qurganlarning"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 47,
+    "question": "Da’vo paytida bokiraning qaysi so‘zi ustun hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sukut qilganman"
+      },
+      {
+        "letter": "B",
+        "text": "Roziman degani"
+      },
+      {
+        "letter": "C",
+        "text": "Rad qilganman degani"
+      },
+      {
+        "letter": "D",
+        "text": "Hech nima demagan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 48,
+    "question": "Agar erkak ayolning sukut qilganiga dalil keltirsa, hukm qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayolning gapi olinadi"
+      },
+      {
+        "letter": "B",
+        "text": "Nikoh bekor qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Erning gapi qabul qilinadi"
+      },
+      {
+        "letter": "D",
+        "text": "Guvoh chaqiriladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 49,
+    "question": "Agar ayolning sukut qilganiga dalil bo‘lmasa, unga qasam ichiriladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ha, ichiriladi"
+      },
+      {
+        "letter": "B",
+        "text": "Yo‘q, ichirilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat guvoh bo‘lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat erkak talab qilsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 50,
+    "question": "Kichkina bola va qizni nikohlash kimga joiz?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Otasiga"
+      },
+      {
+        "letter": "B",
+        "text": "Onasiga"
+      },
+      {
+        "letter": "C",
+        "text": "Valiyga"
+      },
+      {
+        "letter": "D",
+        "text": "Qoziga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 51,
+    "question": "Kichkina bola va qizni kim nikohlasa, nikoh qat’iy bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ona"
+      },
+      {
+        "letter": "B",
+        "text": "Aka"
+      },
+      {
+        "letter": "C",
+        "text": "Ota va bobo"
+      },
+      {
+        "letter": "D",
+        "text": "Qozi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 52,
+    "question": "Qachon kichkina bola va qiz nikohni buzishlari mumkin?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim"
+      },
+      {
+        "letter": "B",
+        "text": "Ota yoki bobodan boshqalar nikohlab, balog‘atga yetgach"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat bolalikda"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat ota ruxsati bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 53,
+    "question": "Balog‘atga yetib, nikohdan xabar topgan bokiraning sukuti nimani bildiradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Rad etishni"
+      },
+      {
+        "letter": "B",
+        "text": "Rozilikni"
+      },
+      {
+        "letter": "C",
+        "text": "Shubhani"
+      },
+      {
+        "letter": "D",
+        "text": "Majburlikni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 54,
+    "question": "Bokiraning tanlash ixtiyori qachongacha davom etadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir kun"
+      },
+      {
+        "letter": "B",
+        "text": "Bir hafta"
+      },
+      {
+        "letter": "C",
+        "text": "Majlis oxirigacha cho‘zilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Doimiy davom etadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 55,
+    "question": "Ozod qilingan cho‘rining tanlash ixtiyori qachongacha davom etadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bir oy"
+      },
+      {
+        "letter": "B",
+        "text": "Majlis oxirigacha"
+      },
+      {
+        "letter": "C",
+        "text": "Doimiy"
+      },
+      {
+        "letter": "D",
+        "text": "Bir yil"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 56,
+    "question": "Qaysi holatda ixtiyor (tanlash huquqi) bekor bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ochiq rozilik bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Ochiq roziliksiz va dalilsiz turib qolinsa"
+      },
+      {
+        "letter": "C",
+        "text": "Rad etilganda"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh buzilganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 57,
+    "question": "Balog‘atga yetgach nikohni buzishda qozilik shartmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Ha"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat erkakka"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat ayolga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 58,
+    "question": "Qachon nikohni buzishda qozilik shart qilinmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh yangi bo‘lsa"
+      },
+      {
+        "letter": "B",
+        "text": "Erkak talab qilsa"
+      },
+      {
+        "letter": "C",
+        "text": "Cho‘ri ozod bo‘lganda"
+      },
+      {
+        "letter": "D",
+        "text": "Guvoh bo‘lmasa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 59,
+    "question": "Muslim farzandga kim valiy bo‘lishi uchun qanday shartlar kerak?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Boylik"
+      },
+      {
+        "letter": "B",
+        "text": "Kuch-quvvat"
+      },
+      {
+        "letter": "C",
+        "text": "Hurlik, mukallaflik va musulmonlik"
+      },
+      {
+        "letter": "D",
+        "text": "Yosh katta bo‘lish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 60,
+    "question": "Ota yoki bobodan boshqasi nikohlagan bo‘lsa, keyinchalik nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh o‘zgarmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Darhol buziladi"
+      },
+      {
+        "letter": "C",
+        "text": "Balog‘atga yetgach tanlash huquqi bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Qayta nikoh o‘qiladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 61,
+    "question": "Kofir kimlarga valiy bo‘lishi mumkin?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Muslimga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat qarindoshga"
+      },
+      {
+        "letter": "C",
+        "text": "Kofirga"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 62,
+    "question": "Muslim farzandga asabalardan keyin kim valiy bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Otasi"
+      },
+      {
+        "letter": "B",
+        "text": "Akasi"
+      },
+      {
+        "letter": "C",
+        "text": "Onasi"
+      },
+      {
+        "letter": "D",
+        "text": "Amakisi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 63,
+    "question": "Asabalar va onadan keyin kim valiy bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qo‘shnilar"
+      },
+      {
+        "letter": "B",
+        "text": "Do‘stlar"
+      },
+      {
+        "letter": "C",
+        "text": "Mahram bo‘lgan yaqinlari"
+      },
+      {
+        "letter": "D",
+        "text": "Ustozlar"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 64,
+    "question": "Tutingan mavlo kimlardan keyin valiy bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat otadan keyin"
+      },
+      {
+        "letter": "B",
+        "text": "Asabalar, ona va mahram yaqinlardan keyin"
+      },
+      {
+        "letter": "C",
+        "text": "Do‘stlardan keyin"
+      },
+      {
+        "letter": "D",
+        "text": "Qozidan oldin"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 65,
+    "question": "Nikohda valiylarning ketma-ketligi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ona, ota, qozi"
+      },
+      {
+        "letter": "B",
+        "text": "Asabalar, ona, mahramlar, tutingan mavlo, qozi"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat ota va ona"
+      },
+      {
+        "letter": "D",
+        "text": "Qozi birinchi bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 66,
+    "question": "Qachon uzoq valiy nikohlashi mumkin?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim"
+      },
+      {
+        "letter": "B",
+        "text": "Yaqin valiy bor bo‘lsa ham"
+      },
+      {
+        "letter": "C",
+        "text": "Yaqin valiy yo‘q bo‘lib, kuyov kutishni istamasa"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kechasi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 67,
+    "question": "Ba’zi ulamolar nazarida yaqin valiy qancha vaqt kutiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1 kun"
+      },
+      {
+        "letter": "B",
+        "text": "7 kun"
+      },
+      {
+        "letter": "C",
+        "text": "3 kecha 3 kunduz"
+      },
+      {
+        "letter": "D",
+        "text": "1 oy"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 68,
+    "question": "Nikohda nasabdagi tenglik e’tiborga olinadimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Ba’zida"
+      },
+      {
+        "letter": "C",
+        "text": "E’tiborga olinadi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat erkak uchun"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 69,
+    "question": "Nikohda tenglik masalasida qurayshiylar kimlar bilan tengdir?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ajamlar bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Qurayshiylar bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Arablar bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kim bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 70,
+    "question": "Nikohda tenglik masalasida arablar kimlar bilan tengdir?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat qurayshiylar bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Ajamlar bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Arablar bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kim bilan"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 71,
+    "question": "Ajamlarda nikohdagi tenglikda nimaga e’tibor beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Boylikka"
+      },
+      {
+        "letter": "B",
+        "text": "Nasabga"
+      },
+      {
+        "letter": "C",
+        "text": "Islomga"
+      },
+      {
+        "letter": "D",
+        "text": "Yoshga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 72,
+    "question": "Ota-onasi islomda bo‘lgan kishi kimlarga teng bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat arabga"
+      },
+      {
+        "letter": "B",
+        "text": "Bir nechta ota-onasi islomda bo‘lgan ajamlarga"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat boylarga"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 73,
+    "question": "Faqat otasi islomda bo‘lgan kishi kimga teng?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har kimga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat o‘zi musulmonga"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat otasi islomda bo‘lgan kishiga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat boyga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 74,
+    "question": "Faqat o‘zi musulmon bo‘lgan kishi kimga teng?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hammaning o‘ziga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat o‘zi musulmon bo‘lgan kishiga"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat arabga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat boyga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 75,
+    "question": "Nikohdagi tenglikda hurlik nimaga qiyos qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Boylikka"
+      },
+      {
+        "letter": "B",
+        "text": "Nasabga"
+      },
+      {
+        "letter": "C",
+        "text": "Islomga"
+      },
+      {
+        "letter": "D",
+        "text": "Yoshga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 76,
+    "question": "Faqat otasi hur bo‘lgan kishi kimga teng?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har kimga"
+      },
+      {
+        "letter": "B",
+        "text": "Arablarga"
+      },
+      {
+        "letter": "C",
+        "text": "Ajamlardan faqat otasi hur bo‘lgan kishiga"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat boylarga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 77,
+    "question": "Ota-onasi hur bo‘lgan kishi kimga teng?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat boyga"
+      },
+      {
+        "letter": "B",
+        "text": "Bir nechta ota-onasi hur bo‘lgan kishiga"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat faqirga"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 78,
+    "question": "Diynat jihatidan kim solih kishining qiziga teng emas?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Boy kishi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqir kishi"
+      },
+      {
+        "letter": "C",
+        "text": "Fosiq"
+      },
+      {
+        "letter": "D",
+        "text": "Savdogar"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 79,
+    "question": "Mol jihatidan kim faqir ayolga teng emas?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Boy kishi"
+      },
+      {
+        "letter": "B",
+        "text": "Mahr va nafaqani bera olmaydigan kishi"
+      },
+      {
+        "letter": "C",
+        "text": "Savdogar"
+      },
+      {
+        "letter": "D",
+        "text": "Hunarmand"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 80,
+    "question": "Boy ayolga kim teng bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har kim"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat boy odam"
+      },
+      {
+        "letter": "C",
+        "text": "Mahr va nafaqani to‘lashga qodir kishi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat qarindosh"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 81,
+    "question": "Nikohdagi tenglikda qaysi kasb egalari attorning qiziga teng bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Dehqon, savdogar"
+      },
+      {
+        "letter": "B",
+        "text": "To‘quvchi, qon oluvchi, teri oshlovchi, farrosh"
+      },
+      {
+        "letter": "C",
+        "text": "O‘qituvchi, shifokor"
+      },
+      {
+        "letter": "D",
+        "text": "Hunarmandlar"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 82,
+    "question": "Ayol o‘z tengiga mahr misldan oziga nikohlansa, valiy nima huquqqa ega?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech qanday huquqi yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Nikohni bekor qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "E’tiroz qilib ajralishni so‘raydi"
+      },
+      {
+        "letter": "D",
+        "text": "Sukut qiladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 83,
+    "question": "Fuzuliy (ruxsatsiz nikohlovchi)ning nikohi nimaga bog‘liq?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Guvohlarga"
+      },
+      {
+        "letter": "B",
+        "text": "Mahrga"
+      },
+      {
+        "letter": "C",
+        "text": "Ijozatga"
+      },
+      {
+        "letter": "D",
+        "text": "Vaqtga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 84,
+    "question": "Kimdan boshqa kishi nikohning ikki tarafida vakil bo‘lishi mumkin emas?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ota"
+      },
+      {
+        "letter": "B",
+        "text": "Valiy"
+      },
+      {
+        "letter": "C",
+        "text": "Fuzuliy"
+      },
+      {
+        "letter": "D",
+        "text": "Qozi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 85,
+    "question": "Mahrning eng kam miqdori qancha?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "5 dirham"
+      },
+      {
+        "letter": "B",
+        "text": "10 dirham"
+      },
+      {
+        "letter": "C",
+        "text": "20 dirham"
+      },
+      {
+        "letter": "D",
+        "text": "1 dinor"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 86,
+    "question": "Agar mahr 10 dirhamdan kam qilib belgilansa, qancha berish vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Belgilanganicha"
+      },
+      {
+        "letter": "B",
+        "text": "5 dirham"
+      },
+      {
+        "letter": "C",
+        "text": "10 dirham"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 87,
+    "question": "10 dirham yoki undan ko‘p mahr qachon vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh o‘qilganda"
+      },
+      {
+        "letter": "B",
+        "text": "To‘yda"
+      },
+      {
+        "letter": "C",
+        "text": "Bir taraf vafot etsa yoki xilvati sahih bo‘lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Bir oy o‘tgach"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 88,
+    "question": "Xilvati sahihaning ta’rifi nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat yolg‘iz qolish"
+      },
+      {
+        "letter": "B",
+        "text": "Nikohdan keyin suhbat"
+      },
+      {
+        "letter": "C",
+        "text": "Jinsiy yaqinlikka to‘sqinlik qiluvchi narsa bo‘lmasligi"
+      },
+      {
+        "letter": "D",
+        "text": "To‘y qilish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 89,
+    "question": "Xilvati sahihada hissiy jihatdan yaqinlikka to‘sqinlik qiluvchi narsaga misol nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Safar"
+      },
+      {
+        "letter": "B",
+        "text": "Kasallik"
+      },
+      {
+        "letter": "C",
+        "text": "Uy kichikligi"
+      },
+      {
+        "letter": "D",
+        "text": "Kiyim"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 90,
+    "question": "Xilvati sahihada shar’iy jihatdan yaqinlikka to‘sqinlik qiluvchi narsalarga misol qaysilar?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Safar va ish"
+      },
+      {
+        "letter": "B",
+        "text": "Ramazon ro‘zasi va ehrom"
+      },
+      {
+        "letter": "C",
+        "text": "Uyqu va charchoq"
+      },
+      {
+        "letter": "D",
+        "text": "Mehmon kelishi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 91,
+    "question": "Tabiiy jihatdan jinsiy yaqinlikni man qiluvchi narsalarga misol qaysi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kasallik"
+      },
+      {
+        "letter": "B",
+        "text": "Ramazon ro‘zasi"
+      },
+      {
+        "letter": "C",
+        "text": "Hayz va nifos"
+      },
+      {
+        "letter": "D",
+        "text": "Safar"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 92,
+    "question": "Quyidagilardan qaysi xilvati sahihaga to‘sqinlik qiluvchi narsalardan hisoblanmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Jinsiy zaiflik"
+      },
+      {
+        "letter": "B",
+        "text": "Jinsiy a’zoning kesilgan bo‘lishi"
+      },
+      {
+        "letter": "C",
+        "text": "Bichilganlik"
+      },
+      {
+        "letter": "D",
+        "text": "Hayz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 93,
+    "question": "Xilvati sahihadan oldin taloq aytilsa nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "To‘liq mahr"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "C",
+        "text": "Mahrning yarmi yoki mut’a"
+      },
+      {
+        "letter": "D",
+        "text": "Nafaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 94,
+    "question": "Xilvati sahihadan keyin taloq aytilsa nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mahrning yarmi"
+      },
+      {
+        "letter": "B",
+        "text": "Mahri misli"
+      },
+      {
+        "letter": "C",
+        "text": "Nafaqa"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 95,
+    "question": "Mahrni tayin qilmasdan nikoh qilishning hukmi qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Harom"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh"
+      },
+      {
+        "letter": "C",
+        "text": "Joiz, mahr misli vojib bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Bekor"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 96,
+    "question": "Qachon mahr misli vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ajralganda"
+      },
+      {
+        "letter": "B",
+        "text": "Mahr tayin qilinmaganda yoki noma’lum narsaga nikoh qilinganda"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat to‘yda"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat guvoh bo‘lmasa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 97,
+    "question": "Mahr tayin qilinmagan nikohda nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nafaqa"
+      },
+      {
+        "letter": "B",
+        "text": "Mahri misli"
+      },
+      {
+        "letter": "C",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "D",
+        "text": "Jarima"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 98,
+    "question": "Noma’lum (majhul) narsa evaziga nikoh qilinsa nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Mahrning yarmi"
+      },
+      {
+        "letter": "C",
+        "text": "O‘rtacha qiymati yoki qiymati"
+      },
+      {
+        "letter": "D",
+        "text": "Nafaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 99,
+    "question": "Qiymatsiz narsa evaziga nikoh qilinsa nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Mahri misli"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat nafaqa"
+      },
+      {
+        "letter": "D",
+        "text": "Jarima"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 100,
+    "question": "Mahr misli ikki qul orasida bo‘lsa, nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Eng arzoni"
+      },
+      {
+        "letter": "B",
+        "text": "Eng qimmati"
+      },
+      {
+        "letter": "C",
+        "text": "Mahri misli"
+      },
+      {
+        "letter": "D",
+        "text": "Yarimi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 101,
+    "question": "“Bu qul yoki mana bu qul evaziga” nikohda mahr misli arzon quldan past bo‘lsa nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qimmat qul beriladi"
+      },
+      {
+        "letter": "B",
+        "text": "O‘rtacha qiymat beriladi"
+      },
+      {
+        "letter": "C",
+        "text": "Arzon qul beriladi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa berilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 102,
+    "question": "Agar mahr misli qimmat quldan yuqori bo‘lsa, nima berish vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Arzon qul"
+      },
+      {
+        "letter": "B",
+        "text": "O‘rtacha qul"
+      },
+      {
+        "letter": "C",
+        "text": "Qimmat qul"
+      },
+      {
+        "letter": "D",
+        "text": "Pul beriladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 103,
+    "question": "“Bu qul yoki mana bu qul” nikohida yaqinlikdan oldin taloq bo‘lsa nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "To‘liq mahr"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "C",
+        "text": "Arzon qul qiymatining yarmi"
+      },
+      {
+        "letter": "D",
+        "text": "Qimmat qul qiymati"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 104,
+    "question": "Ayolni yurtidan chiqarmaslik sharti bilan ma’lum miqdor (ming) evaziga nikoh qilinsa va shart bajarilsa, nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Mahri misl"
+      },
+      {
+        "letter": "B",
+        "text": "Yarim mahr"
+      },
+      {
+        "letter": "C",
+        "text": "Belgilangan miqdor (ming)"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 105,
+    "question": "Agar yuqoridagi shartga amal qilinmay, ayol yurtidan chiqarilsa nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yarim mahr"
+      },
+      {
+        "letter": "B",
+        "text": "Mahri misl"
+      },
+      {
+        "letter": "C",
+        "text": "Belgilangan miqdor"
+      },
+      {
+        "letter": "D",
+        "text": "Nafaqa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 106,
+    "question": "Agar nikohda ikki xil shart qo‘yilsa: chiqarmaslikka ming, chiqarishga ikki ming, va ayol yurtida qolsa nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikki ming"
+      },
+      {
+        "letter": "B",
+        "text": "Yarim mahr"
+      },
+      {
+        "letter": "C",
+        "text": "Ming"
+      },
+      {
+        "letter": "D",
+        "text": "Mahri misl"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 107,
+    "question": "Agar yuqoridagi holatda ayol yurtidan chiqarilsa nima vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ming"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki ming"
+      },
+      {
+        "letter": "C",
+        "text": "Mahri misl"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 108,
+    "question": "Ayolni chiqarish sharti bilan ikki mingga nikoh qilinib, keyin chiqarilsa, qanday mahr beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat ikki ming"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat ming"
+      },
+      {
+        "letter": "C",
+        "text": "Mahri misl (mingdan kam bo‘lmay, ikki mingdan oshmaydi)"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim mahr"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 109,
+    "question": "“Ikki narsadan biri” shaklida belgilangan mahrda asosiy mezon nima?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Erkakning istagi"
+      },
+      {
+        "letter": "B",
+        "text": "Ayolning istagi"
+      },
+      {
+        "letter": "C",
+        "text": "Mahri mislga nisbatan qiymat"
+      },
+      {
+        "letter": "D",
+        "text": "Guvohlarning qarori"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 110,
+    "question": "Nikohda shart buzilganda umumiy qoida qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh bekor bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Yarim mahr beriladi"
+      },
+      {
+        "letter": "C",
+        "text": "Mahri mislga murojaat qilinadi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa berilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 111,
+    "question": "“Ushbu ikki qulni beraman” deb nikohlansa va ulardan biri hur bo‘lsa, mahr qanday ado qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkala qul beriladi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa berilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Bitta qul beriladi (qiymati 10 dirhamdan kam bo‘lmasa)"
+      },
+      {
+        "letter": "D",
+        "text": "Pul beriladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 112,
+    "question": "Erkak bokiralikni shart qilib uylanib, ayol juvon bo‘lib chiqsa, qancha mahr beradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yarim mahr"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa bermaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Mahri misl"
+      },
+      {
+        "letter": "D",
+        "text": "To‘liq mahr"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 113,
+    "question": "Qaysi nikohda, agar er yaqinlik qilmagan bo‘lsa, hech narsa vojib bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sahih nikohda"
+      },
+      {
+        "letter": "B",
+        "text": "Mut’a nikohda"
+      },
+      {
+        "letter": "C",
+        "text": "Fosid nikohda"
+      },
+      {
+        "letter": "D",
+        "text": "Vaqtincha nikohda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 114,
+    "question": "Nasab va atalganidan ziyoda bo‘lmagan mahri misl qachon vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh o‘qilganda"
+      },
+      {
+        "letter": "B",
+        "text": "Fosid nikohda yaqinlik qilinsa"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq berilganda"
+      },
+      {
+        "letter": "D",
+        "text": "To‘y bo‘lganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 115,
+    "question": "Kelinning mahri misli nimaga qarab belgilanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat boyligiga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat yoshiga"
+      },
+      {
+        "letter": "C",
+        "text": "Otasining qavmi e’tiboridan (yosh, chiroy, mol, aql, diyonat va boshqalar)"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat erkakning istagiga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 116,
+    "question": "Mahri mislni aniqlashda ota taraf qarindoshlaridan o‘xshash kelin topilmasa nima qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh bekor qilinadi"
+      },
+      {
+        "letter": "B",
+        "text": "O‘rtacha qiymat olinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Begonalardan izlanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa qilinmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 117,
+    "question": "Qachon kelinning valiyi uning mahriga zomin bo‘lishi durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim"
+      },
+      {
+        "letter": "B",
+        "text": "Kelin katta bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "Kelin kichkina bo‘lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Erkak talab qilsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 118,
+    "question": "Agar mahrning erta va kechikkan qismlari tayin qilingan bo‘lsa, mahr berish qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat kechikkan qismi beriladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat erta qismi beriladi"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkalasi ham hisobga olinmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Belgilangan tartibga qarab bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 119,
+    "question": "Agar mahrning erta va kechikkan qismlari tayin qilinmagan bo‘lsa, qanday belgilanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Erkak xohishiga qarab"
+      },
+      {
+        "letter": "B",
+        "text": "Ayol xohishiga qarab"
+      },
+      {
+        "letter": "C",
+        "text": "Urfga qarab"
+      },
+      {
+        "letter": "D",
+        "text": "Qoziga qarab"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 120,
+    "question": "Ayol erta mahrni olishdan oldin qanday huquqlarga ega?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat nafaqa olish"
+      },
+      {
+        "letter": "B",
+        "text": "Uydan chiqib ketish"
+      },
+      {
+        "letter": "C",
+        "text": "Jinsiy yaqinlikni va safarga olib chiqishni man qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Nikohni bekor qilish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 121,
+    "question": "“Ushbu ikki qulni beraman” deb nikohlansa va ulardan biri hur bo‘lsa, mahr qanday ado qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ikkala qul beriladi"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa berilmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Bitta qul beriladi (qiymati 10 dirhamdan kam bo‘lmasa)"
+      },
+      {
+        "letter": "D",
+        "text": "Pul beriladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 122,
+    "question": "Erkak bokiralikni shart qilib uylanib, ayol juvon bo‘lib chiqsa, qancha mahr beradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yarim mahr"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa bermaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Mahri misl"
+      },
+      {
+        "letter": "D",
+        "text": "To‘liq mahr"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 123,
+    "question": "Qaysi nikohda, agar er yaqinlik qilmagan bo‘lsa, hech narsa vojib bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sahih nikohda"
+      },
+      {
+        "letter": "B",
+        "text": "Mut’a nikohda"
+      },
+      {
+        "letter": "C",
+        "text": "Fosid nikohda"
+      },
+      {
+        "letter": "D",
+        "text": "Vaqtincha nikohda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 124,
+    "question": "Nasab va atalganidan ziyoda bo‘lmagan mahri misl qachon vojib bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh o‘qilganda"
+      },
+      {
+        "letter": "B",
+        "text": "Fosid nikohda yaqinlik qilinsa"
+      },
+      {
+        "letter": "C",
+        "text": "Taloq berilganda"
+      },
+      {
+        "letter": "D",
+        "text": "To‘y bo‘lganda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 125,
+    "question": "Kelinning mahri misli nimaga qarab belgilanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat boyligiga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat yoshiga"
+      },
+      {
+        "letter": "C",
+        "text": "Otasining qavmi e’tiboridan (yosh, chiroy, mol, aql, diyonat va boshqalar)"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat erkakning istagiga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 126,
+    "question": "Mahri mislni aniqlashda ota taraf qarindoshlaridan o‘xshash kelin topilmasa nima qilinadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh bekor qilinadi"
+      },
+      {
+        "letter": "B",
+        "text": "O‘rtacha qiymat olinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Begonalardan izlanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa qilinmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 127,
+    "question": "Qachon kelinning valiyi uning mahriga zomin bo‘lishi durust bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Har doim"
+      },
+      {
+        "letter": "B",
+        "text": "Kelin katta bo‘lsa"
+      },
+      {
+        "letter": "C",
+        "text": "Kelin kichkina bo‘lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Erkak talab qilsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 128,
+    "question": "Agar mahrning erta va kechikkan qismlari tayin qilingan bo‘lsa, mahr berish qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat kechikkan qismi beriladi"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat erta qismi beriladi"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkalasi ham hisobga olinmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Belgilangan tartibga qarab bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 129,
+    "question": "Agar mahrning erta va kechikkan qismlari tayin qilinmagan bo‘lsa, qanday belgilanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Erkak xohishiga qarab"
+      },
+      {
+        "letter": "B",
+        "text": "Ayol xohishiga qarab"
+      },
+      {
+        "letter": "C",
+        "text": "Urfga qarab"
+      },
+      {
+        "letter": "D",
+        "text": "Qoziga qarab"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 130,
+    "question": "Ayol erta mahrni olishdan oldin qanday huquqlarga ega?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat nafaqa olish"
+      },
+      {
+        "letter": "B",
+        "text": "Uydan chiqib ketish"
+      },
+      {
+        "letter": "C",
+        "text": "Jinsiy yaqinlikni va safarga olib chiqishni man qilish"
+      },
+      {
+        "letter": "D",
+        "text": "Nikohni bekor qilish"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 131,
+    "question": "Sayyid cho‘risini erga berganda qanday hukmlar sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nafaqa vojib bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Birga yashash shart bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Nafaqa vojib bo‘lmaydi va imkon topganda yaqinlik qiladi"
+      },
+      {
+        "letter": "D",
+        "text": "Darhol ajrashadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 132,
+    "question": "Cho‘risini erga bergan kishiga ular birga yashashlari uchun sharoit yaratib berish…",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Farz bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Vojib bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Mustahab bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Vojib bo‘lmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 133,
+    "question": "Birga yashash uchun sharoit bo‘lmaguncha erning cho‘riga nafaqa berishi…",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Vojib"
+      },
+      {
+        "letter": "B",
+        "text": "Mustahab"
+      },
+      {
+        "letter": "C",
+        "text": "Vojib bo‘lmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Farz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 134,
+    "question": "Xo‘ja kimlarni ularning roziliklarisiz nikohlashga haqli?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat hur ayolni"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat erkakni"
+      },
+      {
+        "letter": "C",
+        "text": "Qul va cho‘risini"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimni"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 135,
+    "question": "Kimlar ozod qilinganda nikohda qolish yoki qolmaslik ixtiyori o‘ziga beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat erkak"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat ayol"
+      },
+      {
+        "letter": "C",
+        "text": "Hur yoki qul erga xotin bo‘lgan cho‘ri va mukotabaning"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimga berilmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 136,
+    "question": "Agar cho‘ri xo‘jasining iznisiz nikohlangan bo‘lsa, so‘ngra ozod qilinsa nikoh borasida qanday hukm sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh bekor bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Nikoh to‘xtatiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Nikoh joriy bo‘ladi, ixtiyor berilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Qayta nikoh qilinadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 137,
+    "question": "Cho‘ri uchun kelishilgan mahr qachon xo‘jaga bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikohdan oldin"
+      },
+      {
+        "letter": "B",
+        "text": "Yaqinlikdan oldin"
+      },
+      {
+        "letter": "C",
+        "text": "Yaqinlik qilingandan keyin ozod qilingan bo‘lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qachon"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 138,
+    "question": "Cho‘ri uchun kelishilgan mahr qachon cho‘rining o‘ziga bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikohdan keyin darhol"
+      },
+      {
+        "letter": "B",
+        "text": "Yaqinlik qilingandan keyin"
+      },
+      {
+        "letter": "C",
+        "text": "Yaqinlik qilinishidan avval ozod qilingan bo‘lsa"
+      },
+      {
+        "letter": "D",
+        "text": "Har doim xo‘jaga tegishli"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 139,
+    "question": "Cho‘rining eri kimning izni bilan azl qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Erning o‘z ixtiyori bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Xo‘jasining izni bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Ayolning izni bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimning iznisiz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 140,
+    "question": "Hur ayolning eri kimning izni bilan azl qiladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xo‘janing izni bilan"
+      },
+      {
+        "letter": "B",
+        "text": "Ota-onasining izni bilan"
+      },
+      {
+        "letter": "C",
+        "text": "Ayolning izni bilan"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kimning iznisiz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 141,
+    "question": "Kim ota o‘lgandan keyin otaning o‘rnida bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Aka"
+      },
+      {
+        "letter": "B",
+        "text": "O‘g‘il"
+      },
+      {
+        "letter": "C",
+        "text": "Bobo"
+      },
+      {
+        "letter": "D",
+        "text": "Amaki"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 142,
+    "question": "Ota o‘g‘lining cho‘risini nikohiga olishi joizmi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Joiz emas"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh"
+      },
+      {
+        "letter": "C",
+        "text": "Joiz bo‘ladi va bunda cho‘ri ummi valad bo‘lmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat izn bilan joiz"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 143,
+    "question": "Ota o‘g‘lining cho‘risini nikohlab olsa mahr vojib bo‘ladimi yoki qiymati?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat qiymati"
+      },
+      {
+        "letter": "B",
+        "text": "Hech narsa vojib bo‘lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Mahr va qiymat ikkalasi"
+      },
+      {
+        "letter": "D",
+        "text": "Mahr vojib bo‘ladi qiymati emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 144,
+    "question": "Ota o‘g‘lining cho‘risini nikohiga olsa va undan bola tug‘ilsa bola hur bo‘ladimi yoki qul?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Qul bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Yarim hur bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Hur bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Noaniq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 145,
+    "question": "Nima sababdan bola hur bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ona hur bo‘lgani uchun"
+      },
+      {
+        "letter": "B",
+        "text": "Ota boy bo‘lgani uchun"
+      },
+      {
+        "letter": "C",
+        "text": "Xo‘ja qarindosh bo‘lgani uchun"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh sababli"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 146,
+    "question": "Bola va din borasida kimga ergashtiriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat otaga"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat onaga"
+      },
+      {
+        "letter": "C",
+        "text": "Qaysi birining dini afzal bo‘lsa o‘shanga"
+      },
+      {
+        "letter": "D",
+        "text": "Qoziga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 147,
+    "question": "Ota-ona bo‘lmaganda bola kimga tobe’ bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Aka-ukaga"
+      },
+      {
+        "letter": "B",
+        "text": "Amakiga"
+      },
+      {
+        "letter": "C",
+        "text": "Diyoriga"
+      },
+      {
+        "letter": "D",
+        "text": "Qo‘shniga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 148,
+    "question": "Guvoxsiz nikohlangan er va ayol keyin musulmon bo‘lsa nikohi qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bekor bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Qayta o‘qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Nikohida qolaveradilar"
+      },
+      {
+        "letter": "D",
+        "text": "Ajratiladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 149,
+    "question": "Kofirning iddasida o‘tirgan ayolga uylanish to‘g‘ri deb nikoh qilinsa, keyin ikkalasi musulmon bo‘lsa nima bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ajratiladi"
+      },
+      {
+        "letter": "B",
+        "text": "Qayta nikoh qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Nikohida qolaveradilar"
+      },
+      {
+        "letter": "D",
+        "text": "Jarima to‘laydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 150,
+    "question": "Mahramlar nikohlangandan keyin musulmon bo‘lsa nikoh qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Davom etadi"
+      },
+      {
+        "letter": "B",
+        "text": "Qayta nikoh qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Ajratilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Oralari ajratiladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 151,
+    "question": "Kofirning xotini islomga kirganda eri esa islomga kirishdan bosh tortsa hukm qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh davom etadi"
+      },
+      {
+        "letter": "B",
+        "text": "Qayta nikoh qilinadi"
+      },
+      {
+        "letter": "C",
+        "text": "Qozi oralari ajratadi va bu bain taloq hisoblanadi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa bo‘lmaydi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 152,
+    "question": "Qozi ajratishi qanday taloq hisoblanadi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Raj’iy taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bain taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Uch taloq"
+      },
+      {
+        "letter": "D",
+        "text": "Hech qaysi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 153,
+    "question": "Majusiy islomga kirganda xotini esa islomga kirishdan bosh tortsa qanday hukm bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Ayolga mahr beriladi"
+      },
+      {
+        "letter": "B",
+        "text": "Nikoh saqlanadi"
+      },
+      {
+        "letter": "C",
+        "text": "Ayolga mahr berilmaydi"
+      },
+      {
+        "letter": "D",
+        "text": "Qayta nikoh qilinadi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 154,
+    "question": "Magaram yaqinlik qilingan ayolga nima beriladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa"
+      },
+      {
+        "letter": "B",
+        "text": "Nafaqa"
+      },
+      {
+        "letter": "C",
+        "text": "Mahr"
+      },
+      {
+        "letter": "D",
+        "text": "Sovg‘a"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 155,
+    "question": "Musulmon bo‘lmagan er yoki ayol musulmonlar diyoridan boshqa joyda yashasa qachon ajralish yuz beradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Darhol"
+      },
+      {
+        "letter": "B",
+        "text": "1 oyda"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkovidan biri uch hayz miqdori o‘tguncha islomga kirmasa"
+      },
+      {
+        "letter": "D",
+        "text": "1 yilda"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 156,
+    "question": "Ikkisidan biri musulmon bo‘lib, diyor ajralishi bilan ayol eridan qanday taloq bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Raj’iy taloq"
+      },
+      {
+        "letter": "B",
+        "text": "Bain taloq"
+      },
+      {
+        "letter": "C",
+        "text": "Talog‘siz"
+      },
+      {
+        "letter": "D",
+        "text": "Uch taloq"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 157,
+    "question": "Bu ajralish nimaga o‘xshamaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikohga"
+      },
+      {
+        "letter": "B",
+        "text": "Asir tushishga"
+      },
+      {
+        "letter": "C",
+        "text": "Talog‘ga"
+      },
+      {
+        "letter": "D",
+        "text": "Nafaqaga"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 158,
+    "question": "Er-xotindan birining murtad bo‘lishi nimani keltirib chiqaradi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nikoh mustahkamlanadi"
+      },
+      {
+        "letter": "B",
+        "text": "Ajralish kechiktiriladi"
+      },
+      {
+        "letter": "C",
+        "text": "Zudlik bilan nikohning buzilishi"
+      },
+      {
+        "letter": "D",
+        "text": "Hech narsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 159,
+    "question": "Yaqinlik qilingan ayol murtadlik holatida qanday mahr oladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech narsa olmaydi"
+      },
+      {
+        "letter": "B",
+        "text": "Yarim mahr"
+      },
+      {
+        "letter": "C",
+        "text": "To‘liq mahr"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat sovg‘a"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 160,
+    "question": "Er va ayol barobar murtad bo‘lib, keyin yana musulmon bo‘lsa nikoh qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bekor bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Qayta o‘qiladi"
+      },
+      {
+        "letter": "C",
+        "text": "Nikoh o‘z o‘rnida qoladi"
+      },
+      {
+        "letter": "D",
+        "text": "Ajratiladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 161,
+    "question": "Xotinlar o‘rtasidagi taqsimot qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat biriga beriladi"
+      },
+      {
+        "letter": "B",
+        "text": "Teng bo‘lmaydi"
+      },
+      {
+        "letter": "C",
+        "text": "Barcha xotinlar taqsimda barobar"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat kattasiga beriladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 162,
+    "question": "Cho‘ri xotin uchun taqsim qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Teng"
+      },
+      {
+        "letter": "B",
+        "text": "Ikki barobar"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Yarim"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 163,
+    "question": "Safarda taqsim qanday bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Teng bo‘ladi"
+      },
+      {
+        "letter": "B",
+        "text": "Yarim bo‘ladi"
+      },
+      {
+        "letter": "C",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat bittasiga beriladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 164,
+    "question": "Qur’a tashlash haqida nima deyilgan?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Harom"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh"
+      },
+      {
+        "letter": "C",
+        "text": "Afzal"
+      },
+      {
+        "letter": "D",
+        "text": "Joiz emas"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 165,
+    "question": "Qachon emuvchi uchun emizuvchining onaligi sobit bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "1 yil ichida"
+      },
+      {
+        "letter": "B",
+        "text": "3 yil ichida"
+      },
+      {
+        "letter": "C",
+        "text": "Ikki yarim yil ichida bir so‘rish bilan"
+      },
+      {
+        "letter": "D",
+        "text": "5 yil ichida"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 166,
+    "question": "Emuvchi ona va uning eri bilan yana kimlar harom bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hech kim"
+      },
+      {
+        "letter": "B",
+        "text": "Faqat ota-ona"
+      },
+      {
+        "letter": "C",
+        "text": "Ikkisi o‘z qavmlari bilan nasabdagi kabi harom bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat opa-singillar"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 167,
+    "question": "Emizuvchi ayol va uning eriga kimlar harom bo‘ladi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Faqat bolalar"
+      },
+      {
+        "letter": "B",
+        "text": "Emuvchidan tarqalganlar"
+      },
+      {
+        "letter": "C",
+        "text": "Faqat erkaklar"
+      },
+      {
+        "letter": "D",
+        "text": "Hech kim"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 168,
+    "question": "Zayd emikdosh ukasi Amrning singlisini nikohiga olmoqchi bo‘lsa hukm qanday?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Harom"
+      },
+      {
+        "letter": "B",
+        "text": "Makruh"
+      },
+      {
+        "letter": "C",
+        "text": "Joiz emas"
+      },
+      {
+        "letter": "D",
+        "text": "Nikoh xuddi nasabdagidek halol bo‘ladi"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 169,
+    "question": "Qaysi holatda emikdoshlik sobit bo‘lmaydi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Toza sut ichilsa"
+      },
+      {
+        "letter": "B",
+        "text": "Igna bilan yuborilgan sut yoki taomga aralashtirilgan sut"
+      },
+      {
+        "letter": "C",
+        "text": "Ona suti bilan emsa"
+      },
+      {
+        "letter": "D",
+        "text": "Bir necha marta emsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  },
+  {
+    "number": 170,
+    "question": "Burundan kirgan sut bilan emikdoshlik sobit bo‘ladimi?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yo‘q"
+      },
+      {
+        "letter": "B",
+        "text": "Ba’zan"
+      },
+      {
+        "letter": "C",
+        "text": "Ha, sobit bo‘ladi"
+      },
+      {
+        "letter": "D",
+        "text": "Faqat ko‘p bo‘lsa"
+      }
+    ],
+    "correct": "A",
+    "needs_review": true
+  }
+]
