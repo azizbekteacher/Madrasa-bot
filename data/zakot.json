@@ -20,8 +20,8 @@
         "text": "Baraka"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 2,
@@ -45,7 +45,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 3,
@@ -68,8 +68,8 @@
         "text": "Tijoratchiga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 4,
@@ -92,8 +92,8 @@
         "text": "Faqat chorva bilan"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 5,
@@ -116,8 +116,8 @@
         "text": "Chorva molida"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 6,
@@ -140,8 +140,8 @@
         "text": "Mol topilganda"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 7,
@@ -164,8 +164,8 @@
         "text": "b va c javob toʻgʻri"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 8,
@@ -189,7 +189,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 9,
@@ -212,8 +212,8 @@
         "text": "Bir 3 yoshli tuya"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 10,
@@ -236,8 +236,8 @@
         "text": "46 ta"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 11,
@@ -260,8 +260,8 @@
         "text": "46 taga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 12,
@@ -284,8 +284,8 @@
         "text": "jazaa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 13,
@@ -308,8 +308,8 @@
         "text": "Uchta hiqqa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 14,
@@ -332,8 +332,8 @@
         "text": "3 ta hiqqa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 15,
@@ -357,7 +357,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 16,
@@ -380,8 +380,8 @@
         "text": "Ikkita binti labun"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 17,
@@ -404,8 +404,8 @@
         "text": "Ikkita binti labun"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 18,
@@ -428,8 +428,8 @@
         "text": "3 ta hiqqa bo‘ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 19,
@@ -452,8 +452,8 @@
         "text": "5 ta hiqqa 1 ta qoʻy, 1 ta binti labun"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 20,
@@ -476,8 +476,8 @@
         "text": "50 taga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 21,
@@ -500,8 +500,8 @@
         "text": "20 ta"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 22,
@@ -524,8 +524,8 @@
         "text": "3 ta hiqqa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 23,
@@ -548,8 +548,8 @@
         "text": "60 tadan 80 gacha"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 24,
@@ -572,8 +572,8 @@
         "text": "30 tadan 39 gacha"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 25,
@@ -597,7 +597,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 26,
@@ -620,8 +620,8 @@
         "text": "50 ta bo‘lganda"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 27,
@@ -644,8 +644,8 @@
         "text": "400 dan yuqori"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 28,
@@ -668,8 +668,8 @@
         "text": "400 dan yuqori"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 29,
@@ -692,8 +692,8 @@
         "text": "Zakot vojib bo‘lmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 30,
@@ -716,8 +716,8 @@
         "text": "A va C javob toʻgʻri"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 31,
@@ -740,8 +740,8 @@
         "text": "Har qanday hayvondan"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 32,
@@ -764,8 +764,8 @@
         "text": "Yo‘q, berilmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 33,
@@ -788,8 +788,8 @@
         "text": "Eng yoshini"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 34,
@@ -812,8 +812,8 @@
         "text": "A va B javob toʻgʻri"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 35,
@@ -837,7 +837,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 36,
@@ -860,8 +860,8 @@
         "text": "250 dirham"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 37,
@@ -884,8 +884,8 @@
         "text": "9 misqolga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 38,
@@ -908,8 +908,8 @@
         "text": "Beshdan biri (1/5)"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 39,
@@ -932,8 +932,8 @@
         "text": "Yarmidan chiqariladi (1/2)"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 40,
@@ -956,8 +956,8 @@
         "text": "Faqat tillo hisoblanadi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 41,
@@ -980,8 +980,8 @@
         "text": "Faqat chorvadan"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 42,
@@ -1004,8 +1004,8 @@
         "text": "Faqat zaruratda joiz"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 43,
@@ -1028,8 +1028,8 @@
         "text": "Faqat qolganidan chiqariladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 44,
@@ -1053,7 +1053,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 45,
@@ -1076,8 +1076,8 @@
         "text": "Faqat yarimidan beriladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 46,
@@ -1101,7 +1101,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 47,
@@ -1124,8 +1124,8 @@
         "text": "Zakot berilmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 48,
@@ -1149,7 +1149,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 49,
@@ -1172,8 +1172,8 @@
         "text": "Toʻgʻri javob yoʻq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 50,
@@ -1196,8 +1196,8 @@
         "text": "Joiz"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 51,
@@ -1220,8 +1220,8 @@
         "text": "A va B javob toʻgʻri"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 52,
@@ -1244,8 +1244,8 @@
         "text": "Teng olinadi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 53,
@@ -1268,8 +1268,8 @@
         "text": "Qasam ila ularning gaplari qabul qilinadi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 54,
@@ -1293,7 +1293,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 55,
@@ -1317,7 +1317,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 56,
@@ -1340,8 +1340,8 @@
         "text": "1/40"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 57,
@@ -1365,7 +1365,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 58,
@@ -1388,8 +1388,8 @@
         "text": "1/20"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 59,
@@ -1413,7 +1413,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 60,
@@ -1436,8 +1436,8 @@
         "text": "1/10 olinadi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 61,
@@ -1460,8 +1460,8 @@
         "text": "1/20"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 62,
@@ -1484,8 +1484,8 @@
         "text": "A va B javob toʻgʻri"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 63,
@@ -1508,8 +1508,8 @@
         "text": "Zakot chiqarilmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 64,
@@ -1533,7 +1533,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 65,
@@ -1557,7 +1557,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 66,
@@ -1580,8 +1580,8 @@
         "text": "Faqat Islom belgisi bo‘lganidan 1/4 qismi zakot uchun olinadi."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 67,
@@ -1605,7 +1605,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 68,
@@ -1628,8 +1628,8 @@
         "text": "Sahro mulki bo‘lgani uchun davlatga qaytariladi."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 69,
@@ -1653,7 +1653,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 70,
@@ -1676,8 +1676,8 @@
         "text": "To‘liqligicha topib olgan kishiga beriladi."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 71,
@@ -1700,8 +1700,8 @@
         "text": "Barcha turdagi yerlardan ushr olinadi."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 72,
@@ -1725,7 +1725,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 73,
@@ -1748,8 +1748,8 @@
         "text": "Uzum va xurmo kabi mevalardan."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 74,
@@ -1772,8 +1772,8 @@
         "text": "1/40"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 75,
@@ -1796,8 +1796,8 @@
         "text": "Ishchilarning ish haqi chiqarib tashlanadi."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 76,
@@ -1820,8 +1820,8 @@
         "text": "Faqatgina yangi ochilgan va ekin ekiladigan quruq yerlar."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 77,
@@ -1844,8 +1844,8 @@
         "text": "Imom Molik rohimahulloh."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 78,
@@ -1869,7 +1869,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 79,
@@ -1892,8 +1892,8 @@
         "text": "Osmon va buloq suvi bilan sug‘oriladigan barcha yerlar."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 80,
@@ -1916,8 +1916,8 @@
         "text": "Davlat tasarrufidagi yer hisoblanadi."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 81,
@@ -1940,8 +1940,8 @@
         "text": "2 xil"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 82,
@@ -1964,8 +1964,8 @@
         "text": "Faqatgina chorvachilik mahsulotlarining yarmi."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 83,
@@ -1988,8 +1988,8 @@
         "text": "Chegarasi yoʻq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 84,
@@ -2013,7 +2013,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 85,
@@ -2036,8 +2036,8 @@
         "text": "Uch so‘ arpa va bir yarim dirham."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 86,
@@ -2060,8 +2060,8 @@
         "text": "Besh dirham."
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 87,
@@ -2084,8 +2084,8 @@
         "text": "Soliq olinmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 88,
@@ -2108,8 +2108,8 @@
         "text": "Dehqonchilik qilinmasa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 89,
@@ -2133,7 +2133,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 90,
@@ -2156,8 +2156,8 @@
         "text": "Xaroj avvalgidek qolaveradi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 91,
@@ -2181,7 +2181,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 92,
@@ -2204,8 +2204,8 @@
         "text": "Qarzga botgan kishi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 93,
@@ -2228,8 +2228,8 @@
         "text": "Ishsiz qolgan kishi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 94,
@@ -2253,7 +2253,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 95,
@@ -2276,8 +2276,8 @@
         "text": "Boy bo‘lsa ham qarzini to‘lay olmayotganlarga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 96,
@@ -2300,8 +2300,8 @@
         "text": "Imom Molik rohimahulloh"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 97,
@@ -2325,7 +2325,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 98,
@@ -2348,8 +2348,8 @@
         "text": "Qarindosh-urug‘larga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 99,
@@ -2372,8 +2372,8 @@
         "text": "Faqat ilm yoʻlidagi talabalarga va masjid qurilishiga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 100,
@@ -2396,8 +2396,8 @@
         "text": "Mulk qilib beriladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 101,
@@ -2421,7 +2421,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 102,
@@ -2444,8 +2444,8 @@
         "text": "Qarindosh boʻlmagan barcha faqir kishilarga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 103,
@@ -2468,8 +2468,8 @@
         "text": "Makruh"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 104,
@@ -2492,8 +2492,8 @@
         "text": "Tavba qiladi, lekin qayta bermaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 105,
@@ -2516,8 +2516,8 @@
         "text": "Zakotni qayta bermaydi (soqit boʻladi)"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 106,
@@ -2540,8 +2540,8 @@
         "text": "Uy-joy sotib olishga yetadigan miqdor"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 107,
@@ -2565,7 +2565,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 108,
@@ -2588,8 +2588,8 @@
         "text": "Mutlaqo mumkin emas"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 109,
@@ -2612,8 +2612,8 @@
         "text": "Har ikkisidan yarim so"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 110,
@@ -2636,8 +2636,8 @@
         "text": "Ikki so"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 111,
@@ -2661,7 +2661,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 112,
@@ -2684,8 +2684,8 @@
         "text": "Hech bir amal harom boʻlmaydi, faqat namoz vojib boʻladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 113,
@@ -2708,8 +2708,8 @@
         "text": "Qoʻshnilari va barcha qarindoshlari nomidan"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 114,
@@ -2733,7 +2733,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 115,
@@ -2756,8 +2756,8 @@
         "text": "Ixtilof yoʻq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 116,
@@ -2780,8 +2780,8 @@
         "text": "Ramazonning oʻrtasida"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 117,
@@ -2804,7 +2804,7 @@
         "text": "1) soqit boʻlmaydi 2) joiz emas"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   }
 ]

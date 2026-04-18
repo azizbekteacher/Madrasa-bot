@@ -20,8 +20,8 @@
         "text": "tong otgandan to shar’iy kunning yarmigacha niyat bilan yemoq, ichmoq, jinsiy aloqani tark etish"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 2,
@@ -44,8 +44,8 @@
         "text": "umuman niyat qilmasa ham bo‘ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 3,
@@ -68,8 +68,8 @@
         "text": "safar va kasallikda"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 4,
@@ -93,7 +93,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 5,
@@ -116,8 +116,8 @@
         "text": "kafforat, qazo, nafl ro‘za"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 6,
@@ -141,7 +141,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 7,
@@ -164,8 +164,8 @@
         "text": "makruh"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 8,
@@ -189,7 +189,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 9,
@@ -212,8 +212,8 @@
         "text": "Xarom"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 10,
@@ -237,7 +237,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 11,
@@ -260,8 +260,8 @@
         "text": "Ro‘zasi o‘tmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 12,
@@ -285,7 +285,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 13,
@@ -309,7 +309,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 14,
@@ -333,7 +333,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 15,
@@ -357,7 +357,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 16,
@@ -376,8 +376,8 @@
         "text": "Hech narsa shart qilinmagan"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 17,
@@ -400,8 +400,8 @@
         "text": "Lafz (guvohlik)"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 18,
@@ -424,8 +424,8 @@
         "text": "Ko‘p kishining"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 19,
@@ -449,7 +449,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 20,
@@ -472,8 +472,8 @@
         "text": "Hajnikiga kabi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 21,
@@ -497,7 +497,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 22,
@@ -520,7 +520,7 @@
         "text": "Ramazon farzi ro‘zasini qasddan buzsa"
       }
     ],
-    "correct": "A",
+    "correct": "D",
     "needs_review": true
   },
   {
@@ -545,7 +545,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 24,
@@ -568,8 +568,8 @@
         "text": "Ham qazo, ham kafforat lozim bo‘ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 25,
@@ -592,8 +592,8 @@
         "text": "Qazo lozim bo‘ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 26,
@@ -617,7 +617,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 27,
@@ -640,8 +640,8 @@
         "text": "Hech nima bo‘lmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 28,
@@ -665,7 +665,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 29,
@@ -689,7 +689,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 30,
@@ -713,7 +713,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 31,
@@ -736,8 +736,8 @@
         "text": "Imom Muhammad (r.h)"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 32,
@@ -761,7 +761,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 33,
@@ -784,8 +784,8 @@
         "text": "Mustahab"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 34,
@@ -808,8 +808,8 @@
         "text": "Makruh"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 35,
@@ -833,7 +833,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 36,
@@ -856,8 +856,8 @@
         "text": "Qazo va taom beradi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 37,
@@ -881,7 +881,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 38,
@@ -905,7 +905,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 39,
@@ -921,7 +921,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 40,
@@ -944,7 +944,7 @@
         "text": "Yo‘q, bermaydi"
       }
     ],
-    "correct": "A",
+    "correct": "C",
     "needs_review": true
   },
   {
@@ -968,8 +968,8 @@
         "text": "1/2"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 42,
@@ -993,7 +993,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 43,
@@ -1016,8 +1016,8 @@
         "text": "Yo‘q, joiz emas"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 44,
@@ -1041,7 +1041,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 45,
@@ -1065,7 +1065,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 46,
@@ -1089,7 +1089,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 47,
@@ -1113,7 +1113,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 48,
@@ -1137,7 +1137,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 49,
@@ -1160,8 +1160,8 @@
         "text": "Ham qazo ham kafforat"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 50,
@@ -1185,7 +1185,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 51,
@@ -1209,7 +1209,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 52,
@@ -1233,7 +1233,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 53,
@@ -1280,8 +1280,8 @@
         "text": "Hech nima lozim bo‘lmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 55,
@@ -1305,7 +1305,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 56,
@@ -1328,8 +1328,8 @@
         "text": "Oyning hammasida majnun"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 57,
@@ -1353,7 +1353,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 58,
@@ -1377,7 +1377,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 59,
@@ -1401,7 +1401,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 60,
@@ -1424,8 +1424,8 @@
         "text": "Sunnati muakkada"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 61,
@@ -1449,7 +1449,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 62,
@@ -1472,8 +1472,8 @@
         "text": "A va B"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 63,
@@ -1496,8 +1496,8 @@
         "text": "Insoniy hojat"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 64,
@@ -1520,8 +1520,8 @@
         "text": "Zavoldan keyin"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 65,
@@ -1569,7 +1569,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 67,
@@ -1593,7 +1593,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 68,
@@ -1617,7 +1617,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 69,
@@ -1640,8 +1640,8 @@
         "text": "Maniy chiqsa buziladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 70,
@@ -1664,8 +1664,8 @@
         "text": "Mustakrah"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 71,
@@ -1688,8 +1688,8 @@
         "text": "Solih uyda"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 72,
@@ -1713,7 +1713,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 73,
@@ -1736,8 +1736,8 @@
         "text": "Ixtiyoriy"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 74,
@@ -1761,7 +1761,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 75,
@@ -1784,7 +1784,7 @@
         "text": "Ixtilof bor"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   }
 ]

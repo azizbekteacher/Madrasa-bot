@@ -20,8 +20,8 @@
         "text": "Ayolni hurmat qilish"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 2,
@@ -45,7 +45,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 3,
@@ -68,8 +68,8 @@
         "text": "Yosh boladan"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 4,
@@ -92,8 +92,8 @@
         "text": "G‘azablangan kishidan"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 5,
@@ -116,8 +116,8 @@
         "text": "Safarda aytilgan taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 6,
@@ -140,8 +140,8 @@
         "text": "Guvohlar oldida aytilgan taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 7,
@@ -165,7 +165,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 8,
@@ -188,8 +188,8 @@
         "text": "Ayol uydan chiqib ketadi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 9,
@@ -212,8 +212,8 @@
         "text": "To‘rtta"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 10,
@@ -237,7 +237,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 11,
@@ -260,8 +260,8 @@
         "text": "Hazil bilan aytilgan taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 12,
@@ -284,8 +284,8 @@
         "text": "\"Sen men uchun begonasan\""
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 13,
@@ -308,8 +308,8 @@
         "text": "Taloq tushmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 14,
@@ -332,8 +332,8 @@
         "text": "Hech qanday niyat o‘tmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 15,
@@ -356,8 +356,8 @@
         "text": "Faqat qo‘liga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 16,
@@ -380,8 +380,8 @@
         "text": "Ruhiga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 17,
@@ -404,8 +404,8 @@
         "text": "Raj’iy taloq bo‘ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 18,
@@ -428,8 +428,8 @@
         "text": "Uch taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 19,
@@ -452,8 +452,8 @@
         "text": "Bir taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 20,
@@ -476,8 +476,8 @@
         "text": "Hech biri"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 21,
@@ -501,7 +501,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 22,
@@ -524,8 +524,8 @@
         "text": "عن (an) ga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 23,
@@ -549,7 +549,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 24,
@@ -572,8 +572,8 @@
         "text": "Ertasi kuni"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 25,
@@ -597,7 +597,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 26,
@@ -620,8 +620,8 @@
         "text": "Yarim tunda"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 27,
@@ -644,8 +644,8 @@
         "text": "Bomdodni"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "D",
+    "needs_review": false
   },
   {
     "number": 28,
@@ -668,8 +668,8 @@
         "text": "Taloq tushmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 29,
@@ -692,8 +692,8 @@
         "text": "Bir oydan keyin"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 30,
@@ -716,8 +716,8 @@
         "text": "Uch kundan keyin"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 31,
@@ -740,8 +740,8 @@
         "text": "Uch kundan keyin"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 32,
@@ -764,8 +764,8 @@
         "text": "Hech qachon"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 33,
@@ -789,7 +789,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 34,
@@ -812,8 +812,8 @@
         "text": "Imom Ahmad"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 35,
@@ -836,8 +836,8 @@
         "text": "Bir haftani"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 36,
@@ -860,8 +860,8 @@
         "text": "Faqat kunduzni"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 37,
@@ -884,8 +884,8 @@
         "text": "Hech qancha"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 38,
@@ -908,8 +908,8 @@
         "text": "Raj’iy taloq tushadi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 39,
@@ -932,8 +932,8 @@
         "text": "Taloq tushmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 40,
@@ -957,7 +957,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 41,
@@ -980,8 +980,8 @@
         "text": "Taloq tushmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 42,
@@ -1005,7 +1005,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 43,
@@ -1028,8 +1028,8 @@
         "text": "Hech qancha"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 44,
@@ -1052,8 +1052,8 @@
         "text": "Faqat ayolning ko‘rishi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 45,
@@ -1076,8 +1076,8 @@
         "text": "Taloq tushmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 46,
@@ -1100,8 +1100,8 @@
         "text": "Faqat yozma ravishda bo'ladigan taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 47,
@@ -1124,8 +1124,8 @@
         "text": "\"Sen bittasan\""
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 48,
@@ -1148,8 +1148,8 @@
         "text": "\"Sana\""
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 49,
@@ -1172,8 +1172,8 @@
         "text": "\"Taloqsan\""
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 50,
@@ -1196,8 +1196,8 @@
         "text": "Hech birida"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 51,
@@ -1220,8 +1220,8 @@
         "text": "Faqat \"haromsan\" lafzida"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 52,
@@ -1245,7 +1245,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 53,
@@ -1268,8 +1268,8 @@
         "text": "Taloq tushmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 54,
@@ -1292,8 +1292,8 @@
         "text": "Bir raj'iy"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 55,
@@ -1316,8 +1316,8 @@
         "text": "\"Ixtiyoring o'zingda\""
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 56,
@@ -1341,7 +1341,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 57,
@@ -1365,7 +1365,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 58,
@@ -1388,8 +1388,8 @@
         "text": "Guvohlarning kelishiga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 59,
@@ -1412,8 +1412,8 @@
         "text": "Bir marta aytganda"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 60,
@@ -1436,8 +1436,8 @@
         "text": "\"Ertaga xohlasang\" desa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 61,
@@ -1461,7 +1461,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 62,
@@ -1485,7 +1485,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 63,
@@ -1508,8 +1508,8 @@
         "text": "Er safarga ketganda"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 64,
@@ -1532,8 +1532,8 @@
         "text": "Kitob o'qish bilan"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 65,
@@ -1556,8 +1556,8 @@
         "text": "Bog'iga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 66,
@@ -1580,8 +1580,8 @@
         "text": "Ayol darhol javob berishi shart"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 67,
@@ -1604,8 +1604,8 @@
         "text": "Bir joyda turishiga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 68,
@@ -1628,8 +1628,8 @@
         "text": "Majlis o‘zgarmagan hisoblanadi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 69,
@@ -1652,8 +1652,8 @@
         "text": "Taloq tushmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 70,
@@ -1676,8 +1676,8 @@
         "text": "Yozma ravishda bo‘lishi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 71,
@@ -1700,8 +1700,8 @@
         "text": "Taloq tushmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 72,
@@ -1724,8 +1724,8 @@
         "text": "Ikki taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 73,
@@ -1749,7 +1749,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 74,
@@ -1772,8 +1772,8 @@
         "text": "Faqat niyatga bog‘liq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 75,
@@ -1797,7 +1797,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 76,
@@ -1821,7 +1821,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 77,
@@ -1844,8 +1844,8 @@
         "text": "Bir hafta davomida"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 78,
@@ -1869,7 +1869,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 79,
@@ -1893,7 +1893,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 80,
@@ -1916,8 +1916,8 @@
         "text": "Hammasi bekor bo'ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 81,
@@ -1940,8 +1940,8 @@
         "text": "Tushmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 82,
@@ -1965,7 +1965,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 83,
@@ -1988,8 +1988,8 @@
         "text": "Uch taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 84,
@@ -2013,7 +2013,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 85,
@@ -2037,7 +2037,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 86,
@@ -2060,8 +2060,8 @@
         "text": "Ikkalasi ham"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 87,
@@ -2084,8 +2084,8 @@
         "text": "Ayolning yozma javobi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 88,
@@ -2108,8 +2108,8 @@
         "text": "Raj’iy taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 89,
@@ -2132,8 +2132,8 @@
         "text": "Faqat niyatiga qarab"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 90,
@@ -2157,7 +2157,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 91,
@@ -2181,7 +2181,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 92,
@@ -2205,7 +2205,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 93,
@@ -2229,7 +2229,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 94,
@@ -2252,8 +2252,8 @@
         "text": "Mahrning to'liq berilgani"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 95,
@@ -2276,8 +2276,8 @@
         "text": "\"Xulu’ qildim\""
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 96,
@@ -2300,8 +2300,8 @@
         "text": "Niyatga bog‘liq bo‘ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 97,
@@ -2324,8 +2324,8 @@
         "text": "Kafforat beradi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 98,
@@ -2348,8 +2348,8 @@
         "text": "\"Mata\" (vaqtiki)"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 99,
@@ -2372,8 +2372,8 @@
         "text": "Idda lozim bo'ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 100,
@@ -2396,8 +2396,8 @@
         "text": "Ayol xohlamaganda"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 101,
@@ -2420,8 +2420,8 @@
         "text": "Guvohlar bo'lmasa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 102,
@@ -2444,8 +2444,8 @@
         "text": "Ovqat eyishga ta’liq qilsa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 103,
@@ -2468,8 +2468,8 @@
         "text": "Guvohlarning"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 104,
@@ -2492,8 +2492,8 @@
         "text": "Ayol qasam ichsa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 105,
@@ -2516,8 +2516,8 @@
         "text": "Hech qachon qabul qilinmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 106,
@@ -2540,8 +2540,8 @@
         "text": "Bir oydan keyin"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 107,
@@ -2565,7 +2565,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 108,
@@ -2588,8 +2588,8 @@
         "text": "Ertasi kuni"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 109,
@@ -2612,8 +2612,8 @@
         "text": "Ro'za tugaganda"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 110,
@@ -2636,8 +2636,8 @@
         "text": "Faqat bitta deb"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 111,
@@ -2660,8 +2660,8 @@
         "text": "Pok bo'lganda"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 112,
@@ -2684,8 +2684,8 @@
         "text": "Hech qachon"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 113,
@@ -2708,8 +2708,8 @@
         "text": "Mahr berish"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 114,
@@ -2732,8 +2732,8 @@
         "text": "Nikoh buziladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 115,
@@ -2756,8 +2756,8 @@
         "text": "Niyatga qaraladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 116,
@@ -2780,8 +2780,8 @@
         "text": "Faqat shifoxonadagilar"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 117,
@@ -2804,8 +2804,8 @@
         "text": "Meros ololmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 118,
@@ -2828,8 +2828,8 @@
         "text": "Safardagilarga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 119,
@@ -2852,8 +2852,8 @@
         "text": "Ayol xohlasa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 120,
@@ -2876,8 +2876,8 @@
         "text": "Niyatga bog'liq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 121,
@@ -2900,8 +2900,8 @@
         "text": "Nikohsiz"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 122,
@@ -2924,8 +2924,8 @@
         "text": "Faqat yozma bo'lsa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 123,
@@ -2948,8 +2948,8 @@
         "text": "Faqat guvohlar oldida gapirish bilan"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 124,
@@ -2972,8 +2972,8 @@
         "text": "Ziyofat berish"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 125,
@@ -2996,8 +2996,8 @@
         "text": "Eriga ko'rinmay"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 126,
@@ -3020,8 +3020,8 @@
         "text": "Ikkalasi ham taqiqlangan"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 127,
@@ -3044,8 +3044,8 @@
         "text": "Guvohlar bo'lmasa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 128,
@@ -3068,8 +3068,8 @@
         "text": "Ikkalasini ham bitta"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 129,
@@ -3092,8 +3092,8 @@
         "text": "Er kechirsa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 130,
@@ -3116,8 +3116,8 @@
         "text": "Sunnat"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 131,
@@ -3140,8 +3140,8 @@
         "text": "Er ishonmasa ham"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 132,
@@ -3164,8 +3164,8 @@
         "text": "Hech narsani"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 133,
@@ -3188,8 +3188,8 @@
         "text": "Imom Molikka"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 134,
@@ -3212,8 +3212,8 @@
         "text": "Bog'lash"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 135,
@@ -3236,8 +3236,8 @@
         "text": "Taomga qasam ichish"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 136,
@@ -3260,8 +3260,8 @@
         "text": "Nikoh bekor bo'ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 137,
@@ -3284,8 +3284,8 @@
         "text": "Uch taloq tushadi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 138,
@@ -3308,8 +3308,8 @@
         "text": "Ayol xohlasa soqit bo'ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 139,
@@ -3332,8 +3332,8 @@
         "text": "Nikoh bekor bo'ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 140,
@@ -3356,8 +3356,8 @@
         "text": "Kafforat beradi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 141,
@@ -3380,8 +3380,8 @@
         "text": "Ikkalasi ham ketadi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 142,
@@ -3404,8 +3404,8 @@
         "text": "Nikoh o'tmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 143,
@@ -3428,8 +3428,8 @@
         "text": "Faqat niyatda"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 144,
@@ -3452,8 +3452,8 @@
         "text": "Ovqatni"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 145,
@@ -3476,8 +3476,8 @@
         "text": "Raj'iy taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "C",
+    "needs_review": false
   },
   {
     "number": 146,
@@ -3500,8 +3500,8 @@
         "text": "Iylo"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 147,
@@ -3524,8 +3524,8 @@
         "text": "Raj'iy taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 148,
@@ -3548,8 +3548,8 @@
         "text": "Qasam ichish"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 149,
@@ -3572,8 +3572,8 @@
         "text": "Mahrni qaytarish"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 150,
@@ -3596,8 +3596,8 @@
         "text": "Uy evaziga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 151,
@@ -3620,8 +3620,8 @@
         "text": "Taloq tushmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 152,
@@ -3644,8 +3644,8 @@
         "text": "Davlatga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 153,
@@ -3668,8 +3668,8 @@
         "text": "Faqat tilla bo'lsa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 154,
@@ -3692,8 +3692,8 @@
         "text": "Taloq tushmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 155,
@@ -3716,8 +3716,8 @@
         "text": "Ayol jazolanadi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 156,
@@ -3740,8 +3740,8 @@
         "text": "Yarmi lozim bo'ladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 157,
@@ -3764,8 +3764,8 @@
         "text": "Yarmi vojib"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 158,
@@ -3788,8 +3788,8 @@
         "text": "Imom Molikning"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 159,
@@ -3812,8 +3812,8 @@
         "text": "Faqat taloq"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 160,
@@ -3836,8 +3836,8 @@
         "text": "Shart emas"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 161,
@@ -3860,8 +3860,8 @@
         "text": "Guvohning"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 162,
@@ -3884,8 +3884,8 @@
         "text": "Faqat mahrni"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 163,
@@ -3908,8 +3908,8 @@
         "text": "Ikkalasida ham behuda emas"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 164,
@@ -3932,8 +3932,8 @@
         "text": "Hammasi durust"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 165,
@@ -3956,8 +3956,8 @@
         "text": "Hech kim"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 166,
@@ -3980,8 +3980,8 @@
         "text": "Yuz"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 167,
@@ -4004,8 +4004,8 @@
         "text": "Erning safarga ketishi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 168,
@@ -4028,8 +4028,8 @@
         "text": "Bir uyda yashashni"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 169,
@@ -4052,8 +4052,8 @@
         "text": "Idda tugaguncha"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 170,
@@ -4076,8 +4076,8 @@
         "text": "Hech biri"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 171,
@@ -4100,8 +4100,8 @@
         "text": "Raj'at"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 172,
@@ -4124,8 +4124,8 @@
         "text": "Yolg'on"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 173,
@@ -4148,8 +4148,8 @@
         "text": "Faqat so'kish"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 174,
@@ -4172,8 +4172,8 @@
         "text": "10 ta miskinni kiyintirish"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 175,
@@ -4197,7 +4197,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 176,
@@ -4220,8 +4220,8 @@
         "text": "Ro'za tutishga o'tadi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 177,
@@ -4244,8 +4244,8 @@
         "text": "Kechirim so'rash"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 178,
@@ -4268,8 +4268,8 @@
         "text": "Mahr ustidagi janjal"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 179,
@@ -4293,7 +4293,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 180,
@@ -4316,8 +4316,8 @@
         "text": "Guvohlar gapiradi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 181,
@@ -4340,8 +4340,8 @@
         "text": "Nikoh saqlanib qoladi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 182,
@@ -4364,8 +4364,8 @@
         "text": "Tozalanish"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 183,
@@ -4388,8 +4388,8 @@
         "text": "Faqat hayz muddati"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 184,
@@ -4412,8 +4412,8 @@
         "text": "To'qqiz oy"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 185,
@@ -4436,8 +4436,8 @@
         "text": "Iddasi yo'q"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 186,
@@ -4460,8 +4460,8 @@
         "text": "To'qqiz oydan keyin"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 187,
@@ -4484,8 +4484,8 @@
         "text": "Qirq kun"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 188,
@@ -4508,8 +4508,8 @@
         "text": "Idda niyati qilingandan"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 189,
@@ -4532,8 +4532,8 @@
         "text": "Ayol xohlasa mumkin"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 190,
@@ -4556,8 +4556,8 @@
         "text": "Ayolning otasi zimmasida"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 191,
@@ -4580,8 +4580,8 @@
         "text": "Hech kimga vojib emas"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 192,
@@ -4604,8 +4604,8 @@
         "text": "Faqat qora kiyim kiyish"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 193,
@@ -4629,7 +4629,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 194,
@@ -4652,8 +4652,8 @@
         "text": "Nikoh shartnomasi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 195,
@@ -4676,8 +4676,8 @@
         "text": "Davlatga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 196,
@@ -4701,7 +4701,7 @@
       }
     ],
     "correct": "A",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "number": 197,
@@ -4724,8 +4724,8 @@
         "text": "10 oy"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 198,
@@ -4748,8 +4748,8 @@
         "text": "Ammasiga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 199,
@@ -4772,8 +4772,8 @@
         "text": "Qo'shnilarga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 200,
@@ -4796,8 +4796,8 @@
         "text": "Boshqa shaharga ko'chsa"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 201,
@@ -4820,8 +4820,8 @@
         "text": "Balog'atga yetguncha"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 202,
@@ -4844,8 +4844,8 @@
         "text": "18 yoshgacha"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 203,
@@ -4868,8 +4868,8 @@
         "text": "Boylik"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 204,
@@ -4892,8 +4892,8 @@
         "text": "O'ziga"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 205,
@@ -4916,8 +4916,8 @@
         "text": "Ayolni otasining uyiga yuboradi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 206,
@@ -4940,8 +4940,8 @@
         "text": "Davlatning"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 207,
@@ -4964,8 +4964,8 @@
         "text": "Faqat o‘g‘il farzand zimmasida"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 208,
@@ -4988,8 +4988,8 @@
         "text": "Faqat ona kofir bo‘lsa vojib"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 209,
@@ -5012,8 +5012,8 @@
         "text": "Faqat aka-ukalarga vojib"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 210,
@@ -5036,8 +5036,8 @@
         "text": "Faqat nogiron farzandlarining"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 211,
@@ -5060,8 +5060,8 @@
         "text": "Faqat safarda bo‘lsa vojib"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 212,
@@ -5084,8 +5084,8 @@
         "text": "Hech qachon vojib emas"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 213,
@@ -5108,8 +5108,8 @@
         "text": "Faqat pullik emizishi mumkin"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 214,
@@ -5132,8 +5132,8 @@
         "text": "Hech qachon haq berilmaydi"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 215,
@@ -5156,8 +5156,8 @@
         "text": "Onaning qarindoshlari"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 216,
@@ -5180,8 +5180,8 @@
         "text": "Ota ruxsat bermasa ham mumkin"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   },
   {
     "number": 217,
@@ -5204,7 +5204,7 @@
         "text": "Hech kimning"
       }
     ],
-    "correct": "A",
-    "needs_review": true
+    "correct": "B",
+    "needs_review": false
   }
 ]
